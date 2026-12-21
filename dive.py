@@ -10,17 +10,17 @@ def country(extra):
     return "?item wdt:P31 wd:Q3624078 . " + extra + " FILTER NOT EXISTS { ?item wdt:P576 ?end }"
 
 QUESTIONS = [
-    ("Name a chemical element", "?item wdt:P31 wd:Q11344 ."),
+    ("Name a chemical element", "?item wdt:P31 wd:Q11344 ; wdt:P1086 ?n . FILTER(?n <= 118)"),
     ("Name a country in Africa", country("?item wdt:P30 wd:Q15 .")),
     ("Name a country in Europe", country("?item wdt:P30 wd:Q46 .")),
     ("Name a country in Asia", country("?item wdt:P30 wd:Q48 .")),
     ("Name a country in South America", country("?item wdt:P30 wd:Q18 .")),
     ("Name a landlocked country", country("?item wdt:P31 wd:Q123480 .")),
     ("Name an island country", country("?item wdt:P31 wd:Q112099 .")),
-    ("Name an EU member state", country("?item wdt:P463 wd:Q458 .")),
+    ("Name an EU member state", country("?item p:P463 ?m . ?m ps:P463 wd:Q458 . FILTER NOT EXISTS { ?m pq:P582 ?left }")),
     ("Name a US state", "?item wdt:P31 wd:Q35657 ."),
     ("Name a Canadian province or territory",
-     "VALUES ?type { wd:Q11828004 wd:Q9357527 } ?item wdt:P31 ?type ."),
+     "VALUES ?type { wd:Q11828004 wd:Q9357527 } ?item wdt:P31 ?type . FILTER NOT EXISTS { ?item wdt:P576 ?end }"),
 ]
 
 def get_json(url, params=None):
@@ -73,7 +73,15 @@ def build():
     for prompt, where in QUESTIONS:
         print("Building:", prompt)
         found = items(where)
+        # score these under their everyday names
+        for qid, common in (("Q756617", "Denmark"), ("Q29999", "Netherlands")):
+            if qid in found:
+                found[qid] = common
+        found = {q: t for t, q in {t: q for q, t in found.items()}.items()}
         labels = names(list(found))
+        for qid, common in (("Q756617", "Denmark"), ("Q29999", "Netherlands")):
+            if qid in labels:
+                labels[qid] = [common] + labels[qid]
         answers = []
         for qid, title in found.items():
             if qid not in labels:
