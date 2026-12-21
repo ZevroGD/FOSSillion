@@ -1,0 +1,5344 @@
+[
+ {
+  "prompt": "Name a chemical element",
+  "answers": [
+   {
+    "name": "gold",
+    "aliases": [
+     "element 79"
+    ],
+    "views": 857303,
+    "score": 1
+   },
+   {
+    "name": "mercury",
+    "aliases": [
+     "element 80",
+     "hydrargyrum",
+     "quicksilver"
+    ],
+    "views": 602020,
+    "score": 2
+   },
+   {
+    "name": "aluminium",
+    "aliases": [
+     "aluminum",
+     "element 13"
+    ],
+    "views": 592326,
+    "score": 2
+   },
+   {
+    "name": "tungsten",
+    "aliases": [
+     "element 74",
+     "wolfram"
+    ],
+    "views": 591415,
+    "score": 3
+   },
+   {
+    "name": "hydrogen",
+    "aliases": [
+     "element 1"
+    ],
+    "views": 570323,
+    "score": 3
+   },
+   {
+    "name": "copper",
+    "aliases": [
+     "29Cu",
+     "CU-7",
+     "Tatum-T",
+     "element 29",
+     "Paragard T 380A",
+     "Cu"
+    ],
+    "views": 558125,
+    "score": 4
+   },
+   {
+    "name": "silver",
+    "aliases": [
+     "element 47"
+    ],
+    "views": 531898,
+    "score": 5
+   },
+   {
+    "name": "oxygen",
+    "aliases": [
+     "E948",
+     "element 8"
+    ],
+    "views": 523984,
+    "score": 5
+   },
+   {
+    "name": "uranium",
+    "aliases": [
+     "element 92"
+    ],
+    "views": 495898,
+    "score": 6
+   },
+   {
+    "name": "iron",
+    "aliases": [
+     "element 26"
+    ],
+    "views": 492416,
+    "score": 6
+   },
+   {
+    "name": "sulfur",
+    "aliases": [
+     "sulphur",
+     "element 16",
+     "brimstone"
+    ],
+    "views": 457488,
+    "score": 7
+   },
+   {
+    "name": "lead",
+    "aliases": [
+     "element 82",
+     "Pb"
+    ],
+    "views": 450495,
+    "score": 8
+   },
+   {
+    "name": "helium",
+    "aliases": [
+     "element 2"
+    ],
+    "views": 430502,
+    "score": 8
+   },
+   {
+    "name": "antimony",
+    "aliases": [
+     "element 51",
+     "Sb",
+     "51Sb"
+    ],
+    "views": 420099,
+    "score": 9
+   },
+   {
+    "name": "platinum",
+    "aliases": [
+     "element 78"
+    ],
+    "views": 418842,
+    "score": 10
+   },
+   {
+    "name": "carbon",
+    "aliases": [
+     "element 6",
+     "₆C"
+    ],
+    "views": 416673,
+    "score": 10
+   },
+   {
+    "name": "nitrogen",
+    "aliases": [
+     "element 7",
+     "₇N"
+    ],
+    "views": 391044,
+    "score": 11
+   },
+   {
+    "name": "lithium",
+    "aliases": [
+     "element 3"
+    ],
+    "views": 384510,
+    "score": 11
+   },
+   {
+    "name": "tin",
+    "aliases": [
+     "element 50"
+    ],
+    "views": 383682,
+    "score": 12
+   },
+   {
+    "name": "potassium",
+    "aliases": [
+     "element 19"
+    ],
+    "views": 373294,
+    "score": 13
+   },
+   {
+    "name": "silicon",
+    "aliases": [
+     "element 14"
+    ],
+    "views": 372952,
+    "score": 13
+   },
+   {
+    "name": "sodium",
+    "aliases": [
+     "element 11"
+    ],
+    "views": 370973,
+    "score": 14
+   },
+   {
+    "name": "oganesson",
+    "aliases": [
+     "element 118",
+     "eka-radon"
+    ],
+    "views": 363289,
+    "score": 14
+   },
+   {
+    "name": "xenon",
+    "aliases": [
+     "element 54"
+    ],
+    "views": 356169,
+    "score": 15
+   },
+   {
+    "name": "cobalt",
+    "aliases": [
+     "₂₇Co",
+     "Co",
+     "element 27"
+    ],
+    "views": 351629,
+    "score": 16
+   },
+   {
+    "name": "titanium",
+    "aliases": [
+     "element 22"
+    ],
+    "views": 342462,
+    "score": 16
+   },
+   {
+    "name": "plutonium",
+    "aliases": [
+     "element 94"
+    ],
+    "views": 337526,
+    "score": 17
+   },
+   {
+    "name": "bismuth",
+    "aliases": [
+     "83Bi",
+     "element 83",
+     "Bi"
+    ],
+    "views": 337338,
+    "score": 17
+   },
+   {
+    "name": "arsenic",
+    "aliases": [
+     "element 33"
+    ],
+    "views": 326496,
+    "score": 18
+   },
+   {
+    "name": "chlorine",
+    "aliases": [
+     "₁₇Cl",
+     "bertholite",
+     "element 17"
+    ],
+    "views": 321517,
+    "score": 19
+   },
+   {
+    "name": "phosphorus",
+    "aliases": [
+     "element 15"
+    ],
+    "views": 313941,
+    "score": 19
+   },
+   {
+    "name": "zinc",
+    "aliases": [
+     "element 30"
+    ],
+    "views": 309243,
+    "score": 20
+   },
+   {
+    "name": "magnesium",
+    "aliases": [
+     "element 12"
+    ],
+    "views": 303234,
+    "score": 20
+   },
+   {
+    "name": "iodine",
+    "aliases": [
+     "element 53"
+    ],
+    "views": 302514,
+    "score": 21
+   },
+   {
+    "name": "palladium",
+    "aliases": [
+     "element 46"
+    ],
+    "views": 286787,
+    "score": 22
+   },
+   {
+    "name": "boron",
+    "aliases": [
+     "₅B",
+     "element 5",
+     "boracium"
+    ],
+    "views": 286139,
+    "score": 22
+   },
+   {
+    "name": "iridium",
+    "aliases": [
+     "element 77"
+    ],
+    "views": 283734,
+    "score": 23
+   },
+   {
+    "name": "chromium",
+    "aliases": [
+     "element 24"
+    ],
+    "views": 280800,
+    "score": 23
+   },
+   {
+    "name": "radium",
+    "aliases": [
+     "element 88"
+    ],
+    "views": 268272,
+    "score": 24
+   },
+   {
+    "name": "selenium",
+    "aliases": [
+     "element 34"
+    ],
+    "views": 266883,
+    "score": 25
+   },
+   {
+    "name": "nickel",
+    "aliases": [
+     "element 28",
+     "nickel metal"
+    ],
+    "views": 263431,
+    "score": 25
+   },
+   {
+    "name": "osmium",
+    "aliases": [
+     "element 76"
+    ],
+    "views": 263328,
+    "score": 26
+   },
+   {
+    "name": "radon",
+    "aliases": [
+     "element 86"
+    ],
+    "views": 262463,
+    "score": 27
+   },
+   {
+    "name": "manganese",
+    "aliases": [
+     "element 25"
+    ],
+    "views": 252321,
+    "score": 27
+   },
+   {
+    "name": "astatine",
+    "aliases": [
+     "element 85"
+    ],
+    "views": 240543,
+    "score": 28
+   },
+   {
+    "name": "polonium",
+    "aliases": [
+     "element 84"
+    ],
+    "views": 237358,
+    "score": 28
+   },
+   {
+    "name": "molybdenum",
+    "aliases": [
+     "metallic molybdenum",
+     "element 42",
+     "molybdenum atom",
+     "elemental molybdenum"
+    ],
+    "views": 237169,
+    "score": 29
+   },
+   {
+    "name": "bromine",
+    "aliases": [
+     "element 35",
+     "Br",
+     "₃₅Br"
+    ],
+    "views": 234261,
+    "score": 30
+   },
+   {
+    "name": "beryllium",
+    "aliases": [
+     "glucineum",
+     "element 4"
+    ],
+    "views": 227538,
+    "score": 30
+   },
+   {
+    "name": "calcium",
+    "aliases": [
+     "element 20",
+     "Ca",
+     "20Ca"
+    ],
+    "views": 225028,
+    "score": 31
+   },
+   {
+    "name": "neon",
+    "aliases": [
+     "element 10"
+    ],
+    "views": 223837,
+    "score": 31
+   },
+   {
+    "name": "argon",
+    "aliases": [
+     "element 18"
+    ],
+    "views": 222871,
+    "score": 32
+   },
+   {
+    "name": "caesium",
+    "aliases": [
+     "cesium",
+     "cæsium",
+     "element 55"
+    ],
+    "views": 208328,
+    "score": 33
+   },
+   {
+    "name": "gallium",
+    "aliases": [
+     "element 31"
+    ],
+    "views": 203942,
+    "score": 33
+   },
+   {
+    "name": "fluorine",
+    "aliases": [
+     "element 9",
+     "₉F"
+    ],
+    "views": 199521,
+    "score": 34
+   },
+   {
+    "name": "thorium",
+    "aliases": [
+     "element 90"
+    ],
+    "views": 196982,
+    "score": 34
+   },
+   {
+    "name": "tantalum",
+    "aliases": [
+     "element 73"
+    ],
+    "views": 187263,
+    "score": 35
+   },
+   {
+    "name": "vanadium",
+    "aliases": [
+     "element 23"
+    ],
+    "views": 182994,
+    "score": 36
+   },
+   {
+    "name": "thallium",
+    "aliases": [
+     "element 81"
+    ],
+    "views": 176490,
+    "score": 36
+   },
+   {
+    "name": "protactinium",
+    "aliases": [
+     "protoactinium",
+     "brevium",
+     "element 91"
+    ],
+    "views": 176320,
+    "score": 37
+   },
+   {
+    "name": "krypton",
+    "aliases": [
+     "element 36"
+    ],
+    "views": 175846,
+    "score": 37
+   },
+   {
+    "name": "cadmium",
+    "aliases": [
+     "element 48"
+    ],
+    "views": 173013,
+    "score": 38
+   },
+   {
+    "name": "moscovium",
+    "aliases": [
+     "element 115",
+     "eka-bismuth"
+    ],
+    "views": 165632,
+    "score": 39
+   },
+   {
+    "name": "rhodium",
+    "aliases": [
+     "element 45"
+    ],
+    "views": 162554,
+    "score": 39
+   },
+   {
+    "name": "tennessine",
+    "aliases": [
+     "eka-astatine",
+     "element 117"
+    ],
+    "views": 161299,
+    "score": 40
+   },
+   {
+    "name": "technetium",
+    "aliases": [
+     "panormium",
+     "element 43",
+     "masurium",
+     "eka-manganese"
+    ],
+    "views": 155931,
+    "score": 40
+   },
+   {
+    "name": "ununennium",
+    "aliases": [
+     "eka-francium",
+     "element 119"
+    ],
+    "views": 155914,
+    "score": 41
+   },
+   {
+    "name": "francium",
+    "aliases": [
+     "element 87",
+     "eka-cesium",
+     "catium",
+     "eka-caesium"
+    ],
+    "views": 149981,
+    "score": 42
+   },
+   {
+    "name": "zirconium",
+    "aliases": [
+     "element 40"
+    ],
+    "views": 148062,
+    "score": 42
+   },
+   {
+    "name": "germanium",
+    "aliases": [
+     "element 32"
+    ],
+    "views": 147966,
+    "score": 43
+   },
+   {
+    "name": "niobium",
+    "aliases": [
+     "element 41",
+     "columbite",
+     "columbium"
+    ],
+    "views": 141297,
+    "score": 44
+   },
+   {
+    "name": "tellurium",
+    "aliases": [
+     "element 52"
+    ],
+    "views": 136809,
+    "score": 44
+   },
+   {
+    "name": "yttrium",
+    "aliases": [
+     "element 39"
+    ],
+    "views": 135870,
+    "score": 45
+   },
+   {
+    "name": "californium",
+    "aliases": [
+     "element 98"
+    ],
+    "views": 132049,
+    "score": 45
+   },
+   {
+    "name": "neodymium",
+    "aliases": [
+     "element 60"
+    ],
+    "views": 131424,
+    "score": 46
+   },
+   {
+    "name": "strontium",
+    "aliases": [
+     "element 38"
+    ],
+    "views": 124615,
+    "score": 47
+   },
+   {
+    "name": "barium",
+    "aliases": [
+     "Ba",
+     "element 56",
+     "56Ba"
+    ],
+    "views": 122875,
+    "score": 47
+   },
+   {
+    "name": "scandium",
+    "aliases": [
+     "element 21"
+    ],
+    "views": 118605,
+    "score": 48
+   },
+   {
+    "name": "americium",
+    "aliases": [
+     "element 95"
+    ],
+    "views": 114498,
+    "score": 48
+   },
+   {
+    "name": "indium",
+    "aliases": [
+     "element 49",
+     "indium metal"
+    ],
+    "views": 113731,
+    "score": 49
+   },
+   {
+    "name": "rhenium",
+    "aliases": [
+     "nipponium",
+     "element 75"
+    ],
+    "views": 111560,
+    "score": 50
+   },
+   {
+    "name": "gadolinium",
+    "aliases": [
+     "element 64",
+     "gadolinum",
+     "gad",
+     "gadolininum"
+    ],
+    "views": 105881,
+    "score": 50
+   },
+   {
+    "name": "ruthenium",
+    "aliases": [
+     "element 44",
+     "vestium"
+    ],
+    "views": 105620,
+    "score": 51
+   },
+   {
+    "name": "einsteinium",
+    "aliases": [
+     "element 99"
+    ],
+    "views": 104906,
+    "score": 51
+   },
+   {
+    "name": "rubidium",
+    "aliases": [
+     "element 37"
+    ],
+    "views": 103319,
+    "score": 52
+   },
+   {
+    "name": "hafnium",
+    "aliases": [
+     "celtium",
+     "element 72"
+    ],
+    "views": 95802,
+    "score": 53
+   },
+   {
+    "name": "promethium",
+    "aliases": [
+     "element 61"
+    ],
+    "views": 94306,
+    "score": 53
+   },
+   {
+    "name": "neptunium",
+    "aliases": [
+     "element 93"
+    ],
+    "views": 94073,
+    "score": 54
+   },
+   {
+    "name": "actinium",
+    "aliases": [
+     "element 89",
+     "emanium"
+    ],
+    "views": 85936,
+    "score": 54
+   },
+   {
+    "name": "curium",
+    "aliases": [
+     "element 96"
+    ],
+    "views": 84846,
+    "score": 55
+   },
+   {
+    "name": "lanthanum",
+    "aliases": [
+     "element 57",
+     "metallic lanthanum"
+    ],
+    "views": 84020,
+    "score": 56
+   },
+   {
+    "name": "cerium",
+    "aliases": [
+     "element 58"
+    ],
+    "views": 80588,
+    "score": 56
+   },
+   {
+    "name": "samarium",
+    "aliases": [
+     "element 62"
+    ],
+    "views": 80229,
+    "score": 57
+   },
+   {
+    "name": "holmium",
+    "aliases": [
+     "element 67"
+    ],
+    "views": 80125,
+    "score": 57
+   },
+   {
+    "name": "livermorium",
+    "aliases": [
+     "element 116",
+     "eka-polonium"
+    ],
+    "views": 73894,
+    "score": 58
+   },
+   {
+    "name": "nihonium",
+    "aliases": [
+     "dvi-indium",
+     "eka-thallium",
+     "ununnubium",
+     "element 113"
+    ],
+    "views": 73345,
+    "score": 59
+   },
+   {
+    "name": "flerovium",
+    "aliases": [
+     "element 114"
+    ],
+    "views": 72112,
+    "score": 59
+   },
+   {
+    "name": "lutetium",
+    "aliases": [
+     "element 71",
+     "cassiopeium",
+     "lutecium",
+     "cassiopium"
+    ],
+    "views": 71291,
+    "score": 60
+   },
+   {
+    "name": "ytterbium",
+    "aliases": [
+     "element 70"
+    ],
+    "views": 70381,
+    "score": 61
+   },
+   {
+    "name": "copernicium",
+    "aliases": [
+     "element 112",
+     "ununnunium"
+    ],
+    "views": 67611,
+    "score": 61
+   },
+   {
+    "name": "dysprosium",
+    "aliases": [
+     "element 66"
+    ],
+    "views": 66563,
+    "score": 62
+   },
+   {
+    "name": "unbinilium",
+    "aliases": [
+     "eka-radium",
+     "Ubn",
+     "element 120"
+    ],
+    "views": 66469,
+    "score": 62
+   },
+   {
+    "name": "praseodymium",
+    "aliases": [
+     "element 59"
+    ],
+    "views": 63709,
+    "score": 63
+   },
+   {
+    "name": "lawrencium",
+    "aliases": [
+     "element 103"
+    ],
+    "views": 62532,
+    "score": 64
+   },
+   {
+    "name": "roentgenium",
+    "aliases": [
+     "element 111"
+    ],
+    "views": 61982,
+    "score": 64
+   },
+   {
+    "name": "europium",
+    "aliases": [
+     "element 63"
+    ],
+    "views": 59526,
+    "score": 65
+   },
+   {
+    "name": "berkelium",
+    "aliases": [
+     "element 97"
+    ],
+    "views": 54140,
+    "score": 65
+   },
+   {
+    "name": "seaborgium",
+    "aliases": [
+     "element 106"
+    ],
+    "views": 53574,
+    "score": 66
+   },
+   {
+    "name": "fermium",
+    "aliases": [
+     "element 100"
+    ],
+    "views": 51769,
+    "score": 67
+   },
+   {
+    "name": "rutherfordium",
+    "aliases": [
+     "element 104",
+     "kurchatovium"
+    ],
+    "views": 51428,
+    "score": 67
+   },
+   {
+    "name": "erbium",
+    "aliases": [
+     "element 68"
+    ],
+    "views": 49023,
+    "score": 68
+   },
+   {
+    "name": "darmstadtium",
+    "aliases": [
+     "element 110"
+    ],
+    "views": 48152,
+    "score": 68
+   },
+   {
+    "name": "terbium",
+    "aliases": [
+     "element 65"
+    ],
+    "views": 47818,
+    "score": 69
+   },
+   {
+    "name": "nobelium",
+    "aliases": [
+     "element 102"
+    ],
+    "views": 47626,
+    "score": 70
+   },
+   {
+    "name": "thulium",
+    "aliases": [
+     "element 69"
+    ],
+    "views": 47578,
+    "score": 70
+   },
+   {
+    "name": "meitnerium",
+    "aliases": [
+     "element 109"
+    ],
+    "views": 47529,
+    "score": 71
+   },
+   {
+    "name": "hassium",
+    "aliases": [
+     "element 108"
+    ],
+    "views": 45701,
+    "score": 71
+   },
+   {
+    "name": "mendelevium",
+    "aliases": [
+     "element 101"
+    ],
+    "views": 45349,
+    "score": 72
+   },
+   {
+    "name": "unbiunium",
+    "aliases": [
+     "Ubu",
+     "element 121",
+     "eka-actinium"
+    ],
+    "views": 43710,
+    "score": 73
+   },
+   {
+    "name": "dubnium",
+    "aliases": [
+     "element 105",
+     "hahnium"
+    ],
+    "views": 43561,
+    "score": 73
+   },
+   {
+    "name": "bohrium",
+    "aliases": [
+     "element 107"
+    ],
+    "views": 42059,
+    "score": 74
+   },
+   {
+    "name": "unbibium",
+    "aliases": [
+     "Ubb",
+     "eka-thorium",
+     "element 122"
+    ],
+    "views": 30548,
+    "score": 74
+   },
+   {
+    "name": "unbihexium",
+    "aliases": [
+     "Ubh",
+     "element 126"
+    ],
+    "views": 24035,
+    "score": 75
+   },
+   {
+    "name": "unbitrium",
+    "aliases": [
+     "Ubt",
+     "element 123"
+    ],
+    "views": 23953,
+    "score": 76
+   },
+   {
+    "name": "unbiquadium",
+    "aliases": [
+     "Ubq",
+     "element 124"
+    ],
+    "views": 8438,
+    "score": 76
+   },
+   {
+    "name": "unquadbium",
+    "aliases": [
+     "Uqb",
+     "element 142"
+    ],
+    "views": 5336,
+    "score": 77
+   },
+   {
+    "name": "unseptbium",
+    "aliases": [
+     "element 172",
+     "Usb"
+    ],
+    "views": 4194,
+    "score": 78
+   },
+   {
+    "name": "unbiseptium",
+    "aliases": [
+     "Ubs",
+     "element 127"
+    ],
+    "views": 3754,
+    "score": 78
+   },
+   {
+    "name": "unbipentium",
+    "aliases": [
+     "Ubp",
+     "element 125"
+    ],
+    "views": 3008,
+    "score": 79
+   },
+   {
+    "name": "untriseptium",
+    "aliases": [
+     "Uts",
+     "element 137"
+    ],
+    "views": 2212,
+    "score": 79
+   },
+   {
+    "name": "unquadtrium",
+    "aliases": [
+     "Uqt",
+     "element 143"
+    ],
+    "views": 1675,
+    "score": 80
+   },
+   {
+    "name": "unquadunium",
+    "aliases": [
+     "Uqu",
+     "element 141"
+    ],
+    "views": 1039,
+    "score": 81
+   },
+   {
+    "name": "unbioctium",
+    "aliases": [
+     "Ubo",
+     "element 128"
+    ],
+    "views": 807,
+    "score": 81
+   },
+   {
+    "name": "unbiennium",
+    "aliases": [
+     "element 129"
+    ],
+    "views": 770,
+    "score": 82
+   },
+   {
+    "name": "unquadnilium",
+    "aliases": [
+     "Uqn",
+     "element 140"
+    ],
+    "views": 562,
+    "score": 82
+   },
+   {
+    "name": "unoctquadium",
+    "aliases": [
+     "element 184",
+     "Uoq"
+    ],
+    "views": 538,
+    "score": 83
+   },
+   {
+    "name": "unquadquadium",
+    "aliases": [
+     "Uqq",
+     "element 144"
+    ],
+    "views": 534,
+    "score": 84
+   },
+   {
+    "name": "unhexquadium",
+    "aliases": [
+     "element 164",
+     "Uhq"
+    ],
+    "views": 509,
+    "score": 84
+   },
+   {
+    "name": "untrinilium",
+    "aliases": [
+     "element 130"
+    ],
+    "views": 493,
+    "score": 85
+   },
+   {
+    "name": "unsepttrium",
+    "aliases": [
+     "element 173",
+     "Ust",
+     "173rd Element"
+    ],
+    "views": 491,
+    "score": 85
+   },
+   {
+    "name": "untrioctium",
+    "aliases": [
+     "Uto",
+     "Element 138",
+     "element 138"
+    ],
+    "views": 490,
+    "score": 86
+   },
+   {
+    "name": "untritrium",
+    "aliases": [
+     "Utt",
+     "element 133"
+    ],
+    "views": 455,
+    "score": 87
+   },
+   {
+    "name": "untriennium",
+    "aliases": [
+     "Ute",
+     "element 139"
+    ],
+    "views": 452,
+    "score": 87
+   },
+   {
+    "name": "untribium",
+    "aliases": [
+     "Utb",
+     "element 132"
+    ],
+    "views": 430,
+    "score": 88
+   },
+   {
+    "name": "untriunium",
+    "aliases": [
+     "Utu",
+     "element 131"
+    ],
+    "views": 403,
+    "score": 88
+   },
+   {
+    "name": "untriquadium",
+    "aliases": [
+     "Utq",
+     "element 134"
+    ],
+    "views": 377,
+    "score": 89
+   },
+   {
+    "name": "untripentium",
+    "aliases": [
+     "Utp",
+     "element 135"
+    ],
+    "views": 370,
+    "score": 90
+   },
+   {
+    "name": "untrihexium",
+    "aliases": [
+     "Uth",
+     "element 136"
+    ],
+    "views": 366,
+    "score": 90
+   },
+   {
+    "name": "unhexoctium",
+    "aliases": [
+     "element 168",
+     "Uho"
+    ],
+    "views": 345,
+    "score": 91
+   },
+   {
+    "name": "unhexseptium",
+    "aliases": [
+     "element 167",
+     "Uhs"
+    ],
+    "views": 310,
+    "score": 91
+   },
+   {
+    "name": "unpenthexium",
+    "aliases": [
+     "Uph",
+     "element 156"
+    ],
+    "views": 308,
+    "score": 92
+   },
+   {
+    "name": "unpentpentium",
+    "aliases": [
+     "element 155",
+     "Upp"
+    ],
+    "views": 301,
+    "score": 93
+   },
+   {
+    "name": "unquadoctium",
+    "aliases": [
+     "Uqo",
+     "element 148"
+    ],
+    "views": 300,
+    "score": 93
+   },
+   {
+    "name": "unhexpentium",
+    "aliases": [
+     "element 165",
+     "Uhp"
+    ],
+    "views": 291,
+    "score": 94
+   },
+   {
+    "name": "unhexennium",
+    "aliases": [
+     "element 169",
+     "Uhe"
+    ],
+    "views": 291,
+    "score": 95
+   },
+   {
+    "name": "unquadpentium",
+    "aliases": [
+     "Uqp",
+     "element 145"
+    ],
+    "views": 287,
+    "score": 95
+   },
+   {
+    "name": "unquadennium",
+    "aliases": [
+     "Uqe",
+     "element 149"
+    ],
+    "views": 273,
+    "score": 96
+   },
+   {
+    "name": "unpentbium",
+    "aliases": [
+     "Upb",
+     "element 152"
+    ],
+    "views": 252,
+    "score": 96
+   },
+   {
+    "name": "unpentnilium",
+    "aliases": [
+     "Upn",
+     "element 150"
+    ],
+    "views": 251,
+    "score": 97
+   },
+   {
+    "name": "unquadhexium",
+    "aliases": [
+     "Uqh",
+     "element 146"
+    ],
+    "views": 246,
+    "score": 98
+   },
+   {
+    "name": "unpentunium",
+    "aliases": [
+     "Upu",
+     "element 151"
+    ],
+    "views": 245,
+    "score": 98
+   },
+   {
+    "name": "unpenttrium",
+    "aliases": [
+     "Upt",
+     "element 153"
+    ],
+    "views": 226,
+    "score": 99
+   },
+   {
+    "name": "unquadseptium",
+    "aliases": [
+     "Uqs",
+     "element 147"
+    ],
+    "views": 213,
+    "score": 99
+   },
+   {
+    "name": "unpentquadium",
+    "aliases": [
+     "element 154",
+     "Upq"
+    ],
+    "views": 196,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country in Africa",
+  "answers": [
+   {
+    "name": "Cape Verde",
+    "aliases": [
+     "Republic of Cape Verde",
+     "Republic of Cabo Verde",
+     "Cape Verde Islands"
+    ],
+    "views": 8374860,
+    "score": 1
+   },
+   {
+    "name": "Morocco",
+    "aliases": [
+     "Kingdom of Morocco",
+     "Marocco",
+     "al-Maġrib",
+     "Lmaġrib",
+     "Maroc"
+    ],
+    "views": 3137330,
+    "score": 3
+   },
+   {
+    "name": "Democratic Republic of the Congo",
+    "aliases": [
+     "DRC",
+     "DR Congo",
+     "Democratic Republic of Congo",
+     "cd",
+     "Dem. Republic of the Congo",
+     "Dem. Republic of Congo",
+     "Dem. Rep. Congo",
+     "Congo (Kinshasa)",
+     "COD",
+     "D.R.C."
+    ],
+    "views": 2961487,
+    "score": 5
+   },
+   {
+    "name": "South Africa",
+    "aliases": [
+     "Republic of South Africa",
+     "RSA",
+     "SA",
+     "zaf",
+     "R.S.A."
+    ],
+    "views": 2845199,
+    "score": 7
+   },
+   {
+    "name": "Mauritius",
+    "aliases": [
+     "Republic of Mauritius",
+     "Maurice",
+     "Moris",
+     "MU",
+     "MRI"
+    ],
+    "views": 2597970,
+    "score": 8
+   },
+   {
+    "name": "Egypt",
+    "aliases": [
+     "Republic of Egypt",
+     "Arab Republic of Egypt",
+     "Arab Rep. Egypt",
+     "Rep. Egypt",
+     "Misr"
+    ],
+    "views": 2361259,
+    "score": 10
+   },
+   {
+    "name": "Nigeria",
+    "aliases": [
+     "Federal Republic of Nigeria",
+     "Naija"
+    ],
+    "views": 2179466,
+    "score": 12
+   },
+   {
+    "name": "Algeria",
+    "aliases": [
+     "People's Democratic Republic of Algeria",
+     "Dzayer",
+     "Djazaïr"
+    ],
+    "views": 2144004,
+    "score": 14
+   },
+   {
+    "name": "Somalia",
+    "aliases": [
+     "Federal Republic of Somalia"
+    ],
+    "views": 1954091,
+    "score": 16
+   },
+   {
+    "name": "Ethiopia",
+    "aliases": [
+     "Federal Democratic Republic of Ethiopia",
+     "et"
+    ],
+    "views": 1943660,
+    "score": 18
+   },
+   {
+    "name": "Ivory Coast",
+    "aliases": [
+     "Republic of Côte d'Ivoire",
+     "ci",
+     "Cote d'Ivoire",
+     "Republic of Cote d'Ivoire",
+     "Côte-d'Ivoire",
+     "Cote d'lvoire",
+     "Cote Ivoire",
+     "Republic of Ivory Coast",
+     "Cote-d'Ivoire",
+     "Republic of the Ivory Coast",
+     "The Ivory Coast"
+    ],
+    "views": 1875000,
+    "score": 20
+   },
+   {
+    "name": "Burkina Faso",
+    "aliases": [
+     "bf",
+     "Republic of Upper Volta (-1984)",
+     "Republic of Burkina Faso"
+    ],
+    "views": 1774201,
+    "score": 22
+   },
+   {
+    "name": "Ghana",
+    "aliases": [],
+    "views": 1754678,
+    "score": 23
+   },
+   {
+    "name": "Senegal",
+    "aliases": [
+     "Republic of Senegal"
+    ],
+    "views": 1710627,
+    "score": 25
+   },
+   {
+    "name": "Eritrea",
+    "aliases": [
+     "State of Eritrea",
+     "Ertrā",
+     "Iritriyā",
+     "er"
+    ],
+    "views": 1533396,
+    "score": 27
+   },
+   {
+    "name": "Zimbabwe",
+    "aliases": [
+     "Republic of Zimbabwe",
+     "Southern Rhodesia",
+     "Rhodesia",
+     "Zimbabwe Rhodesia"
+    ],
+    "views": 1496864,
+    "score": 29
+   },
+   {
+    "name": "Seychelles",
+    "aliases": [
+     "Republic of Seychelles",
+     "sc",
+     "SEY"
+    ],
+    "views": 1489834,
+    "score": 31
+   },
+   {
+    "name": "Madagascar",
+    "aliases": [
+     "mg",
+     "Republic of Madagascar",
+     "Malagaskar",
+     "Malagascar"
+    ],
+    "views": 1485484,
+    "score": 33
+   },
+   {
+    "name": "Namibia",
+    "aliases": [
+     "Republic of Namibia",
+     "na"
+    ],
+    "views": 1483086,
+    "score": 35
+   },
+   {
+    "name": "Eswatini",
+    "aliases": [
+     "sz",
+     "Umbuso weSwatini",
+     "eSwatini",
+     "Kingdom of Swaziland"
+    ],
+    "views": 1458002,
+    "score": 36
+   },
+   {
+    "name": "Tanzania",
+    "aliases": [
+     "United Republic of Tanzania",
+     "tz",
+     "United Republic of Tanganyika and Zanzibar",
+     "tza",
+     "Tanzania, United Republic of"
+    ],
+    "views": 1447529,
+    "score": 38
+   },
+   {
+    "name": "Tunisia",
+    "aliases": [
+     "Republic of Tunisia",
+     "Tunisian Republic",
+     "tn"
+    ],
+    "views": 1399695,
+    "score": 40
+   },
+   {
+    "name": "Libya",
+    "aliases": [
+     "State of Libya",
+     "ly",
+     "LBA"
+    ],
+    "views": 1399612,
+    "score": 42
+   },
+   {
+    "name": "Sudan",
+    "aliases": [
+     "Republic of the Sudan",
+     "as-Sūdān",
+     "sd",
+     "North Sudan",
+     "the Sudan",
+     "Republic of Sudan",
+     "SUD",
+     "Soudan",
+     "as-Sudan",
+     "al-Sudan"
+    ],
+    "views": 1335178,
+    "score": 44
+   },
+   {
+    "name": "Uganda",
+    "aliases": [
+     "Republic of Uganda",
+     "ug",
+     "The Republic of Uganda",
+     "Ugandah",
+     "+256",
+     "Ouganda",
+     "Pearl of Africa"
+    ],
+    "views": 1318673,
+    "score": 46
+   },
+   {
+    "name": "Liberia",
+    "aliases": [
+     "Republic of Liberia",
+     "lr",
+     "Liber"
+    ],
+    "views": 1317553,
+    "score": 48
+   },
+   {
+    "name": "Mauritania",
+    "aliases": [
+     "Islamic Republic of Mauritania",
+     "Muritanya",
+     "Agawej",
+     "Gànnaar",
+     "Murutaane",
+     "Moritani",
+     "mr",
+     "Gannaar",
+     "Mauretania"
+    ],
+    "views": 1303681,
+    "score": 50
+   },
+   {
+    "name": "Rwanda",
+    "aliases": [
+     "Republic of Rwanda",
+     "The Land of a Thousand Hills"
+    ],
+    "views": 1226807,
+    "score": 51
+   },
+   {
+    "name": "Kenya",
+    "aliases": [
+     "Republic of Kenya",
+     "ke"
+    ],
+    "views": 1216567,
+    "score": 53
+   },
+   {
+    "name": "Equatorial Guinea",
+    "aliases": [
+     "Republic of Equatorial Guinea",
+     "gq",
+     "GEQ"
+    ],
+    "views": 1210561,
+    "score": 55
+   },
+   {
+    "name": "Mali",
+    "aliases": [
+     "Republic of Mali",
+     "ml"
+    ],
+    "views": 1184876,
+    "score": 57
+   },
+   {
+    "name": "Benin",
+    "aliases": [
+     "Republic of Benin"
+    ],
+    "views": 1145092,
+    "score": 59
+   },
+   {
+    "name": "South Sudan",
+    "aliases": [
+     "Republic of South Sudan",
+     "Southern Sudan",
+     "ss"
+    ],
+    "views": 1114510,
+    "score": 61
+   },
+   {
+    "name": "Angola",
+    "aliases": [
+     "Republic of Angola",
+     "ao",
+     "Ngola"
+    ],
+    "views": 1062046,
+    "score": 63
+   },
+   {
+    "name": "Cameroon",
+    "aliases": [
+     "Republic of Cameroon"
+    ],
+    "views": 1056942,
+    "score": 65
+   },
+   {
+    "name": "Sierra Leone",
+    "aliases": [
+     "Republic of Sierra Leone",
+     "sl",
+     "SLE"
+    ],
+    "views": 1012549,
+    "score": 66
+   },
+   {
+    "name": "Niger",
+    "aliases": [
+     "Republic of Niger",
+     "Republic Niger",
+     "ne",
+     "The Niger",
+     "Republic of the Niger"
+    ],
+    "views": 939581,
+    "score": 68
+   },
+   {
+    "name": "Botswana",
+    "aliases": [
+     "bw",
+     "Republic of Botswana",
+     "Lefatshe la Botswana"
+    ],
+    "views": 928342,
+    "score": 70
+   },
+   {
+    "name": "Mozambique",
+    "aliases": [
+     "Moçambique",
+     "República de Moçambique",
+     "mz",
+     "Republic of Mozambique"
+    ],
+    "views": 926394,
+    "score": 72
+   },
+   {
+    "name": "Djibouti",
+    "aliases": [
+     "Republic of Djibouti",
+     "Jabuuti",
+     "Gabuuti",
+     "Jībūtī",
+     "dj"
+    ],
+    "views": 916179,
+    "score": 74
+   },
+   {
+    "name": "Central African Republic",
+    "aliases": [
+     "Central Africa",
+     "cf"
+    ],
+    "views": 890749,
+    "score": 76
+   },
+   {
+    "name": "Republic of the Congo",
+    "aliases": [
+     "Congo Republic",
+     "République du Congo",
+     "Republic of Congo",
+     "cg",
+     "Rep. Congo",
+     "Republique du Congo",
+     "Congo (Brazzaville)"
+    ],
+    "views": 856906,
+    "score": 78
+   },
+   {
+    "name": "The Gambia",
+    "aliases": [
+     "Islamic Republic of the Gambia",
+     "Republic of the Gambia",
+     "Gambia"
+    ],
+    "views": 829369,
+    "score": 79
+   },
+   {
+    "name": "Chad",
+    "aliases": [
+     "Republic of Chad",
+     "td",
+     "CHA",
+     "GUM"
+    ],
+    "views": 819190,
+    "score": 81
+   },
+   {
+    "name": "Lesotho",
+    "aliases": [
+     "Kingdom of Lesotho",
+     "ls",
+     "The Mountain Kingdom"
+    ],
+    "views": 817842,
+    "score": 83
+   },
+   {
+    "name": "Zambia",
+    "aliases": [
+     "Republic of Zambia",
+     "Zed"
+    ],
+    "views": 814708,
+    "score": 85
+   },
+   {
+    "name": "Burundi",
+    "aliases": [
+     "Republic of Burundi",
+     "bi",
+     "Republika y'Uburundi",
+     "Gouvernement du Burundi"
+    ],
+    "views": 791649,
+    "score": 87
+   },
+   {
+    "name": "Guinea",
+    "aliases": [
+     "Guinea-Conakry",
+     "Republic of Guinea",
+     "gn",
+     "GUI"
+    ],
+    "views": 751154,
+    "score": 89
+   },
+   {
+    "name": "Comoros",
+    "aliases": [
+     "Juzur al-Qumur",
+     "Juzur al-Qamar",
+     "Union of the Comoros",
+     "Udzima wa Komori",
+     "Union des Comores",
+     "al-Ittiḥād al-Qumurī",
+     "km",
+     "Massiwa ya komori",
+     "ouvoimoja wakomori",
+     "the Comoros"
+    ],
+    "views": 716182,
+    "score": 91
+   },
+   {
+    "name": "Guinea-Bissau",
+    "aliases": [
+     "Republic of Guinea-Bissau",
+     "gw",
+     "GBS"
+    ],
+    "views": 694586,
+    "score": 93
+   },
+   {
+    "name": "Gabon",
+    "aliases": [
+     "Gabonese Republic",
+     "République Gabonaise",
+     "ga",
+     "Republique Gabonaise",
+     "GAB"
+    ],
+    "views": 692591,
+    "score": 94
+   },
+   {
+    "name": "Malawi",
+    "aliases": [
+     "Republic of Malawi",
+     "mw"
+    ],
+    "views": 673826,
+    "score": 96
+   },
+   {
+    "name": "São Tomé and Príncipe",
+    "aliases": [
+     "Democratic Republic of São Tomé and Príncipe",
+     "São Tomé og Príncipe",
+     "Sao Tome and Principe",
+     "st",
+     "Sao Tome & Principe"
+    ],
+    "views": 660131,
+    "score": 98
+   },
+   {
+    "name": "Togo",
+    "aliases": [
+     "Togolese Republic",
+     "tg"
+    ],
+    "views": 643958,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country in Europe",
+  "answers": [
+   {
+    "name": "United Kingdom",
+    "aliases": [
+     "United Kingdom of Great Britain and Northern Ireland",
+     "U K",
+     "G B",
+     "Great Britain",
+     "Great Britain and Northern Ireland",
+     "the United Kingdom of Great Britain and Northern Ireland",
+     "the UK",
+     "the United Kingdom"
+    ],
+    "views": 6801610,
+    "score": 1
+   },
+   {
+    "name": "Russia",
+    "aliases": [
+     "Russian Federation"
+    ],
+    "views": 4214484,
+    "score": 3
+   },
+   {
+    "name": "Germany",
+    "aliases": [
+     "Federal Republic of Germany",
+     "DE",
+     "DEU",
+     "FRG",
+     "BRD"
+    ],
+    "views": 4105505,
+    "score": 5
+   },
+   {
+    "name": "Spain",
+    "aliases": [
+     "Kingdom of Spain"
+    ],
+    "views": 3670408,
+    "score": 7
+   },
+   {
+    "name": "Turkey",
+    "aliases": [
+     "Republic of Türkiye",
+     "Republic of Turkey"
+    ],
+    "views": 3643053,
+    "score": 9
+   },
+   {
+    "name": "France",
+    "aliases": [
+     "French Republic"
+    ],
+    "views": 3502476,
+    "score": 11
+   },
+   {
+    "name": "Czech Republic",
+    "aliases": [
+     "Czechia",
+     "the Czech Republic"
+    ],
+    "views": 3209642,
+    "score": 13
+   },
+   {
+    "name": "Bosnia and Herzegovina",
+    "aliases": [
+     "Bosnia-Herzegovina",
+     "Bosnia & Herzegovina",
+     "ba",
+     "Bosnia and Hercegovina",
+     "B&H"
+    ],
+    "views": 2932132,
+    "score": 15
+   },
+   {
+    "name": "Switzerland",
+    "aliases": [
+     "Swiss Confederation",
+     "Swiss",
+     "Confoederatio Helvetica"
+    ],
+    "views": 2720077,
+    "score": 17
+   },
+   {
+    "name": "Kazakhstan",
+    "aliases": [
+     "Republic of Kazakhstan",
+     "kz",
+     "Republic of Qazaqstan"
+    ],
+    "views": 2694291,
+    "score": 20
+   },
+   {
+    "name": "Italy",
+    "aliases": [
+     "Italian Republic",
+     "Republic of Italy"
+    ],
+    "views": 2678550,
+    "score": 22
+   },
+   {
+    "name": "Norway",
+    "aliases": [
+     "Kingdom of Norway"
+    ],
+    "views": 2663397,
+    "score": 24
+   },
+   {
+    "name": "Poland",
+    "aliases": [
+     "Republic of Poland"
+    ],
+    "views": 2579074,
+    "score": 26
+   },
+   {
+    "name": "Cyprus",
+    "aliases": [
+     "Greek Cypriot State",
+     "Republic of Cyprus",
+     "Greek Administration of Southern Cyprus"
+    ],
+    "views": 2525644,
+    "score": 28
+   },
+   {
+    "name": "Sweden",
+    "aliases": [
+     "Kingdom of Sweden",
+     "se",
+     "Swedish Kingdom"
+    ],
+    "views": 2497132,
+    "score": 30
+   },
+   {
+    "name": "Ukraine",
+    "aliases": [
+     "Ukrainia",
+     "Ukr.",
+     "Ukraïna"
+    ],
+    "views": 2474671,
+    "score": 32
+   },
+   {
+    "name": "Monaco",
+    "aliases": [
+     "Principality of Monaco",
+     "mc",
+     "Fort-Hercule",
+     "Principality and Diocese of Monaco",
+     "Principauté de Monaco",
+     "Mùnegu",
+     "Prinçipatu de Mùnegu",
+     "Principato di Monaco",
+     "Principatu de Mu̍negu"
+    ],
+    "views": 2429385,
+    "score": 34
+   },
+   {
+    "name": "Portugal",
+    "aliases": [
+     "Portuguese Republic",
+     "POR"
+    ],
+    "views": 2414954,
+    "score": 36
+   },
+   {
+    "name": "Georgia",
+    "aliases": [
+     "Republic of Georgia",
+     "Georgia (country)",
+     "Georgia (Sakartvelo)",
+     "Sakartvelo"
+    ],
+    "views": 2374963,
+    "score": 38
+   },
+   {
+    "name": "Croatia",
+    "aliases": [
+     "Republic of Croatia",
+     "RH"
+    ],
+    "views": 2285471,
+    "score": 40
+   },
+   {
+    "name": "Malta",
+    "aliases": [
+     "Republic of Malta"
+    ],
+    "views": 2282743,
+    "score": 42
+   },
+   {
+    "name": "Belgium",
+    "aliases": [
+     "Kingdom of Belgium"
+    ],
+    "views": 2221773,
+    "score": 44
+   },
+   {
+    "name": "Albania",
+    "aliases": [
+     "Republic of Albania",
+     "Shqipërisë",
+     "People's Socialist Republic of Albania",
+     "People's Republic of Albania",
+     "Republika Popullore Socialiste e Shqiperise",
+     "Republika Popullore e Shqiperise"
+    ],
+    "views": 2193970,
+    "score": 46
+   },
+   {
+    "name": "Serbia",
+    "aliases": [
+     "Republic of Serbia",
+     "RS"
+    ],
+    "views": 2110505,
+    "score": 48
+   },
+   {
+    "name": "Kosovo",
+    "aliases": [
+     "Republic of Kosovo",
+     "RKS"
+    ],
+    "views": 2033636,
+    "score": 51
+   },
+   {
+    "name": "Iceland",
+    "aliases": [
+     "Republic of Iceland",
+     "Ysland",
+     "Isl.",
+     "Icelandic republic"
+    ],
+    "views": 2021223,
+    "score": 53
+   },
+   {
+    "name": "Hungary",
+    "aliases": [],
+    "views": 1993985,
+    "score": 55
+   },
+   {
+    "name": "Greece",
+    "aliases": [
+     "Hellenic Republic",
+     "gr",
+     "el",
+     "Greek Republic",
+     "Hellas, Greece"
+    ],
+    "views": 1908134,
+    "score": 57
+   },
+   {
+    "name": "Belarus",
+    "aliases": [
+     "White Russia",
+     "White Ruthenia",
+     "Republic of Belarus",
+     "by",
+     "Byeloruss",
+     "Bielorussia",
+     "Belorussia",
+     "Byelorussia",
+     "Respublika Belarus'",
+     "Respublika Bielaruś",
+     "Bielaruś"
+    ],
+    "views": 1878885,
+    "score": 59
+   },
+   {
+    "name": "Romania",
+    "aliases": [
+     "Roumania",
+     "Rumania"
+    ],
+    "views": 1876787,
+    "score": 61
+   },
+   {
+    "name": "Austria",
+    "aliases": [
+     "Republic of Austria"
+    ],
+    "views": 1872125,
+    "score": 63
+   },
+   {
+    "name": "Montenegro",
+    "aliases": [
+     "Republic of Montenegro",
+     "Cernogoria"
+    ],
+    "views": 1863194,
+    "score": 65
+   },
+   {
+    "name": "Finland",
+    "aliases": [
+     "Republic of Finland",
+     "Finnia",
+     "Land of Thousand Lakes",
+     "fi",
+     "Suomen tasavalta",
+     "Republiken Finland"
+    ],
+    "views": 1855511,
+    "score": 67
+   },
+   {
+    "name": "Bulgaria",
+    "aliases": [
+     "Republic of Bulgaria",
+     "Bulgarian Republic"
+    ],
+    "views": 1807765,
+    "score": 69
+   },
+   {
+    "name": "Lithuania",
+    "aliases": [
+     "Republic of Lithuania"
+    ],
+    "views": 1735372,
+    "score": 71
+   },
+   {
+    "name": "Republic of Ireland",
+    "aliases": [
+     "Southern Ireland",
+     "Irish Republic"
+    ],
+    "views": 1689633,
+    "score": 73
+   },
+   {
+    "name": "Liechtenstein",
+    "aliases": [
+     "Principality of Liechtenstein",
+     "FL",
+     "li"
+    ],
+    "views": 1680903,
+    "score": 75
+   },
+   {
+    "name": "Slovenia",
+    "aliases": [
+     "Slovenija",
+     "si",
+     "svn",
+     "slo",
+     "Republic of Slovenia"
+    ],
+    "views": 1589889,
+    "score": 77
+   },
+   {
+    "name": "Luxembourg",
+    "aliases": [
+     "Grand Duchy of Luxembourg"
+    ],
+    "views": 1585682,
+    "score": 79
+   },
+   {
+    "name": "North Macedonia",
+    "aliases": [
+     "Republic of North Macedonia",
+     "FYR Macedonia",
+     "Former Yugoslav Republic of Macedonia",
+     "Republic of Macedonia",
+     "MK",
+     "MKD",
+     "Makedonia",
+     "Macedonia",
+     "NM"
+    ],
+    "views": 1542398,
+    "score": 81
+   },
+   {
+    "name": "Slovakia",
+    "aliases": [
+     "Slovak Republic",
+     "SVK",
+     "SK"
+    ],
+    "views": 1523459,
+    "score": 83
+   },
+   {
+    "name": "Latvia",
+    "aliases": [
+     "lv",
+     "Leţmо̄ Vabāmо̄",
+     "Leţmо̄",
+     "Republic of Latvia",
+     "Latvian Republic",
+     "Latvija",
+     "Latveja",
+     "Latvijas Republika",
+     "Latvejas Republika"
+    ],
+    "views": 1512296,
+    "score": 86
+   },
+   {
+    "name": "Vatican City",
+    "aliases": [
+     "Vatican City State",
+     "Papal State",
+     "Vatican",
+     "The Vatican",
+     "Status Civitatis Vaticanae",
+     "Stato della Città del Vaticano",
+     "Città del Vaticano",
+     "State of Vatican City",
+     "Holy See"
+    ],
+    "views": 1443604,
+    "score": 88
+   },
+   {
+    "name": "Estonia",
+    "aliases": [
+     "Republic of Estonia",
+     "Estland",
+     "ee",
+     "Eesti Vabariik"
+    ],
+    "views": 1425218,
+    "score": 90
+   },
+   {
+    "name": "Andorra",
+    "aliases": [
+     "Principality of Andorra",
+     "Principality of the Valleys of Andorra"
+    ],
+    "views": 1378656,
+    "score": 92
+   },
+   {
+    "name": "Moldova",
+    "aliases": [
+     "Republic of Moldova"
+    ],
+    "views": 1304920,
+    "score": 94
+   },
+   {
+    "name": "San Marino",
+    "aliases": [
+     "sm",
+     "Most Serene Republic of San Marino"
+    ],
+    "views": 1180114,
+    "score": 96
+   },
+   {
+    "name": "Kingdom of the Netherlands",
+    "aliases": [
+     "Netherlands",
+     "the Netherlands",
+     "Nederlanden",
+     "Kingdom of Netherlands"
+    ],
+    "views": 690372,
+    "score": 98
+   },
+   {
+    "name": "Kingdom of Denmark",
+    "aliases": [
+     "Realm of Denmark",
+     "Denmark",
+     "Danmarks Rige",
+     "Danmarkar Ríki",
+     "Danmarkip Naalagaaffik",
+     "Kongeriget Danmark",
+     "Kongsríki Danmarkar",
+     "Kunngeqarfik Danmarki",
+     "Danish Commonwealth",
+     "Danish Realm"
+    ],
+    "views": 517586,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country in Asia",
+  "answers": [
+   {
+    "name": "Iran",
+    "aliases": [
+     "Islamic Republic of Iran",
+     "ir",
+     "Islamic Rep. Iran",
+     "IRI"
+    ],
+    "views": 8490710,
+    "score": 1
+   },
+   {
+    "name": "India",
+    "aliases": [
+     "Republic of India",
+     "Bharatvarsh",
+     "Hindustan",
+     "Bharata",
+     "Hindoostan",
+     "Indostan",
+     "Bharat Ganarajya",
+     "Al Hind",
+     "Tianzhu",
+     "Tenjiku"
+    ],
+    "views": 6206484,
+    "score": 3
+   },
+   {
+    "name": "Israel",
+    "aliases": [
+     "State of Israel",
+     "il",
+     "Yisrael"
+    ],
+    "views": 5091966,
+    "score": 5
+   },
+   {
+    "name": "People's Republic of China",
+    "aliases": [
+     "Red China",
+     "PR China",
+     "Communist China",
+     "China PR",
+     "cn",
+     "The PRC",
+     "P.R.C.",
+     "the People's Republic of China",
+     "China"
+    ],
+    "views": 4729844,
+    "score": 7
+   },
+   {
+    "name": "Russia",
+    "aliases": [
+     "Russian Federation"
+    ],
+    "views": 4214484,
+    "score": 9
+   },
+   {
+    "name": "Japan",
+    "aliases": [
+     "State of Japan",
+     "Land of the Rising Sun",
+     "Nippon-koku",
+     "Nihon-koku",
+     "Iapan",
+     "Iapon",
+     "Land of Rising Sun"
+    ],
+    "views": 4165091,
+    "score": 12
+   },
+   {
+    "name": "Singapore",
+    "aliases": [
+     "Republic of Singapore",
+     "sg",
+     "Singapore City",
+     "Lion City",
+     "Garden City",
+     "S'pore"
+    ],
+    "views": 3928069,
+    "score": 14
+   },
+   {
+    "name": "United Arab Emirates",
+    "aliases": [
+     "U.A.E.",
+     "ae",
+     "Emirates",
+     "the United Arab Emirates",
+     "the UAE",
+     "the U.A.E.",
+     "the Emirates"
+    ],
+    "views": 3685389,
+    "score": 16
+   },
+   {
+    "name": "Turkey",
+    "aliases": [
+     "Republic of Türkiye",
+     "Republic of Turkey"
+    ],
+    "views": 3643053,
+    "score": 18
+   },
+   {
+    "name": "Taiwan",
+    "aliases": [
+     "Taiwan ROC",
+     "The ROC",
+     "Republic of China (Taiwan)",
+     "Chunghwa Minkuo",
+     "Nationalist China",
+     "Chunghwa Minkwo",
+     "Chinese Taipei",
+     "Free China",
+     "Republic of China",
+     "China, Republic of",
+     "Chinese Republic",
+     "TW",
+     "TWN",
+     "Taiwan",
+     "ROC"
+    ],
+    "views": 3556741,
+    "score": 20
+   },
+   {
+    "name": "Pakistan",
+    "aliases": [
+     "Islamic Republic of Pakistan",
+     "Republic of Pakistan",
+     "pk",
+     "Hồi Quốc",
+     "Tây Hồi"
+    ],
+    "views": 3256722,
+    "score": 22
+   },
+   {
+    "name": "Philippines",
+    "aliases": [
+     "Republic of the Philippines",
+     "The Philippines",
+     "Philippine Islands",
+     "RP"
+    ],
+    "views": 3164067,
+    "score": 24
+   },
+   {
+    "name": "Indonesia",
+    "aliases": [
+     "Republic of Indonesia",
+     "id"
+    ],
+    "views": 3021140,
+    "score": 26
+   },
+   {
+    "name": "Saudi Arabia",
+    "aliases": [
+     "Kingdom of Saudi Arabia",
+     "Saudi"
+    ],
+    "views": 2971389,
+    "score": 28
+   },
+   {
+    "name": "North Korea",
+    "aliases": [
+     "kp",
+     "Democratic People's Republic of Korea",
+     "DPRK",
+     "N. Korea",
+     "DPR Korea"
+    ],
+    "views": 2844997,
+    "score": 30
+   },
+   {
+    "name": "Kazakhstan",
+    "aliases": [
+     "Republic of Kazakhstan",
+     "kz",
+     "Republic of Qazaqstan"
+    ],
+    "views": 2694291,
+    "score": 33
+   },
+   {
+    "name": "Bangladesh",
+    "aliases": [
+     "People's Republic of Bangladesh",
+     "bd",
+     "Bangla Desh",
+     "Land of Bengal",
+     "Country of Bengal"
+    ],
+    "views": 2668724,
+    "score": 35
+   },
+   {
+    "name": "Afghanistan",
+    "aliases": [
+     "Affghanistan",
+     "Afghania",
+     "Affghanisthan",
+     "Affghaunistan",
+     "Afghanisthan",
+     "Afghaunistan",
+     "Afghaunistaun"
+    ],
+    "views": 2595949,
+    "score": 37
+   },
+   {
+    "name": "Lebanon",
+    "aliases": [
+     "Lebanese Republic",
+     "lb",
+     "Republic of Lebanon",
+     "Lubnan",
+     "State of Lebanon"
+    ],
+    "views": 2524776,
+    "score": 39
+   },
+   {
+    "name": "Vietnam",
+    "aliases": [
+     "VIE",
+     "SRV",
+     "VNM",
+     "Socialist Republic of Viet Nam"
+    ],
+    "views": 2510986,
+    "score": 41
+   },
+   {
+    "name": "Palestine",
+    "aliases": [
+     "PSE",
+     "State of Palestine"
+    ],
+    "views": 2472651,
+    "score": 43
+   },
+   {
+    "name": "Malaysia",
+    "aliases": [
+     "Federation of Malaysia",
+     "Malaysia Federation"
+    ],
+    "views": 2389515,
+    "score": 45
+   },
+   {
+    "name": "Sri Lanka",
+    "aliases": [
+     "Democratic Socialist Republic of Sri Lanka",
+     "Taprobane",
+     "Serendib",
+     "Ceylan",
+     "lk",
+     "Lanka, Sri",
+     "sri",
+     "lke",
+     "ce",
+     "Srilanka",
+     "SRI"
+    ],
+    "views": 2370578,
+    "score": 47
+   },
+   {
+    "name": "Uzbekistan",
+    "aliases": [
+     "Republic of Uzbekistan"
+    ],
+    "views": 2307557,
+    "score": 49
+   },
+   {
+    "name": "South Korea",
+    "aliases": [
+     "Republic of Korea",
+     "Rep. Korea",
+     "S. Korea",
+     "Korea Republic",
+     "Hanguk",
+     "Daehan Minguk",
+     "Daehanminguk",
+     "Korea (South)",
+     "Choson",
+     "Silla"
+    ],
+    "views": 2298678,
+    "score": 52
+   },
+   {
+    "name": "Nepal",
+    "aliases": [
+     "Federal Democratic Republic of Nepal",
+     "Nipal",
+     "Nekbal",
+     "Nehpal",
+     "Palpou",
+     "Naipala",
+     "Naipála",
+     "Pa-lo-pou",
+     "Pa-le-pou",
+     "Pa-eul-pou",
+     "Paï-pou",
+     "Pai-pou",
+     "Balpo",
+     "Balbo",
+     "Bal-bo",
+     "Bal-po'i yul",
+     "Bal-yul",
+     "Naipál",
+     "Necbal",
+     "Nei-pal",
+     "Népaal",
+     "Nepall",
+     "Nepaul",
+     "Ne-pel",
+     "Nercerri",
+     "Niepal",
+     "Ni-po-lo",
+     "Ni-po-louo",
+     "Palpa",
+     "Balpo-yul",
+     "Nekpal",
+     "Nepál",
+     "Népál"
+    ],
+    "views": 2297309,
+    "score": 54
+   },
+   {
+    "name": "Myanmar",
+    "aliases": [
+     "Republic of the Union of Myanmar",
+     "Union of Burma",
+     "Birmania",
+     "MM",
+     "MMR"
+    ],
+    "views": 2269400,
+    "score": 56
+   },
+   {
+    "name": "Thailand",
+    "aliases": [
+     "Kingdom of Thailand",
+     "th",
+     "Kingdom of Siam",
+     "The Kingdom of Thailand",
+     "The Kingdom of Siam",
+     "Thai",
+     "Ratcha-anachak Thai",
+     "Prathet Thai"
+    ],
+    "views": 2223252,
+    "score": 58
+   },
+   {
+    "name": "Armenia",
+    "aliases": [
+     "Republic of Armenia",
+     "Hayastani Hanrapetut’yun",
+     "Հայաստան"
+    ],
+    "views": 2184697,
+    "score": 60
+   },
+   {
+    "name": "Syria",
+    "aliases": [
+     "Syrian Arab Republic",
+     "Sūriyā"
+    ],
+    "views": 2152266,
+    "score": 62
+   },
+   {
+    "name": "Bahrain",
+    "aliases": [
+     "bh",
+     "Kingdom of Bahrain",
+     "Bahrein Islands",
+     "ISO 3166-1:BH",
+     "Mamlakat al-Baḥrayn",
+     "Dawlat al-Bahrain"
+    ],
+    "views": 2135309,
+    "score": 64
+   },
+   {
+    "name": "Azerbaijan",
+    "aliases": [
+     "Republic of Azerbaijan"
+    ],
+    "views": 2128780,
+    "score": 66
+   },
+   {
+    "name": "Yemen",
+    "aliases": [
+     "Republic of Yemen",
+     "ye",
+     "Rep. Yemen"
+    ],
+    "views": 2026423,
+    "score": 68
+   },
+   {
+    "name": "Iraq",
+    "aliases": [
+     "Republic of Iraq",
+     "iq"
+    ],
+    "views": 1973204,
+    "score": 71
+   },
+   {
+    "name": "Oman",
+    "aliases": [
+     "om",
+     "Sultanate of Oman",
+     "omn",
+     "Uman"
+    ],
+    "views": 1969361,
+    "score": 73
+   },
+   {
+    "name": "Maldives",
+    "aliases": [
+     "mv",
+     "Republic of Maldives",
+     "MDV"
+    ],
+    "views": 1811156,
+    "score": 75
+   },
+   {
+    "name": "Qatar",
+    "aliases": [
+     "qa",
+     "State of Qatar",
+     "qat"
+    ],
+    "views": 1788853,
+    "score": 77
+   },
+   {
+    "name": "Kyrgyzstan",
+    "aliases": [
+     "Kyrgyz Republic",
+     "kg"
+    ],
+    "views": 1726088,
+    "score": 79
+   },
+   {
+    "name": "Mongolia",
+    "aliases": [
+     "Mongol State",
+     "State of Mongolia"
+    ],
+    "views": 1649381,
+    "score": 81
+   },
+   {
+    "name": "Jordan",
+    "aliases": [
+     "Hashemite Kingdom of Jordan",
+     "Kingdom of Jordan",
+     "Yarden",
+     "Giordania",
+     "ISO 3166-1:JO",
+     "HKJ",
+     "State of Jordan"
+    ],
+    "views": 1631483,
+    "score": 83
+   },
+   {
+    "name": "Cambodia",
+    "aliases": [
+     "Kingdom of Cambodia",
+     "kh",
+     "Kampuchea",
+     "Camboya",
+     "Campuchia",
+     "Kamboja",
+     "Kambodzha"
+    ],
+    "views": 1498030,
+    "score": 85
+   },
+   {
+    "name": "Turkmenistan",
+    "aliases": [
+     "Turkmenia",
+     "tm"
+    ],
+    "views": 1492618,
+    "score": 87
+   },
+   {
+    "name": "Kuwait",
+    "aliases": [
+     "State of Kuwait",
+     "kw"
+    ],
+    "views": 1438546,
+    "score": 89
+   },
+   {
+    "name": "Bhutan",
+    "aliases": [
+     "Kingdom of Bhutan",
+     "BHU"
+    ],
+    "views": 1377605,
+    "score": 92
+   },
+   {
+    "name": "Brunei",
+    "aliases": [
+     "bn",
+     "Nation of Brunei, the Abode of Peace",
+     "Negara Brunei Darussalam"
+    ],
+    "views": 1357530,
+    "score": 94
+   },
+   {
+    "name": "Laos",
+    "aliases": [
+     "Lao People's Democratic Republic",
+     "la",
+     "Lao PDR"
+    ],
+    "views": 1188147,
+    "score": 96
+   },
+   {
+    "name": "Tajikistan",
+    "aliases": [
+     "Republic of Tajikistan",
+     "tj"
+    ],
+    "views": 1108486,
+    "score": 98
+   },
+   {
+    "name": "Timor-Leste",
+    "aliases": [
+     "Democratic Republic of Timor-Leste",
+     "East Timor"
+    ],
+    "views": 1065216,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country in South America",
+  "answers": [
+   {
+    "name": "Venezuela",
+    "aliases": [
+     "Bolivarian Republic of Venezuela",
+     "BR Venezuela",
+     "Republic of Venezuela"
+    ],
+    "views": 5375636,
+    "score": 1
+   },
+   {
+    "name": "Argentina",
+    "aliases": [
+     "Argentine Republic",
+     "Republic of Argentina",
+     "Republica Argentina"
+    ],
+    "views": 3785202,
+    "score": 10
+   },
+   {
+    "name": "Brazil",
+    "aliases": [
+     "Federative Republic of Brazil"
+    ],
+    "views": 3459559,
+    "score": 19
+   },
+   {
+    "name": "Colombia",
+    "aliases": [
+     "Republic of Colombia",
+     "The Republic of Colombia",
+     "Colombiá"
+    ],
+    "views": 2143489,
+    "score": 28
+   },
+   {
+    "name": "Guyana",
+    "aliases": [
+     "Co-operative Republic of Guyana",
+     "gy",
+     "Republic of Guyana"
+    ],
+    "views": 1894836,
+    "score": 37
+   },
+   {
+    "name": "Paraguay",
+    "aliases": [
+     "Republic of Paraguay",
+     "Heart of South America"
+    ],
+    "views": 1580086,
+    "score": 46
+   },
+   {
+    "name": "Uruguay",
+    "aliases": [
+     "uy",
+     "URU",
+     "Oriental Republic of Uruguay",
+     "Eastern Republic of Uruguay"
+    ],
+    "views": 1555339,
+    "score": 55
+   },
+   {
+    "name": "Suriname",
+    "aliases": [
+     "Surinam",
+     "Republic of Suriname",
+     "Republic of Surinam",
+     "Dutch Guiana",
+     "sr",
+     "Surrinam"
+    ],
+    "views": 1462327,
+    "score": 64
+   },
+   {
+    "name": "Chile",
+    "aliases": [
+     "Republic of Chile",
+     "CHI"
+    ],
+    "views": 1456120,
+    "score": 73
+   },
+   {
+    "name": "Ecuador",
+    "aliases": [
+     "Republic of Ecuador",
+     "Republic of the Equator",
+     "Republic of Equator",
+     "The Ecuadorian State"
+    ],
+    "views": 1293293,
+    "score": 82
+   },
+   {
+    "name": "Peru",
+    "aliases": [
+     "pe",
+     "Republic of Peru",
+     "Republica del Peru",
+     "per"
+    ],
+    "views": 1290779,
+    "score": 91
+   },
+   {
+    "name": "Bolivia",
+    "aliases": [
+     "Plurinational State of Bolivia",
+     "Republic of Bolivia",
+     "Bolivia (Plurinational State of)"
+    ],
+    "views": 1142762,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a landlocked country",
+  "answers": [
+   {
+    "name": "Czech Republic",
+    "aliases": [
+     "Czechia",
+     "the Czech Republic"
+    ],
+    "views": 3209642,
+    "score": 1
+   },
+   {
+    "name": "Switzerland",
+    "aliases": [
+     "Swiss Confederation",
+     "Swiss",
+     "Confoederatio Helvetica"
+    ],
+    "views": 2720077,
+    "score": 4
+   },
+   {
+    "name": "Kazakhstan",
+    "aliases": [
+     "Republic of Kazakhstan",
+     "kz",
+     "Republic of Qazaqstan"
+    ],
+    "views": 2694291,
+    "score": 6
+   },
+   {
+    "name": "Afghanistan",
+    "aliases": [
+     "Affghanistan",
+     "Afghania",
+     "Affghanisthan",
+     "Affghaunistan",
+     "Afghanisthan",
+     "Afghaunistan",
+     "Afghaunistaun"
+    ],
+    "views": 2595949,
+    "score": 9
+   },
+   {
+    "name": "Nepal",
+    "aliases": [
+     "Federal Democratic Republic of Nepal",
+     "Nipal",
+     "Nekbal",
+     "Nehpal",
+     "Palpou",
+     "Naipala",
+     "Naipála",
+     "Pa-lo-pou",
+     "Pa-le-pou",
+     "Pa-eul-pou",
+     "Paï-pou",
+     "Pai-pou",
+     "Balpo",
+     "Balbo",
+     "Bal-bo",
+     "Bal-po'i yul",
+     "Bal-yul",
+     "Naipál",
+     "Necbal",
+     "Nei-pal",
+     "Népaal",
+     "Nepall",
+     "Nepaul",
+     "Ne-pel",
+     "Nercerri",
+     "Niepal",
+     "Ni-po-lo",
+     "Ni-po-louo",
+     "Palpa",
+     "Balpo-yul",
+     "Nekpal",
+     "Nepál",
+     "Népál"
+    ],
+    "views": 2297309,
+    "score": 12
+   },
+   {
+    "name": "Serbia",
+    "aliases": [
+     "Republic of Serbia",
+     "RS"
+    ],
+    "views": 2110505,
+    "score": 14
+   },
+   {
+    "name": "Kosovo",
+    "aliases": [
+     "Republic of Kosovo",
+     "RKS"
+    ],
+    "views": 2033636,
+    "score": 17
+   },
+   {
+    "name": "Hungary",
+    "aliases": [],
+    "views": 1993985,
+    "score": 20
+   },
+   {
+    "name": "Ethiopia",
+    "aliases": [
+     "Federal Democratic Republic of Ethiopia",
+     "et"
+    ],
+    "views": 1943660,
+    "score": 22
+   },
+   {
+    "name": "Belarus",
+    "aliases": [
+     "White Russia",
+     "White Ruthenia",
+     "Republic of Belarus",
+     "by",
+     "Byeloruss",
+     "Bielorussia",
+     "Belorussia",
+     "Byelorussia",
+     "Respublika Belarus'",
+     "Respublika Bielaruś",
+     "Bielaruś"
+    ],
+    "views": 1878885,
+    "score": 25
+   },
+   {
+    "name": "Austria",
+    "aliases": [
+     "Republic of Austria"
+    ],
+    "views": 1872125,
+    "score": 28
+   },
+   {
+    "name": "Burkina Faso",
+    "aliases": [
+     "bf",
+     "Republic of Upper Volta (-1984)",
+     "Republic of Burkina Faso"
+    ],
+    "views": 1774201,
+    "score": 30
+   },
+   {
+    "name": "Kyrgyzstan",
+    "aliases": [
+     "Kyrgyz Republic",
+     "kg"
+    ],
+    "views": 1726088,
+    "score": 33
+   },
+   {
+    "name": "Mongolia",
+    "aliases": [
+     "Mongol State",
+     "State of Mongolia"
+    ],
+    "views": 1649381,
+    "score": 36
+   },
+   {
+    "name": "Luxembourg",
+    "aliases": [
+     "Grand Duchy of Luxembourg"
+    ],
+    "views": 1585682,
+    "score": 38
+   },
+   {
+    "name": "North Macedonia",
+    "aliases": [
+     "Republic of North Macedonia",
+     "FYR Macedonia",
+     "Former Yugoslav Republic of Macedonia",
+     "Republic of Macedonia",
+     "MK",
+     "MKD",
+     "Makedonia",
+     "Macedonia",
+     "NM"
+    ],
+    "views": 1542398,
+    "score": 41
+   },
+   {
+    "name": "Slovakia",
+    "aliases": [
+     "Slovak Republic",
+     "SVK",
+     "SK"
+    ],
+    "views": 1523459,
+    "score": 44
+   },
+   {
+    "name": "Zimbabwe",
+    "aliases": [
+     "Republic of Zimbabwe",
+     "Southern Rhodesia",
+     "Rhodesia",
+     "Zimbabwe Rhodesia"
+    ],
+    "views": 1496864,
+    "score": 46
+   },
+   {
+    "name": "Turkmenistan",
+    "aliases": [
+     "Turkmenia",
+     "tm"
+    ],
+    "views": 1492618,
+    "score": 49
+   },
+   {
+    "name": "Eswatini",
+    "aliases": [
+     "sz",
+     "Umbuso weSwatini",
+     "eSwatini",
+     "Kingdom of Swaziland"
+    ],
+    "views": 1458002,
+    "score": 52
+   },
+   {
+    "name": "Vatican City",
+    "aliases": [
+     "Vatican City State",
+     "Papal State",
+     "Vatican",
+     "The Vatican",
+     "Status Civitatis Vaticanae",
+     "Stato della Città del Vaticano",
+     "Città del Vaticano",
+     "State of Vatican City",
+     "Holy See"
+    ],
+    "views": 1443604,
+    "score": 55
+   },
+   {
+    "name": "Bhutan",
+    "aliases": [
+     "Kingdom of Bhutan",
+     "BHU"
+    ],
+    "views": 1377605,
+    "score": 57
+   },
+   {
+    "name": "Uganda",
+    "aliases": [
+     "Republic of Uganda",
+     "ug",
+     "The Republic of Uganda",
+     "Ugandah",
+     "+256",
+     "Ouganda",
+     "Pearl of Africa"
+    ],
+    "views": 1318673,
+    "score": 60
+   },
+   {
+    "name": "Moldova",
+    "aliases": [
+     "Republic of Moldova"
+    ],
+    "views": 1304920,
+    "score": 63
+   },
+   {
+    "name": "Laos",
+    "aliases": [
+     "Lao People's Democratic Republic",
+     "la",
+     "Lao PDR"
+    ],
+    "views": 1188147,
+    "score": 65
+   },
+   {
+    "name": "Mali",
+    "aliases": [
+     "Republic of Mali",
+     "ml"
+    ],
+    "views": 1184876,
+    "score": 68
+   },
+   {
+    "name": "San Marino",
+    "aliases": [
+     "sm",
+     "Most Serene Republic of San Marino"
+    ],
+    "views": 1180114,
+    "score": 71
+   },
+   {
+    "name": "Bolivia",
+    "aliases": [
+     "Plurinational State of Bolivia",
+     "Republic of Bolivia",
+     "Bolivia (Plurinational State of)"
+    ],
+    "views": 1142762,
+    "score": 73
+   },
+   {
+    "name": "South Sudan",
+    "aliases": [
+     "Republic of South Sudan",
+     "Southern Sudan",
+     "ss"
+    ],
+    "views": 1114510,
+    "score": 76
+   },
+   {
+    "name": "Tajikistan",
+    "aliases": [
+     "Republic of Tajikistan",
+     "tj"
+    ],
+    "views": 1108486,
+    "score": 79
+   },
+   {
+    "name": "Niger",
+    "aliases": [
+     "Republic of Niger",
+     "Republic Niger",
+     "ne",
+     "The Niger",
+     "Republic of the Niger"
+    ],
+    "views": 939581,
+    "score": 81
+   },
+   {
+    "name": "Botswana",
+    "aliases": [
+     "bw",
+     "Republic of Botswana",
+     "Lefatshe la Botswana"
+    ],
+    "views": 928342,
+    "score": 84
+   },
+   {
+    "name": "Central African Republic",
+    "aliases": [
+     "Central Africa",
+     "cf"
+    ],
+    "views": 890749,
+    "score": 87
+   },
+   {
+    "name": "Chad",
+    "aliases": [
+     "Republic of Chad",
+     "td",
+     "CHA",
+     "GUM"
+    ],
+    "views": 819190,
+    "score": 89
+   },
+   {
+    "name": "Lesotho",
+    "aliases": [
+     "Kingdom of Lesotho",
+     "ls",
+     "The Mountain Kingdom"
+    ],
+    "views": 817842,
+    "score": 92
+   },
+   {
+    "name": "Zambia",
+    "aliases": [
+     "Republic of Zambia",
+     "Zed"
+    ],
+    "views": 814708,
+    "score": 95
+   },
+   {
+    "name": "Burundi",
+    "aliases": [
+     "Republic of Burundi",
+     "bi",
+     "Republika y'Uburundi",
+     "Gouvernement du Burundi"
+    ],
+    "views": 791649,
+    "score": 97
+   },
+   {
+    "name": "Malawi",
+    "aliases": [
+     "Republic of Malawi",
+     "mw"
+    ],
+    "views": 673826,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name an island country",
+  "answers": [
+   {
+    "name": "Cape Verde",
+    "aliases": [
+     "Republic of Cape Verde",
+     "Republic of Cabo Verde",
+     "Cape Verde Islands"
+    ],
+    "views": 8374860,
+    "score": 1
+   },
+   {
+    "name": "United Kingdom",
+    "aliases": [
+     "United Kingdom of Great Britain and Northern Ireland",
+     "U K",
+     "G B",
+     "Great Britain",
+     "Great Britain and Northern Ireland",
+     "the United Kingdom of Great Britain and Northern Ireland",
+     "the UK",
+     "the United Kingdom"
+    ],
+    "views": 6801610,
+    "score": 3
+   },
+   {
+    "name": "Japan",
+    "aliases": [
+     "State of Japan",
+     "Land of the Rising Sun",
+     "Nippon-koku",
+     "Nihon-koku",
+     "Iapan",
+     "Iapon",
+     "Land of Rising Sun"
+    ],
+    "views": 4165091,
+    "score": 6
+   },
+   {
+    "name": "Singapore",
+    "aliases": [
+     "Republic of Singapore",
+     "sg",
+     "Singapore City",
+     "Lion City",
+     "Garden City",
+     "S'pore"
+    ],
+    "views": 3928069,
+    "score": 8
+   },
+   {
+    "name": "Taiwan",
+    "aliases": [
+     "Taiwan ROC",
+     "The ROC",
+     "Republic of China (Taiwan)",
+     "Chunghwa Minkuo",
+     "Nationalist China",
+     "Chunghwa Minkwo",
+     "Chinese Taipei",
+     "Free China",
+     "Republic of China",
+     "China, Republic of",
+     "Chinese Republic",
+     "TW",
+     "TWN",
+     "Taiwan",
+     "ROC"
+    ],
+    "views": 3556741,
+    "score": 10
+   },
+   {
+    "name": "Philippines",
+    "aliases": [
+     "Republic of the Philippines",
+     "The Philippines",
+     "Philippine Islands",
+     "RP"
+    ],
+    "views": 3164067,
+    "score": 13
+   },
+   {
+    "name": "Indonesia",
+    "aliases": [
+     "Republic of Indonesia",
+     "id"
+    ],
+    "views": 3021140,
+    "score": 15
+   },
+   {
+    "name": "New Zealand",
+    "aliases": [
+     "Dominion of New Zealand",
+     "Aotearoa New Zealand",
+     "NZ",
+     "NZL"
+    ],
+    "views": 2906638,
+    "score": 17
+   },
+   {
+    "name": "Mauritius",
+    "aliases": [
+     "Republic of Mauritius",
+     "Maurice",
+     "Moris",
+     "MU",
+     "MRI"
+    ],
+    "views": 2597970,
+    "score": 20
+   },
+   {
+    "name": "Sri Lanka",
+    "aliases": [
+     "Democratic Socialist Republic of Sri Lanka",
+     "Taprobane",
+     "Serendib",
+     "Ceylan",
+     "lk",
+     "Lanka, Sri",
+     "sri",
+     "lke",
+     "ce",
+     "Srilanka",
+     "SRI"
+    ],
+    "views": 2370578,
+    "score": 22
+   },
+   {
+    "name": "Cuba",
+    "aliases": [
+     "Republic of Cuba",
+     "cu"
+    ],
+    "views": 2161716,
+    "score": 25
+   },
+   {
+    "name": "Bahrain",
+    "aliases": [
+     "bh",
+     "Kingdom of Bahrain",
+     "Bahrein Islands",
+     "ISO 3166-1:BH",
+     "Mamlakat al-Baḥrayn",
+     "Dawlat al-Bahrain"
+    ],
+    "views": 2135309,
+    "score": 27
+   },
+   {
+    "name": "Iceland",
+    "aliases": [
+     "Republic of Iceland",
+     "Ysland",
+     "Isl.",
+     "Icelandic republic"
+    ],
+    "views": 2021223,
+    "score": 29
+   },
+   {
+    "name": "Maldives",
+    "aliases": [
+     "mv",
+     "Republic of Maldives",
+     "MDV"
+    ],
+    "views": 1811156,
+    "score": 32
+   },
+   {
+    "name": "Haiti",
+    "aliases": [
+     "Republic of Haiti",
+     "ht",
+     "Hayti",
+     "Haitian Republic",
+     "Ayiti",
+     "HAI"
+    ],
+    "views": 1703661,
+    "score": 34
+   },
+   {
+    "name": "Republic of Ireland",
+    "aliases": [
+     "Southern Ireland",
+     "Irish Republic"
+    ],
+    "views": 1689633,
+    "score": 36
+   },
+   {
+    "name": "Dominican Republic",
+    "aliases": [
+     "República Dominicana",
+     "RD",
+     "Republica Dominicana",
+     "Dominicana",
+     "DomRep"
+    ],
+    "views": 1586257,
+    "score": 39
+   },
+   {
+    "name": "Seychelles",
+    "aliases": [
+     "Republic of Seychelles",
+     "sc",
+     "SEY"
+    ],
+    "views": 1489834,
+    "score": 41
+   },
+   {
+    "name": "Madagascar",
+    "aliases": [
+     "mg",
+     "Republic of Madagascar",
+     "Malagaskar",
+     "Malagascar"
+    ],
+    "views": 1485484,
+    "score": 43
+   },
+   {
+    "name": "Papua New Guinea",
+    "aliases": [
+     "Independent State of Papua New Guinea"
+    ],
+    "views": 1431448,
+    "score": 46
+   },
+   {
+    "name": "Fiji",
+    "aliases": [
+     "Republic of Fiji",
+     "fj",
+     "Republic of the Fiji Islands",
+     "Viti",
+     "Fijī",
+     "Matanitu Tugalala o Viti",
+     "Fijī Gaṇarājya"
+    ],
+    "views": 1349691,
+    "score": 48
+   },
+   {
+    "name": "Kiribati",
+    "aliases": [
+     "Republic of Kiribati",
+     "ki"
+    ],
+    "views": 1333298,
+    "score": 51
+   },
+   {
+    "name": "Nauru",
+    "aliases": [
+     "Pleasant Island",
+     "Republic of Naoero",
+     "Republic of Nauru",
+     "Naoero"
+    ],
+    "views": 1285478,
+    "score": 53
+   },
+   {
+    "name": "Jamaica",
+    "aliases": [
+     "JA",
+     "Commonwealth of Jamaica"
+    ],
+    "views": 1284433,
+    "score": 55
+   },
+   {
+    "name": "Trinidad and Tobago",
+    "aliases": [
+     "Republic of Trinidad and Tobago",
+     "tt",
+     "Trinidad & Tobago"
+    ],
+    "views": 1235526,
+    "score": 58
+   },
+   {
+    "name": "Barbados",
+    "aliases": [
+     "bb",
+     "BAR",
+     "Barbadoes"
+    ],
+    "views": 1138469,
+    "score": 60
+   },
+   {
+    "name": "Timor-Leste",
+    "aliases": [
+     "Democratic Republic of Timor-Leste",
+     "East Timor"
+    ],
+    "views": 1065216,
+    "score": 62
+   },
+   {
+    "name": "Vanuatu",
+    "aliases": [
+     "Republic of Vanuatu",
+     "vu",
+     "vut",
+     "van",
+     "VAN"
+    ],
+    "views": 998646,
+    "score": 65
+   },
+   {
+    "name": "Samoa",
+    "aliases": [
+     "Western Samoa",
+     "Independent State of Samoa",
+     "ws",
+     "SAM"
+    ],
+    "views": 870981,
+    "score": 67
+   },
+   {
+    "name": "Grenada",
+    "aliases": [
+     "gd",
+     "GRN"
+    ],
+    "views": 868763,
+    "score": 69
+   },
+   {
+    "name": "Palau",
+    "aliases": [
+     "Republic of Palau",
+     "Belau",
+     "Pelew",
+     "pw",
+     "Republic of Belau",
+     "Pelew islands",
+     "Peeloo",
+     "Pellew"
+    ],
+    "views": 868143,
+    "score": 72
+   },
+   {
+    "name": "Saint Lucia",
+    "aliases": [
+     "lc",
+     "St. Lucia",
+     "St Lucia",
+     "Iyonola",
+     "Hewanorra",
+     "lca"
+    ],
+    "views": 824737,
+    "score": 74
+   },
+   {
+    "name": "Tonga",
+    "aliases": [
+     "to",
+     "Kingdom of Tonga",
+     "Friendly Islands",
+     "Tonga Islands"
+    ],
+    "views": 784256,
+    "score": 76
+   },
+   {
+    "name": "Dominica",
+    "aliases": [
+     "Commonwealth of Dominica",
+     "The Commonwealth of Dominica",
+     "dm",
+     "DOM",
+     "Wai‘tu kubuli",
+     "Wai'tu kubuli",
+     "Island of Dominica"
+    ],
+    "views": 747685,
+    "score": 79
+   },
+   {
+    "name": "Tuvalu",
+    "aliases": [
+     "Ellice Islands",
+     "tv",
+     "TUV"
+    ],
+    "views": 738097,
+    "score": 81
+   },
+   {
+    "name": "Saint Kitts and Nevis",
+    "aliases": [
+     "Saint Christopher and Nevis",
+     "Federation of Saint Christopher and Nevis",
+     "Federation of Saint Kitts and Nevis",
+     "St. Kitts and Nevis",
+     "St. Kitts & Nevis",
+     "St Kitts and Nevis",
+     "St Kitts & Nevis",
+     "Kitts and Nevis",
+     "Kitts & Nevis"
+    ],
+    "views": 722497,
+    "score": 83
+   },
+   {
+    "name": "Comoros",
+    "aliases": [
+     "Juzur al-Qumur",
+     "Juzur al-Qamar",
+     "Union of the Comoros",
+     "Udzima wa Komori",
+     "Union des Comores",
+     "al-Ittiḥād al-Qumurī",
+     "km",
+     "Massiwa ya komori",
+     "ouvoimoja wakomori",
+     "the Comoros"
+    ],
+    "views": 716182,
+    "score": 86
+   },
+   {
+    "name": "Marshall Islands",
+    "aliases": [
+     "Republic of the Marshall Islands",
+     "mh"
+    ],
+    "views": 697469,
+    "score": 88
+   },
+   {
+    "name": "São Tomé and Príncipe",
+    "aliases": [
+     "Democratic Republic of São Tomé and Príncipe",
+     "São Tomé og Príncipe",
+     "Sao Tome and Principe",
+     "st",
+     "Sao Tome & Principe"
+    ],
+    "views": 660131,
+    "score": 91
+   },
+   {
+    "name": "Solomon Islands",
+    "aliases": [
+     "sb",
+     "SOL",
+     "the Solomon Islands"
+    ],
+    "views": 611025,
+    "score": 93
+   },
+   {
+    "name": "Antigua and Barbuda",
+    "aliases": [
+     "Antigua & Barbuda",
+     "Antigua–Barbuda",
+     "Antigua-Barbuda"
+    ],
+    "views": 578747,
+    "score": 95
+   },
+   {
+    "name": "Saint Vincent and the Grenadines",
+    "aliases": [
+     "vc",
+     "St. Vincent and the Grenadines",
+     "St Vincent and the Grenadines",
+     "Saint Vincent",
+     "St. Vincent",
+     "St Vincent",
+     "vct"
+    ],
+    "views": 561672,
+    "score": 98
+   },
+   {
+    "name": "Federated States of Micronesia",
+    "aliases": [
+     "Micronesia",
+     "FSM",
+     "fm",
+     "Fed. Sts. Micronesia",
+     "Fed. Sts. of Micronesia",
+     "Federated States of Micronesia, FSM"
+    ],
+    "views": 474339,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name an EU member state",
+  "answers": [
+   {
+    "name": "United Kingdom",
+    "aliases": [
+     "United Kingdom of Great Britain and Northern Ireland",
+     "U K",
+     "G B",
+     "Great Britain",
+     "Great Britain and Northern Ireland",
+     "the United Kingdom of Great Britain and Northern Ireland",
+     "the UK",
+     "the United Kingdom"
+    ],
+    "views": 6801610,
+    "score": 1
+   },
+   {
+    "name": "Germany",
+    "aliases": [
+     "Federal Republic of Germany",
+     "DE",
+     "DEU",
+     "FRG",
+     "BRD"
+    ],
+    "views": 4105505,
+    "score": 5
+   },
+   {
+    "name": "Spain",
+    "aliases": [
+     "Kingdom of Spain"
+    ],
+    "views": 3670408,
+    "score": 9
+   },
+   {
+    "name": "France",
+    "aliases": [
+     "French Republic"
+    ],
+    "views": 3502476,
+    "score": 13
+   },
+   {
+    "name": "Czech Republic",
+    "aliases": [
+     "Czechia",
+     "the Czech Republic"
+    ],
+    "views": 3209642,
+    "score": 17
+   },
+   {
+    "name": "Italy",
+    "aliases": [
+     "Italian Republic",
+     "Republic of Italy"
+    ],
+    "views": 2678550,
+    "score": 21
+   },
+   {
+    "name": "Poland",
+    "aliases": [
+     "Republic of Poland"
+    ],
+    "views": 2579074,
+    "score": 25
+   },
+   {
+    "name": "Cyprus",
+    "aliases": [
+     "Greek Cypriot State",
+     "Republic of Cyprus",
+     "Greek Administration of Southern Cyprus"
+    ],
+    "views": 2525644,
+    "score": 29
+   },
+   {
+    "name": "Sweden",
+    "aliases": [
+     "Kingdom of Sweden",
+     "se",
+     "Swedish Kingdom"
+    ],
+    "views": 2497132,
+    "score": 33
+   },
+   {
+    "name": "Portugal",
+    "aliases": [
+     "Portuguese Republic",
+     "POR"
+    ],
+    "views": 2414954,
+    "score": 37
+   },
+   {
+    "name": "Croatia",
+    "aliases": [
+     "Republic of Croatia",
+     "RH"
+    ],
+    "views": 2285471,
+    "score": 41
+   },
+   {
+    "name": "Malta",
+    "aliases": [
+     "Republic of Malta"
+    ],
+    "views": 2282743,
+    "score": 45
+   },
+   {
+    "name": "Belgium",
+    "aliases": [
+     "Kingdom of Belgium"
+    ],
+    "views": 2221773,
+    "score": 49
+   },
+   {
+    "name": "Hungary",
+    "aliases": [],
+    "views": 1993985,
+    "score": 52
+   },
+   {
+    "name": "Greece",
+    "aliases": [
+     "Hellenic Republic",
+     "gr",
+     "el",
+     "Greek Republic",
+     "Hellas, Greece"
+    ],
+    "views": 1908134,
+    "score": 56
+   },
+   {
+    "name": "Romania",
+    "aliases": [
+     "Roumania",
+     "Rumania"
+    ],
+    "views": 1876787,
+    "score": 60
+   },
+   {
+    "name": "Austria",
+    "aliases": [
+     "Republic of Austria"
+    ],
+    "views": 1872125,
+    "score": 64
+   },
+   {
+    "name": "Finland",
+    "aliases": [
+     "Republic of Finland",
+     "Finnia",
+     "Land of Thousand Lakes",
+     "fi",
+     "Suomen tasavalta",
+     "Republiken Finland"
+    ],
+    "views": 1855511,
+    "score": 68
+   },
+   {
+    "name": "Bulgaria",
+    "aliases": [
+     "Republic of Bulgaria",
+     "Bulgarian Republic"
+    ],
+    "views": 1807765,
+    "score": 72
+   },
+   {
+    "name": "Lithuania",
+    "aliases": [
+     "Republic of Lithuania"
+    ],
+    "views": 1735372,
+    "score": 76
+   },
+   {
+    "name": "Republic of Ireland",
+    "aliases": [
+     "Southern Ireland",
+     "Irish Republic"
+    ],
+    "views": 1689633,
+    "score": 80
+   },
+   {
+    "name": "Slovenia",
+    "aliases": [
+     "Slovenija",
+     "si",
+     "svn",
+     "slo",
+     "Republic of Slovenia"
+    ],
+    "views": 1589889,
+    "score": 84
+   },
+   {
+    "name": "Luxembourg",
+    "aliases": [
+     "Grand Duchy of Luxembourg"
+    ],
+    "views": 1585682,
+    "score": 88
+   },
+   {
+    "name": "Slovakia",
+    "aliases": [
+     "Slovak Republic",
+     "SVK",
+     "SK"
+    ],
+    "views": 1523459,
+    "score": 92
+   },
+   {
+    "name": "Latvia",
+    "aliases": [
+     "lv",
+     "Leţmо̄ Vabāmо̄",
+     "Leţmо̄",
+     "Republic of Latvia",
+     "Latvian Republic",
+     "Latvija",
+     "Latveja",
+     "Latvijas Republika",
+     "Latvejas Republika"
+    ],
+    "views": 1512296,
+    "score": 96
+   },
+   {
+    "name": "Estonia",
+    "aliases": [
+     "Republic of Estonia",
+     "Estland",
+     "ee",
+     "Eesti Vabariik"
+    ],
+    "views": 1425218,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a US state",
+  "answers": [
+   {
+    "name": "Hawaii",
+    "aliases": [
+     "State of Hawaii",
+     "Hawaii State",
+     "The Aloha State",
+     "Hawaii, United States",
+     "Kaimana Hila",
+     "Owyhee",
+     "Owhyhee"
+    ],
+    "views": 2759171,
+    "score": 1
+   },
+   {
+    "name": "California",
+    "aliases": [
+     "State of California",
+     "The Golden State",
+     "California, United States",
+     "Cal.",
+     "Golden State"
+    ],
+    "views": 2611762,
+    "score": 3
+   },
+   {
+    "name": "Texas",
+    "aliases": [
+     "Lone Star State",
+     "Texas, United States",
+     "State of Texas",
+     "US-TX",
+     "Tex."
+    ],
+    "views": 1984782,
+    "score": 5
+   },
+   {
+    "name": "Alaska",
+    "aliases": [
+     "AK",
+     "US-AK",
+     "State of Alaska",
+     "Alaska, United States",
+     "The Last Frontier",
+     "Russian America"
+    ],
+    "views": 1828499,
+    "score": 7
+   },
+   {
+    "name": "Florida",
+    "aliases": [
+     "State of Florida",
+     "Fla.",
+     "Peninsular State",
+     "Sunshine State",
+     "The Sunshine State",
+     "Florida, United States",
+     "The Gator State"
+    ],
+    "views": 1469976,
+    "score": 9
+   },
+   {
+    "name": "New York",
+    "aliases": [
+     "NY",
+     "New York, United States",
+     "State of New York",
+     "NYS",
+     "New York (state)",
+     "NY state",
+     "New York state",
+     "The Empire State",
+     "US-NY",
+     "Empire State"
+    ],
+    "views": 1410767,
+    "score": 11
+   },
+   {
+    "name": "Minnesota",
+    "aliases": [
+     "Land of 10,000 Lakes",
+     "Minnesota, United States",
+     "State of Minnesota",
+     "Minn.",
+     "US-MN",
+     "North Star State"
+    ],
+    "views": 1393842,
+    "score": 13
+   },
+   {
+    "name": "Pennsylvania",
+    "aliases": [
+     "Commonwealth of Pennsylvania",
+     "PA",
+     "Keystone State",
+     "Penna.",
+     "Pennsylvania, United States",
+     "State of Pennsylvania",
+     "Pa.",
+     "US-PA"
+    ],
+    "views": 1382544,
+    "score": 15
+   },
+   {
+    "name": "Massachusetts",
+    "aliases": [
+     "Bay State",
+     "Commonwealth of Massachusetts",
+     "Mass.",
+     "The Commonwealth of Massachusetts",
+     "Massachusetts, United States",
+     "State of Massachusetts",
+     "The Bay State",
+     "Massachusetts (U.S. state)",
+     "6th State",
+     "Taxachusetts",
+     "Massachusetts state",
+     "Masshole Commonwealth",
+     "Commonwealth of MA"
+    ],
+    "views": 1266922,
+    "score": 17
+   },
+   {
+    "name": "New Jersey",
+    "aliases": [
+     "Garden State",
+     "Jersey",
+     "NJ",
+     "New Jersey, United States",
+     "State of New Jersey",
+     "N.J.",
+     "US-NJ",
+     "the State of New Jersey",
+     "the Garden State",
+     "Iersey",
+     "New Iersey"
+    ],
+    "views": 1183793,
+    "score": 19
+   },
+   {
+    "name": "Michigan",
+    "aliases": [
+     "State of Michigan",
+     "Michigan, United States",
+     "Mich.",
+     "Wolverine State",
+     "Great Lakes State",
+     "US-MI"
+    ],
+    "views": 1151788,
+    "score": 21
+   },
+   {
+    "name": "Georgia",
+    "aliases": [
+     "State of Georgia",
+     "Georgia, United States",
+     "The Peach State",
+     "The Goober State",
+     "The Empire State of the South"
+    ],
+    "views": 1144396,
+    "score": 23
+   },
+   {
+    "name": "Washington",
+    "aliases": [
+     "Evergreen State",
+     "WA",
+     "State of Washington",
+     "Washington State",
+     "Washington (state)",
+     "US-WA"
+    ],
+    "views": 1135739,
+    "score": 25
+   },
+   {
+    "name": "Ohio",
+    "aliases": [
+     "State of Ohio",
+     "OH",
+     "Ohio, United States",
+     "Buckeye State",
+     "US-OH"
+    ],
+    "views": 1128480,
+    "score": 27
+   },
+   {
+    "name": "North Carolina",
+    "aliases": [
+     "State of North Carolina",
+     "North Carolina, United States",
+     "NC, United States",
+     "The Tar Heel State",
+     "Tar Heel State",
+     "North Carolina (US)"
+    ],
+    "views": 1119428,
+    "score": 29
+   },
+   {
+    "name": "Virginia",
+    "aliases": [
+     "Commonwealth of Virginia",
+     "State of Virginia",
+     "VA",
+     "Virginia, United States",
+     "Old Dominion",
+     "Va.",
+     "US-VA"
+    ],
+    "views": 1063867,
+    "score": 31
+   },
+   {
+    "name": "New Mexico",
+    "aliases": [
+     "New Mexico, United States",
+     "State of New Mexico",
+     "N. Mex.",
+     "N.M.",
+     "Land of Enchantment"
+    ],
+    "views": 1026085,
+    "score": 33
+   },
+   {
+    "name": "Missouri",
+    "aliases": [
+     "MO",
+     "State of Missouri",
+     "The Show Me State",
+     "Missouri, United States",
+     "Mo.",
+     "US-MO"
+    ],
+    "views": 979785,
+    "score": 35
+   },
+   {
+    "name": "Wyoming",
+    "aliases": [
+     "WY",
+     "State of Wyoming",
+     "Wyoming, United States",
+     "Wyo",
+     "The Equality State",
+     "The Cowboy State",
+     "US-WY",
+     "Wyo.",
+     "Big Wyoming"
+    ],
+    "views": 970766,
+    "score": 37
+   },
+   {
+    "name": "Colorado",
+    "aliases": [
+     "CO",
+     "State of Colorado",
+     "Colo.",
+     "Colorado, United States",
+     "Centennial State",
+     "US-CO"
+    ],
+    "views": 947918,
+    "score": 39
+   },
+   {
+    "name": "Utah",
+    "aliases": [
+     "State of Utah",
+     "Beehive State",
+     "Mormon State",
+     "UT",
+     "US-UT"
+    ],
+    "views": 934348,
+    "score": 41
+   },
+   {
+    "name": "Tennessee",
+    "aliases": [
+     "State of Tennessee",
+     "TN",
+     "Tennessee, United States",
+     "Volunteer State",
+     "Tenn.",
+     "US-TN",
+     "The Volunteer State"
+    ],
+    "views": 928373,
+    "score": 43
+   },
+   {
+    "name": "Maine",
+    "aliases": [
+     "ME",
+     "State of Maine",
+     "Maine, United States",
+     "The Pine Tree State",
+     "US-ME"
+    ],
+    "views": 924301,
+    "score": 45
+   },
+   {
+    "name": "Illinois",
+    "aliases": [
+     "US-IL",
+     "Illinois, United States",
+     "IL",
+     "Lincoln State",
+     "The Prairie State",
+     "Ill.",
+     "Ills.",
+     "State of Illinois",
+     "Prairie State",
+     "Land of Lincoln",
+     "The Land of Lincoln"
+    ],
+    "views": 922576,
+    "score": 47
+   },
+   {
+    "name": "Rhode Island",
+    "aliases": [
+     "RI",
+     "State of Rhode Island",
+     "Rhode Island, United States",
+     "State of Rhode Island and Providence Plantations",
+     "Road Island",
+     "Little Rhody",
+     "The Ocean State",
+     "Rhode Island and Providence Plantations",
+     "US-RI",
+     "Providence Plantations",
+     "The State of Rhode Island and Providence Plantations",
+     "Ocean State",
+     "Rhode Island (state)",
+     "Rhode Island (U.S. state)",
+     "13th State",
+     "Rhode Island State",
+     "Little Rhodie"
+    ],
+    "views": 919899,
+    "score": 49
+   },
+   {
+    "name": "Wisconsin",
+    "aliases": [
+     "WI",
+     "Wisconsin, United States",
+     "State of Wisconsin",
+     "Badger State",
+     "Wis.",
+     "US-WI"
+    ],
+    "views": 915229,
+    "score": 52
+   },
+   {
+    "name": "Arizona",
+    "aliases": [
+     "The Grand Canyon State",
+     "State of Arizona",
+     "Grand Canyon State",
+     "Ariz.",
+     "Arizona, United States"
+    ],
+    "views": 915114,
+    "score": 54
+   },
+   {
+    "name": "Montana",
+    "aliases": [
+     "MT",
+     "State of Montana",
+     "Big Sky Country",
+     "Montana, United States",
+     "Mont.",
+     "US-MT",
+     "Treasure State"
+    ],
+    "views": 915092,
+    "score": 56
+   },
+   {
+    "name": "Mississippi",
+    "aliases": [
+     "MS",
+     "State of Mississippi",
+     "Mississippi, United States",
+     "Miss.",
+     "US-MS",
+     "Mississippi (state)",
+     "Magnolia State"
+    ],
+    "views": 910690,
+    "score": 58
+   },
+   {
+    "name": "Maryland",
+    "aliases": [
+     "US-MD",
+     "Old Line State",
+     "State of Maryland",
+     "Md.",
+     "Maryland, United States"
+    ],
+    "views": 910625,
+    "score": 60
+   },
+   {
+    "name": "Connecticut",
+    "aliases": [
+     "Connecticut, United States",
+     "State of Connecticut",
+     "Conneticut",
+     "The Constitution State",
+     "US-CT",
+     "CT, USA",
+     "Connecticut (state)",
+     "Constitution State",
+     "The Nutmeg State",
+     "5th State",
+     "Connecticut (U.S. state)",
+     "Conn.",
+     "Connecticut, U.S.",
+     "Nutmeg State"
+    ],
+    "views": 907812,
+    "score": 62
+   },
+   {
+    "name": "Louisiana",
+    "aliases": [
+     "State of Louisiana",
+     "18th State",
+     "Louisiana, United States",
+     "Pelican State"
+    ],
+    "views": 879671,
+    "score": 64
+   },
+   {
+    "name": "Oklahoma",
+    "aliases": [
+     "State of Oklahoma",
+     "Oklahoma, United States",
+     "The Sooner State",
+     "Okla.",
+     "Ekelahema",
+     "O.T. (Oklahoma Territory)",
+     "Ogalahoma",
+     "Oklahoma Territory",
+     "Oklahumma",
+     "OT (Oklahoma Territory)",
+     "Sooner State",
+     "Territory of Oklahoma",
+     "Uukaalaasuumaa"
+    ],
+    "views": 877734,
+    "score": 66
+   },
+   {
+    "name": "Alabama",
+    "aliases": [
+     "State of Alabama",
+     "Heart of Dixie",
+     "The Yellowhammer State",
+     "Ala.",
+     "Ala",
+     "Bama",
+     "US-AL",
+     "Yellowhammer State"
+    ],
+    "views": 877119,
+    "score": 68
+   },
+   {
+    "name": "Oregon",
+    "aliases": [
+     "OR",
+     "Oregon, United States",
+     "State of Oregon",
+     "Ore.",
+     "The Beaver State",
+     "Oreg.",
+     "US-OR"
+    ],
+    "views": 837859,
+    "score": 70
+   },
+   {
+    "name": "Indiana",
+    "aliases": [
+     "Indiana, United States",
+     "State of Indiana",
+     "Hoosier State",
+     "Ind."
+    ],
+    "views": 808997,
+    "score": 72
+   },
+   {
+    "name": "Kansas",
+    "aliases": [
+     "Kansas, United States of America",
+     "State of Kansas",
+     "Kans.",
+     "Kan.",
+     "Sunflower State",
+     "US-KS"
+    ],
+    "views": 806403,
+    "score": 74
+   },
+   {
+    "name": "New Hampshire",
+    "aliases": [
+     "State of New Hampshire",
+     "New Hampshire, United States",
+     "The Granite State",
+     "US-NH",
+     "Granite State"
+    ],
+    "views": 796802,
+    "score": 76
+   },
+   {
+    "name": "Kentucky",
+    "aliases": [
+     "Commonwealth of Kentucky",
+     "KY",
+     "Kentucky, United States",
+     "Bluegrass State",
+     "Ky.",
+     "US-KY"
+    ],
+    "views": 794409,
+    "score": 78
+   },
+   {
+    "name": "Vermont",
+    "aliases": [
+     "State of Vermont",
+     "Vermont, United States",
+     "The Green Mountain State",
+     "Vt.",
+     "US-VT"
+    ],
+    "views": 764840,
+    "score": 80
+   },
+   {
+    "name": "West Virginia",
+    "aliases": [
+     "The Mountain State",
+     "Almost Heaven",
+     "WV",
+     "West Virginia, United States",
+     "State of West Virginia",
+     "W. Va.",
+     "W.Va.",
+     "US-WV"
+    ],
+    "views": 756983,
+    "score": 82
+   },
+   {
+    "name": "South Carolina",
+    "aliases": [
+     "State of South Carolina",
+     "South Carolina, United States",
+     "S. C.",
+     "S.C.",
+     "Palmetto State",
+     "US-SC"
+    ],
+    "views": 752450,
+    "score": 84
+   },
+   {
+    "name": "Arkansas",
+    "aliases": [
+     "AR",
+     "Ark.",
+     "State of Arkansas",
+     "The Natural State",
+     "Arkansas, United States",
+     "AR-kən-saw",
+     "ARkənsaw",
+     "Arkensaw",
+     "Arkansaw",
+     "US-AR"
+    ],
+    "views": 708289,
+    "score": 86
+   },
+   {
+    "name": "Iowa",
+    "aliases": [
+     "Iowa, United States",
+     "State of Iowa",
+     "The Land Between Two Rivers",
+     "Hawk-eye State",
+     "IA",
+     "US-IA"
+    ],
+    "views": 697862,
+    "score": 88
+   },
+   {
+    "name": "Delaware",
+    "aliases": [
+     "DE",
+     "State of Delaware",
+     "The First State",
+     "The Small Wonder",
+     "Blue Hen State",
+     "The Diamond State",
+     "Delaware, United States",
+     "US-DE"
+    ],
+    "views": 695576,
+    "score": 90
+   },
+   {
+    "name": "Nevada",
+    "aliases": [
+     "State of Nevada",
+     "Nevada, United States",
+     "The Silver State",
+     "US-NV",
+     "Silver State"
+    ],
+    "views": 684032,
+    "score": 92
+   },
+   {
+    "name": "Idaho",
+    "aliases": [
+     "ID",
+     "Idaho, United States",
+     "Gem State",
+     "Potato State",
+     "State of Idaho",
+     "US-ID"
+    ],
+    "views": 667639,
+    "score": 94
+   },
+   {
+    "name": "Nebraska",
+    "aliases": [
+     "State of Nebraska",
+     "Nebr.",
+     "Neb.",
+     "Nebraska, United States",
+     "Cornhusker State",
+     "US-NE"
+    ],
+    "views": 655602,
+    "score": 96
+   },
+   {
+    "name": "South Dakota",
+    "aliases": [
+     "SD",
+     "South Dakota, United States",
+     "State of South Dakota",
+     "SoDak",
+     "S. Dakota",
+     "The Mount Rushmore State",
+     "The Coyote State",
+     "S. Dak.",
+     "S.D.",
+     "US-SD"
+    ],
+    "views": 522798,
+    "score": 98
+   },
+   {
+    "name": "North Dakota",
+    "aliases": [
+     "North Dakota, United States",
+     "State of North Dakota",
+     "NoDak",
+     "N. Dakota",
+     "N. Dak.",
+     "Peace Garden State",
+     "Roughrider State",
+     "Flickertail State",
+     "US-ND"
+    ],
+    "views": 494396,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a Canadian province or territory",
+  "answers": [
+   {
+    "name": "Quebec",
+    "aliases": [
+     "Québec",
+     "QC",
+     "Province of Quebec",
+     "Quebec Province",
+     "PQ",
+     "P.Q."
+    ],
+    "views": 1162781,
+    "score": 1
+   },
+   {
+    "name": "Ontario",
+    "aliases": [
+     "ONT",
+     "ON",
+     "Province of Ontario",
+     "Ont.",
+     "CA-ON",
+     "Ontario, Canada",
+     "The Heartland Province"
+    ],
+    "views": 1025596,
+    "score": 9
+   },
+   {
+    "name": "Newfoundland and Labrador",
+    "aliases": [
+     "New Foundland and Labrador",
+     "N.L.",
+     "Newfoundland",
+     "Nfld.",
+     "NFLD",
+     "CA-NL",
+     "Canada's Happy Province"
+    ],
+    "views": 996533,
+    "score": 16
+   },
+   {
+    "name": "Alberta",
+    "aliases": [
+     "AB",
+     "Province of Alberta",
+     "Alta.",
+     "CA-AB",
+     "Wild Rose Country"
+    ],
+    "views": 989593,
+    "score": 24
+   },
+   {
+    "name": "British Columbia",
+    "aliases": [
+     "Province of British Columbia"
+    ],
+    "views": 945131,
+    "score": 31
+   },
+   {
+    "name": "Nova Scotia",
+    "aliases": [
+     "Province of Nova Scotia",
+     "CA-NS",
+     "Canada's Ocean Playground",
+     "New Scotland"
+    ],
+    "views": 907718,
+    "score": 39
+   },
+   {
+    "name": "Nunavut",
+    "aliases": [
+     "NU",
+     "Nvt.",
+     "Nunavut Territory",
+     "CA-NU",
+     "Territory of Nunavut"
+    ],
+    "views": 744718,
+    "score": 47
+   },
+   {
+    "name": "Saskatchewan",
+    "aliases": [
+     "Province of Saskatchewan",
+     "CA-SK",
+     "Canada's Breadbasket",
+     "The Land of the Living Skies"
+    ],
+    "views": 600748,
+    "score": 54
+   },
+   {
+    "name": "New Brunswick",
+    "aliases": [
+     "Province of New Brunswick",
+     "NB",
+     "N.B.",
+     "CA-NB",
+     "Picture Province"
+    ],
+    "views": 548947,
+    "score": 62
+   },
+   {
+    "name": "Yukon",
+    "aliases": [
+     "Yukon Territory",
+     "the Yukon",
+     "YT",
+     "Territory of the Yukon",
+     "CA-YT",
+     "The Klondike"
+    ],
+    "views": 534031,
+    "score": 70
+   },
+   {
+    "name": "Prince Edward Island",
+    "aliases": [
+     "PEI",
+     "St. John's Island",
+     "Province of Prince Edward Island",
+     "Colony of Prince Edward Island",
+     "P.E.I.",
+     "PE",
+     "CA-PE",
+     "Garden of the Gulf",
+     "Birthplace of Confederation",
+     "Epekwitk"
+    ],
+    "views": 502536,
+    "score": 77
+   },
+   {
+    "name": "Manitoba",
+    "aliases": [
+     "Manitoba, Canada",
+     "Man.",
+     "Province of Manitoba",
+     "CA-MB",
+     "The Keystone Province"
+    ],
+    "views": 469623,
+    "score": 85
+   },
+   {
+    "name": "Northwest Territories",
+    "aliases": [
+     "NWT",
+     "Denendeh",
+     "Dënéndeh",
+     "North-West Territories",
+     "CA-NT",
+     "NT"
+    ],
+    "views": 436132,
+    "score": 92
+   },
+   {
+    "name": "District of Keewatin",
+    "aliases": [
+     "Keewatin"
+    ],
+    "views": 16427,
+    "score": 100
+   }
+  ]
+ }
+]
