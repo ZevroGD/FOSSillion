@@ -1,0 +1,42 @@
+[
+  {
+    "prompt": "Name a chemical element",
+    "where": "?item wdt:P31 wd:Q11344 ; wdt:P1086 ?n . FILTER(?n <= 118)"
+  },
+  {
+    "prompt": "Name a country in Africa",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P30 wd:Q15 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country in Europe",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P30 wd:Q46 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country in Asia",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P30 wd:Q48 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country in South America",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P30 wd:Q18 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a landlocked country",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P31 wd:Q123480 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name an island country",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P31 wd:Q112099 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name an EU member state",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item p:P463 ?m . ?m ps:P463 wd:Q458 . FILTER NOT EXISTS { ?m pq:P582 ?left } FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a US state",
+    "where": "?item wdt:P31 wd:Q35657 ."
+  },
+  {
+    "prompt": "Name a Canadian province or territory",
+    "where": "VALUES ?type { wd:Q11828004 wd:Q9357527 } ?item wdt:P31 ?type . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  }
+]

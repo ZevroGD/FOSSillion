@@ -4,99 +4,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FOSSillion: name the rarest answer</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#eef1f8;--card:#fff;--ink:#1b1f3b;--blue:#3346d3;--on:#fff;--gold:#f2b134;color-scheme:light}
-@media(prefers-color-scheme:dark){:root{--bg:#14172c;--card:#1f2340;--ink:#eef1f8;--blue:#8f9cff;--on:#14172c;color-scheme:dark}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Bricolage Grotesque",system-ui,sans-serif}
-main{max-width:30rem;margin:auto;padding:24px 20px}
-header{display:flex;justify-content:space-between;align-items:baseline;font-weight:800}
-h1{font-size:2.1rem;line-height:1.1;margin:48px 0 24px}
-input,button{font:inherit;width:100%;padding:14px 16px;border-radius:10px;border:2px solid var(--ink);background:var(--card);color:var(--ink)}
-button{margin-top:12px;background:var(--blue);border-color:var(--blue);color:var(--on);font-weight:800;cursor:pointer}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.meter{height:22px;border:2px solid var(--ink);border-radius:99px;overflow:hidden;margin-top:28px}
-.meter i{display:block;height:100%;width:0;background:var(--gold);transition:width .8s ease-out}
-.scale{display:flex;justify-content:space-between;font-size:.85rem}
-#msg{min-height:4.5em}
-ol{padding-left:1.2em}
-@media(prefers-reduced-motion:reduce){.meter i{transition:none}}
-</style>
+<link rel="stylesheet" href="style.css">
 <main>
-<header><span>FOSSillion</span><span id="total"></span></header>
-<h1 id="q">Loading today’s questions…</h1>
-<form id="f" hidden>
-  <input id="g" aria-label="Your answer" placeholder="Type an answer" autocomplete="off">
-  <button id="b">Lock in</button>
-</form>
-<div id="res" hidden>
-  <div class="meter"><i id="bar"></i></div>
-  <div class="scale"><span>Common</span><span>Rare</span></div>
-</div>
-<p id="msg" aria-live="polite"></p>
-<ol id="sum"></ol>
+  <header><strong>FOSSillion</strong><span id="total"></span></header>
+  <ol id="dots" aria-label="Progress"></ol>
+  <h1 id="q">Loading today’s questions…</h1>
+  <form id="f" hidden>
+    <input id="g" aria-label="Your answer" placeholder="Type an answer" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
+    <button id="b">Lock in</button>
+  </form>
+  <section id="res" hidden>
+    <p id="pts"></p>
+    <div class="meter"><i id="bar"></i></div>
+    <div class="scale"><span>Common</span><span>Rare</span></div>
+  </section>
+  <p id="msg" aria-live="polite"></p>
+  <ul id="sum"></ul>
+  <button id="share" hidden>Copy my result</button>
 </main>
-<script>
-const $=id=>document.getElementById(id);
-const norm=s=>s.toLowerCase().normalize("NFKD").replace(/[^\p{L}\p{N}]/gu,"");
-let round=[],i=0,total=0,done=false,log=[];
-
-function dist(a,b){
-  let p=[...Array(b.length+1).keys()];
-  for(let x=1;x<=a.length;x++){
-    const c=[x];
-    for(let y=1;y<=b.length;y++)c[y]=Math.min(p[y]+1,c[y-1]+1,p[y-1]+(a[x-1]!==b[y-1]));
-    p=c;
-  }
-  return p[b.length];
-}
-function match(guess,answers){
-  const g=norm(guess),t=new Map();
-  answers.forEach(a=>a.aliases.forEach(n=>t.set(norm(n),a)));
-  answers.forEach(a=>t.set(norm(a.name),a));
-  if(t.has(g))return t.get(g);
-  if(g.length<4)return null;
-  const near=new Set([...t].filter(([k])=>dist(g,k)<=(g.length>8?2:1)).map(e=>e[1]));
-  return near.size===1?[...near][0]:null;
-}
-function shuffle(list){ // same order for everyone on the same UTC day
-  let s=Math.floor(Date.now()/864e5);
-  const r=()=>(s=(s*48271)%2147483647)/2147483647;
-  r();r();
-  const l=[...list];
-  for(let x=l.length-1;x>0;x--){const y=Math.floor(r()*(x+1));[l[x],l[y]]=[l[y],l[x]]}
-  return l;
-}
-function show(){
-  done=false;
-  $("q").textContent=round[i].prompt;
-  $("total").textContent=`${i+1} of ${round.length}, ${total} points`;
-  $("g").value="";$("g").readOnly=false;$("g").focus();
-  $("b").textContent="Lock in";
-  $("res").hidden=true;$("bar").style.width=0;$("msg").textContent="";
-}
-function finish(){
-  $("q").textContent=`You scored ${total}`;
-  $("total").textContent="";$("f").hidden=$("res").hidden=true;
-  $("msg").textContent="New questions arrive at midnight UTC.";
-  log.forEach(t=>$("sum").append(Object.assign(document.createElement("li"),{textContent:t})));
-}
-$("f").onsubmit=e=>{
-  e.preventDefault();
-  if(done)return ++i<round.length?show():finish();
-  if(!$("g").value.trim())return;
-  const q=round[i],a=match($("g").value,q.answers),pts=a?a.score:0;
-  done=true;total+=pts;
-  log.push(`${q.prompt}: ${a?a.name:"no match"}, ${pts}`);
-  $("res").hidden=false;
-  requestAnimationFrame(()=>requestAnimationFrame(()=>$("bar").style.width=pts+"%"));
-  $("msg").textContent=(a?`${a.name} scores ${pts}.`:"That isn’t on the list, so 0 points.")+` Rarest answer: ${q.answers.at(-1).name}.`;
-  $("total").textContent=`${i+1} of ${round.length}, ${total} points`;
-  $("g").readOnly=true;
-  $("b").textContent=i+1<round.length?"Next question":"See results";
-};
-fetch("pack.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(p=>{
-  round=shuffle(p).slice(0,7);$("f").hidden=false;show();
-}).catch(()=>$("q").textContent="No questions yet. Put pack.json in the public folder and deploy again.");
-</script>
+<script type="module" src="app.js"></script>
 </html>

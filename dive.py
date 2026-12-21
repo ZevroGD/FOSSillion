@@ -6,22 +6,9 @@ import urllib.error, urllib.parse, urllib.request
 # Wikimedia asks for a contact URL.
 UA = "DiveQuiz/0.1 (https://github.com/ZevroGD/FOSSillion)"
 
-def country(extra):
-    return "?item wdt:P31 wd:Q3624078 . " + extra + " FILTER NOT EXISTS { ?item wdt:P576 ?end }"
-
-QUESTIONS = [
-    ("Name a chemical element", "?item wdt:P31 wd:Q11344 ; wdt:P1086 ?n . FILTER(?n <= 118)"),
-    ("Name a country in Africa", country("?item wdt:P30 wd:Q15 .")),
-    ("Name a country in Europe", country("?item wdt:P30 wd:Q46 .")),
-    ("Name a country in Asia", country("?item wdt:P30 wd:Q48 .")),
-    ("Name a country in South America", country("?item wdt:P30 wd:Q18 .")),
-    ("Name a landlocked country", country("?item wdt:P31 wd:Q123480 .")),
-    ("Name an island country", country("?item wdt:P31 wd:Q112099 .")),
-    ("Name an EU member state", country("?item p:P463 ?m . ?m ps:P463 wd:Q458 . FILTER NOT EXISTS { ?m pq:P582 ?left }")),
-    ("Name a US state", "?item wdt:P31 wd:Q35657 ."),
-    ("Name a Canadian province or territory",
-     "VALUES ?type { wd:Q11828004 wd:Q9357527 } ?item wdt:P31 ?type . FILTER NOT EXISTS { ?item wdt:P576 ?end }"),
-]
+# Prompts and their Wikidata filters live in questions.json.
+with open("questions.json", encoding="utf-8") as f:
+    QUESTIONS = [(q["prompt"], q["where"]) for q in json.load(f)]
 
 def get_json(url, params=None):
     if params:
@@ -101,6 +88,8 @@ def build():
         for rank, a in enumerate(answers):
             a["score"] = 1 + round(99 * rank / max(1, len(answers) - 1))
         pack.append({"prompt": prompt, "answers": answers})
+    if len(pack) < 7:
+        sys.exit("Too few questions built, keeping the old pack")
     with open("pack.json", "w", encoding="utf-8") as f:
         json.dump(pack, f, ensure_ascii=False, indent=1)
     print("Saved pack.json")

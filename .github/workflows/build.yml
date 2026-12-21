@@ -2,7 +2,7 @@ name: Build questions
 on:
   workflow_dispatch:
   push:
-    paths: [dive.py, .github/workflows/build.yml]
+    paths: [dive.py, questions.json, .github/workflows/build.yml]
 permissions:
   contents: write
 jobs:
