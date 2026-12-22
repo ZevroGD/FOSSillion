@@ -21,9 +21,25 @@
     <button>LOCK IN</button>
   </form>
   <button id="next" hidden></button>
-  <button id="share" hidden>COPY RESULT</button>
 </footer>
-<button id="sound" type="button"></button>
-<small id="ver">v3</small>
+<button id="open" type="button" aria-label="Menu">☰</button>
+<section id="results" hidden>
+  <small id="heading"></small>
+  <h2 id="final"></h2>
+  <small>tap a round for every answer</small>
+  <div id="rounds"></div>
+  <button id="share" type="button">COPY RESULT</button>
+  <button id="again" type="button">PRACTICE ROUND</button>
+</section>
+<dialog id="menu">
+  <h2>FOSSillion</h2>
+  <p>Seven prompts, 25 seconds each. The rarer your answer, the deeper the mole digs.</p>
+  <button id="today" type="button">TODAY’S DIG</button>
+  <button id="practice" type="button">PRACTICE ROUND</button>
+  <button id="sound" type="button"></button>
+  <a href="https://github.com/ZevroGD/FOSSillion">Source code</a>
+  <button id="close" type="button">CLOSE</button>
+  <small>v4 · practice unlocks after today’s dig</small>
+</dialog>
 <script type="module" src="app.js"></script>
 </html>

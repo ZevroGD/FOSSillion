@@ -1,6 +1,7 @@
 import { match, norm } from "./match.js";
 import { scene, descend, burst, quake, TOOLS } from "./scene.js";
 import { sfx, unlock, toggleMute, isMuted } from "./sound.js";
+import { renderResults, tier } from "./results.js";
 
 const $ = id => document.getElementById(id);
 const day = Math.floor(Date.now() / 864e5); // UTC day number
@@ -49,7 +50,7 @@ function ask() {
   $("msg").textContent = "";
   $("g").value = "";
   busy = false;
-  let left = 30;
+  let left = 25;
   $("time").textContent = left;
   clearInterval(timer);
   timer = setInterval(() => {
@@ -96,7 +97,7 @@ async function lock(found) {
   await new Promise(r => setTimeout(r, 900));
   await descend(points);
   const rank = document.createElement("b");
-  rank.textContent = points >= 95 ? "ONE IN A FOSSILLION" : points >= 90 ? "LEGENDARY" : points >= 70 ? "RARE FOSSIL" : points >= 40 ? "GOOD DIG" : points ? "PEBBLE" : "NOTHING";
+  rank.textContent = tier(points)[0].toUpperCase();
   const score = document.createElement("div");
   score.textContent = `+${points} PTS · ${points ? TOOLS[scene.tool].name : "no dig"}`;
   reveal.prepend(rank);
@@ -118,41 +119,37 @@ async function lock(found) {
 function finish() {
   progress();
   clearInterval(timer);
-  $("step").textContent = "";
-  $("label").textContent = practice ? "PRACTICE DONE" : "TODAY’S DIG";
-  $("q").textContent = `${total()} of ${round.length * 100} points`;
-  $("card").hidden = false;
-  $("card").style.cssText = "top:132px;bottom:140px;overflow:auto";
-  $("f").hidden = $("reveal").hidden = true;
-  $("card").querySelector("ul")?.remove();
-  const list = document.createElement("ul");
-  list.style.paddingLeft = "18px";
-  list.append(...log.map((r, i) => {
-    const li = document.createElement("li");
-    li.textContent = `${r.name}: ${r.points} (rarest: ${round[i].answers.at(-1).name})`;
-    return li;
-  }));
-  $("card").append(list);
+  $("card").hidden = $("f").hidden = $("reveal").hidden = $("next").hidden = true;
+  $("heading").textContent = practice ? "PRACTICE DONE" : "TODAY’S DIG";
+  $("final").textContent = `${total()} / ${round.length * 100}`;
   $("share").hidden = practice;
-  $("next").textContent = "PRACTICE ROUND";
-  $("next").hidden = false;
+  renderResults($("rounds"), round, log);
+  $("results").hidden = false;
+  $("results").scrollTop = 0;
+}
+
+function startPractice() {
+  practice = true;
+  const used = new Set(daily().map(q => q.prompt));
+  round = shuffle(pool.filter(q => !used.has(q.prompt)), Date.now() % 2147483646 + 1).slice(0, 7);
+  log = [];
+  scene.depth = 0;
+  $("results").hidden = true;
+  ask();
 }
 
 $("f").addEventListener("submit", e => { e.preventDefault(); submit(); });
 
-$("next").addEventListener("click", () => {
-  if ($("label").textContent.match(/DIG$|DONE$/)) {
-    practice = true;
-    const used = new Set(daily().map(q => q.prompt));
-    round = shuffle(pool.filter(q => !used.has(q.prompt)), Date.now() % 2147483646 + 1).slice(0, 7);
-    log = [];
-    scene.depth = 0;
-    $("card").querySelector("ul")?.remove();
-    $("card").style.cssText = "";
-    $("share").hidden = true;
-  }
-  ask();
+$("next").addEventListener("click", ask);
+$("again").addEventListener("click", startPractice);
+$("open").addEventListener("click", () => {
+  const done = log.length >= round.length && round.length > 0;
+  $("practice").disabled = !done;
+  $("menu").showModal();
 });
+$("close").addEventListener("click", () => $("menu").close());
+$("practice").addEventListener("click", () => { $("menu").close(); startPractice(); });
+$("today").addEventListener("click", () => location.reload());
 
 $("share").addEventListener("click", async () => {
   const squares = log.map(r => r.points >= 70 ? "🟨" : r.points ? "🟦" : "⬛").join("");
