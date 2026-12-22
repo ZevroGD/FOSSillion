@@ -4902,5 +4902,5412 @@
     "score": 100
    }
   ]
+ },
+ {
+  "prompt": "Name a country in North America",
+  "answers": [
+   {
+    "name": "United States",
+    "aliases": [
+     "the States",
+     "the United States of America",
+     "US of America",
+     "the US",
+     "the U.S.",
+     "the US of A",
+     "U.S. of America",
+     "the US of America",
+     "the USA",
+     "the U.S.A.",
+     "the U.S. of A",
+     "US of A",
+     "the U.S. of America",
+     "the United States",
+     "Merica",
+     "Murica",
+     "U. S.",
+     "U. S. A.",
+     "United States of America",
+     "'Murica"
+    ],
+    "views": 13257659,
+    "score": 1
+   },
+   {
+    "name": "Canada",
+    "aliases": [
+     "CA",
+     "CAN"
+    ],
+    "views": 4509605,
+    "score": 5
+   },
+   {
+    "name": "Mexico",
+    "aliases": [
+     "Mexican United States",
+     "Mexican Republic",
+     "US of M",
+     "United States of Mexico",
+     "mx",
+     "United Mexican States",
+     "MXN"
+    ],
+    "views": 3205966,
+    "score": 10
+   },
+   {
+    "name": "Cuba",
+    "aliases": [
+     "Republic of Cuba",
+     "cu"
+    ],
+    "views": 2161716,
+    "score": 15
+   },
+   {
+    "name": "Haiti",
+    "aliases": [
+     "Republic of Haiti",
+     "ht",
+     "Hayti",
+     "Haitian Republic",
+     "Ayiti",
+     "HAI"
+    ],
+    "views": 1703661,
+    "score": 19
+   },
+   {
+    "name": "Dominican Republic",
+    "aliases": [
+     "República Dominicana",
+     "RD",
+     "Republica Dominicana",
+     "Dominicana",
+     "DomRep"
+    ],
+    "views": 1586257,
+    "score": 23
+   },
+   {
+    "name": "El Salvador",
+    "aliases": [
+     "sv",
+     "Republic of El Salvador",
+     "ESA",
+     "Salvador"
+    ],
+    "views": 1378391,
+    "score": 28
+   },
+   {
+    "name": "The Bahamas",
+    "aliases": [
+     "Commonwealth of The Bahamas",
+     "Commonwealth of the Bahamas",
+     "bs",
+     "Bahama Islands",
+     "Bahamas",
+     "Bahamas, The"
+    ],
+    "views": 1295336,
+    "score": 33
+   },
+   {
+    "name": "Jamaica",
+    "aliases": [
+     "JA",
+     "Commonwealth of Jamaica"
+    ],
+    "views": 1284433,
+    "score": 37
+   },
+   {
+    "name": "Belize",
+    "aliases": [
+     "bz"
+    ],
+    "views": 1283873,
+    "score": 41
+   },
+   {
+    "name": "Trinidad and Tobago",
+    "aliases": [
+     "Republic of Trinidad and Tobago",
+     "tt",
+     "Trinidad & Tobago"
+    ],
+    "views": 1235526,
+    "score": 46
+   },
+   {
+    "name": "Barbados",
+    "aliases": [
+     "bb",
+     "BAR",
+     "Barbadoes"
+    ],
+    "views": 1138469,
+    "score": 51
+   },
+   {
+    "name": "Nicaragua",
+    "aliases": [
+     "ni",
+     "Republic of Nicaragua",
+     "NIC",
+     "NI",
+     "NCA"
+    ],
+    "views": 1128802,
+    "score": 55
+   },
+   {
+    "name": "Costa Rica",
+    "aliases": [
+     "Republic of Costa Rica",
+     "cr"
+    ],
+    "views": 1067740,
+    "score": 59
+   },
+   {
+    "name": "Panama",
+    "aliases": [
+     "Republic of Panama",
+     "pa"
+    ],
+    "views": 1065565,
+    "score": 64
+   },
+   {
+    "name": "Guatemala",
+    "aliases": [
+     "gt",
+     "Republic of Guatemala",
+     "GTM",
+     "GT"
+    ],
+    "views": 1039657,
+    "score": 69
+   },
+   {
+    "name": "Honduras",
+    "aliases": [
+     "hn",
+     "Republic of Honduras",
+     "Honduran Republic",
+     "HON"
+    ],
+    "views": 877606,
+    "score": 73
+   },
+   {
+    "name": "Grenada",
+    "aliases": [
+     "gd",
+     "GRN"
+    ],
+    "views": 868763,
+    "score": 77
+   },
+   {
+    "name": "Saint Lucia",
+    "aliases": [
+     "lc",
+     "St. Lucia",
+     "St Lucia",
+     "Iyonola",
+     "Hewanorra",
+     "lca"
+    ],
+    "views": 824737,
+    "score": 82
+   },
+   {
+    "name": "Dominica",
+    "aliases": [
+     "Commonwealth of Dominica",
+     "The Commonwealth of Dominica",
+     "dm",
+     "DOM",
+     "Wai‘tu kubuli",
+     "Wai'tu kubuli",
+     "Island of Dominica"
+    ],
+    "views": 747685,
+    "score": 87
+   },
+   {
+    "name": "Saint Kitts and Nevis",
+    "aliases": [
+     "Saint Christopher and Nevis",
+     "Federation of Saint Christopher and Nevis",
+     "Federation of Saint Kitts and Nevis",
+     "St. Kitts and Nevis",
+     "St. Kitts & Nevis",
+     "St Kitts and Nevis",
+     "St Kitts & Nevis",
+     "Kitts and Nevis",
+     "Kitts & Nevis"
+    ],
+    "views": 722497,
+    "score": 91
+   },
+   {
+    "name": "Antigua and Barbuda",
+    "aliases": [
+     "Antigua & Barbuda",
+     "Antigua–Barbuda",
+     "Antigua-Barbuda"
+    ],
+    "views": 578747,
+    "score": 95
+   },
+   {
+    "name": "Saint Vincent and the Grenadines",
+    "aliases": [
+     "vc",
+     "St. Vincent and the Grenadines",
+     "St Vincent and the Grenadines",
+     "Saint Vincent",
+     "St. Vincent",
+     "St Vincent",
+     "vct"
+    ],
+    "views": 561672,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country in Oceania",
+  "answers": [
+   {
+    "name": "Australia",
+    "aliases": [
+     "Commonwealth of Australia",
+     "Straya",
+     "Aussieland",
+     "Oz",
+     "Stralia",
+     "New Holland",
+     "New Hollandia",
+     "Nova Hollandia",
+     "Down Under",
+     "Stria",
+     "The Commonwealth of Australia",
+     "'Straya"
+    ],
+    "views": 4467659,
+    "score": 1
+   },
+   {
+    "name": "New Zealand",
+    "aliases": [
+     "Dominion of New Zealand",
+     "Aotearoa New Zealand",
+     "NZ",
+     "NZL"
+    ],
+    "views": 2906638,
+    "score": 10
+   },
+   {
+    "name": "Papua New Guinea",
+    "aliases": [
+     "Independent State of Papua New Guinea"
+    ],
+    "views": 1431448,
+    "score": 19
+   },
+   {
+    "name": "Kiribati",
+    "aliases": [
+     "Republic of Kiribati",
+     "ki"
+    ],
+    "views": 1333298,
+    "score": 28
+   },
+   {
+    "name": "Nauru",
+    "aliases": [
+     "Pleasant Island",
+     "Republic of Naoero",
+     "Republic of Nauru",
+     "Naoero"
+    ],
+    "views": 1285478,
+    "score": 37
+   },
+   {
+    "name": "Samoa",
+    "aliases": [
+     "Western Samoa",
+     "Independent State of Samoa",
+     "ws",
+     "SAM"
+    ],
+    "views": 870981,
+    "score": 46
+   },
+   {
+    "name": "Palau",
+    "aliases": [
+     "Republic of Palau",
+     "Belau",
+     "Pelew",
+     "pw",
+     "Republic of Belau",
+     "Pelew islands",
+     "Peeloo",
+     "Pellew"
+    ],
+    "views": 868143,
+    "score": 55
+   },
+   {
+    "name": "Tonga",
+    "aliases": [
+     "to",
+     "Kingdom of Tonga",
+     "Friendly Islands",
+     "Tonga Islands"
+    ],
+    "views": 784256,
+    "score": 64
+   },
+   {
+    "name": "Tuvalu",
+    "aliases": [
+     "Ellice Islands",
+     "tv",
+     "TUV"
+    ],
+    "views": 738097,
+    "score": 73
+   },
+   {
+    "name": "Marshall Islands",
+    "aliases": [
+     "Republic of the Marshall Islands",
+     "mh"
+    ],
+    "views": 697469,
+    "score": 82
+   },
+   {
+    "name": "Solomon Islands",
+    "aliases": [
+     "sb",
+     "SOL",
+     "the Solomon Islands"
+    ],
+    "views": 611025,
+    "score": 91
+   },
+   {
+    "name": "Federated States of Micronesia",
+    "aliases": [
+     "Micronesia",
+     "FSM",
+     "fm",
+     "Fed. Sts. Micronesia",
+     "Fed. Sts. of Micronesia",
+     "Federated States of Micronesia, FSM"
+    ],
+    "views": 474339,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a NATO member",
+  "answers": [
+   {
+    "name": "United States",
+    "aliases": [
+     "the States",
+     "the United States of America",
+     "US of America",
+     "the US",
+     "the U.S.",
+     "the US of A",
+     "U.S. of America",
+     "the US of America",
+     "the USA",
+     "the U.S.A.",
+     "the U.S. of A",
+     "US of A",
+     "the U.S. of America",
+     "the United States",
+     "Merica",
+     "Murica",
+     "U. S.",
+     "U. S. A.",
+     "United States of America",
+     "'Murica"
+    ],
+    "views": 13257659,
+    "score": 1
+   },
+   {
+    "name": "United Kingdom",
+    "aliases": [
+     "United Kingdom of Great Britain and Northern Ireland",
+     "U K",
+     "G B",
+     "Great Britain",
+     "Great Britain and Northern Ireland",
+     "the United Kingdom of Great Britain and Northern Ireland",
+     "the UK",
+     "the United Kingdom"
+    ],
+    "views": 6801610,
+    "score": 4
+   },
+   {
+    "name": "Canada",
+    "aliases": [
+     "CA",
+     "CAN"
+    ],
+    "views": 4509605,
+    "score": 8
+   },
+   {
+    "name": "Germany",
+    "aliases": [
+     "Federal Republic of Germany",
+     "DE",
+     "DEU",
+     "FRG",
+     "BRD"
+    ],
+    "views": 4105505,
+    "score": 11
+   },
+   {
+    "name": "Spain",
+    "aliases": [
+     "Kingdom of Spain"
+    ],
+    "views": 3670408,
+    "score": 14
+   },
+   {
+    "name": "Turkey",
+    "aliases": [
+     "Republic of Türkiye",
+     "Republic of Turkey"
+    ],
+    "views": 3643053,
+    "score": 17
+   },
+   {
+    "name": "France",
+    "aliases": [
+     "French Republic"
+    ],
+    "views": 3502476,
+    "score": 21
+   },
+   {
+    "name": "Czech Republic",
+    "aliases": [
+     "Czechia",
+     "the Czech Republic"
+    ],
+    "views": 3209642,
+    "score": 24
+   },
+   {
+    "name": "Italy",
+    "aliases": [
+     "Italian Republic",
+     "Republic of Italy"
+    ],
+    "views": 2678550,
+    "score": 27
+   },
+   {
+    "name": "Norway",
+    "aliases": [
+     "Kingdom of Norway"
+    ],
+    "views": 2663397,
+    "score": 31
+   },
+   {
+    "name": "Poland",
+    "aliases": [
+     "Republic of Poland"
+    ],
+    "views": 2579074,
+    "score": 34
+   },
+   {
+    "name": "Sweden",
+    "aliases": [
+     "Kingdom of Sweden",
+     "se",
+     "Swedish Kingdom"
+    ],
+    "views": 2497132,
+    "score": 37
+   },
+   {
+    "name": "Portugal",
+    "aliases": [
+     "Portuguese Republic",
+     "POR"
+    ],
+    "views": 2414954,
+    "score": 41
+   },
+   {
+    "name": "Croatia",
+    "aliases": [
+     "Republic of Croatia",
+     "RH"
+    ],
+    "views": 2285471,
+    "score": 44
+   },
+   {
+    "name": "Belgium",
+    "aliases": [
+     "Kingdom of Belgium"
+    ],
+    "views": 2221773,
+    "score": 47
+   },
+   {
+    "name": "Albania",
+    "aliases": [
+     "Republic of Albania",
+     "Shqipërisë",
+     "People's Socialist Republic of Albania",
+     "People's Republic of Albania",
+     "Republika Popullore Socialiste e Shqiperise",
+     "Republika Popullore e Shqiperise"
+    ],
+    "views": 2193970,
+    "score": 51
+   },
+   {
+    "name": "Denmark",
+    "aliases": [
+     "Kingdom of Denmark",
+     "Realm of Denmark",
+     "Denmark",
+     "Danmarks Rige",
+     "Danmarkar Ríki",
+     "Danmarkip Naalagaaffik",
+     "Kongeriget Danmark",
+     "Kongsríki Danmarkar",
+     "Kunngeqarfik Danmarki",
+     "Danish Commonwealth",
+     "Danish Realm"
+    ],
+    "views": 2085587,
+    "score": 54
+   },
+   {
+    "name": "Iceland",
+    "aliases": [
+     "Republic of Iceland",
+     "Ysland",
+     "Isl.",
+     "Icelandic republic"
+    ],
+    "views": 2021223,
+    "score": 57
+   },
+   {
+    "name": "Hungary",
+    "aliases": [],
+    "views": 1993985,
+    "score": 60
+   },
+   {
+    "name": "Greece",
+    "aliases": [
+     "Hellenic Republic",
+     "gr",
+     "el",
+     "Greek Republic",
+     "Hellas, Greece"
+    ],
+    "views": 1908134,
+    "score": 64
+   },
+   {
+    "name": "Romania",
+    "aliases": [
+     "Roumania",
+     "Rumania"
+    ],
+    "views": 1876787,
+    "score": 67
+   },
+   {
+    "name": "Montenegro",
+    "aliases": [
+     "Republic of Montenegro",
+     "Cernogoria"
+    ],
+    "views": 1863194,
+    "score": 70
+   },
+   {
+    "name": "Finland",
+    "aliases": [
+     "Republic of Finland",
+     "Finnia",
+     "Land of Thousand Lakes",
+     "fi",
+     "Suomen tasavalta",
+     "Republiken Finland"
+    ],
+    "views": 1855511,
+    "score": 74
+   },
+   {
+    "name": "Bulgaria",
+    "aliases": [
+     "Republic of Bulgaria",
+     "Bulgarian Republic"
+    ],
+    "views": 1807765,
+    "score": 77
+   },
+   {
+    "name": "Lithuania",
+    "aliases": [
+     "Republic of Lithuania"
+    ],
+    "views": 1735372,
+    "score": 80
+   },
+   {
+    "name": "Slovenia",
+    "aliases": [
+     "Slovenija",
+     "si",
+     "svn",
+     "slo",
+     "Republic of Slovenia"
+    ],
+    "views": 1589889,
+    "score": 83
+   },
+   {
+    "name": "Luxembourg",
+    "aliases": [
+     "Grand Duchy of Luxembourg"
+    ],
+    "views": 1585682,
+    "score": 87
+   },
+   {
+    "name": "North Macedonia",
+    "aliases": [
+     "Republic of North Macedonia",
+     "FYR Macedonia",
+     "Former Yugoslav Republic of Macedonia",
+     "Republic of Macedonia",
+     "MK",
+     "MKD",
+     "Makedonia",
+     "Macedonia",
+     "NM"
+    ],
+    "views": 1542398,
+    "score": 90
+   },
+   {
+    "name": "Slovakia",
+    "aliases": [
+     "Slovak Republic",
+     "SVK",
+     "SK"
+    ],
+    "views": 1523459,
+    "score": 93
+   },
+   {
+    "name": "Latvia",
+    "aliases": [
+     "lv",
+     "Leţmо̄ Vabāmо̄",
+     "Leţmо̄",
+     "Republic of Latvia",
+     "Latvian Republic",
+     "Latvija",
+     "Latveja",
+     "Latvijas Republika",
+     "Latvejas Republika"
+    ],
+    "views": 1512296,
+    "score": 97
+   },
+   {
+    "name": "Estonia",
+    "aliases": [
+     "Republic of Estonia",
+     "Estland",
+     "ee",
+     "Eesti Vabariik"
+    ],
+    "views": 1425218,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a Commonwealth member",
+  "answers": [
+   {
+    "name": "United Kingdom",
+    "aliases": [
+     "United Kingdom of Great Britain and Northern Ireland",
+     "U K",
+     "G B",
+     "Great Britain",
+     "Great Britain and Northern Ireland",
+     "the United Kingdom of Great Britain and Northern Ireland",
+     "the UK",
+     "the United Kingdom"
+    ],
+    "views": 6801610,
+    "score": 1
+   },
+   {
+    "name": "India",
+    "aliases": [
+     "Republic of India",
+     "Bharatvarsh",
+     "Hindustan",
+     "Bharata",
+     "Hindoostan",
+     "Indostan",
+     "Bharat Ganarajya",
+     "Al Hind",
+     "Tianzhu",
+     "Tenjiku"
+    ],
+    "views": 6206484,
+    "score": 3
+   },
+   {
+    "name": "Canada",
+    "aliases": [
+     "CA",
+     "CAN"
+    ],
+    "views": 4509605,
+    "score": 5
+   },
+   {
+    "name": "Australia",
+    "aliases": [
+     "Commonwealth of Australia",
+     "Straya",
+     "Aussieland",
+     "Oz",
+     "Stralia",
+     "New Holland",
+     "New Hollandia",
+     "Nova Hollandia",
+     "Down Under",
+     "Stria",
+     "The Commonwealth of Australia",
+     "'Straya"
+    ],
+    "views": 4467659,
+    "score": 6
+   },
+   {
+    "name": "Singapore",
+    "aliases": [
+     "Republic of Singapore",
+     "sg",
+     "Singapore City",
+     "Lion City",
+     "Garden City",
+     "S'pore"
+    ],
+    "views": 3928069,
+    "score": 8
+   },
+   {
+    "name": "Pakistan",
+    "aliases": [
+     "Islamic Republic of Pakistan",
+     "Republic of Pakistan",
+     "pk",
+     "Hồi Quốc",
+     "Tây Hồi"
+    ],
+    "views": 3256722,
+    "score": 10
+   },
+   {
+    "name": "New Zealand",
+    "aliases": [
+     "Dominion of New Zealand",
+     "Aotearoa New Zealand",
+     "NZ",
+     "NZL"
+    ],
+    "views": 2906638,
+    "score": 12
+   },
+   {
+    "name": "South Africa",
+    "aliases": [
+     "Republic of South Africa",
+     "RSA",
+     "SA",
+     "zaf",
+     "R.S.A."
+    ],
+    "views": 2845199,
+    "score": 14
+   },
+   {
+    "name": "Bangladesh",
+    "aliases": [
+     "People's Republic of Bangladesh",
+     "bd",
+     "Bangla Desh",
+     "Land of Bengal",
+     "Country of Bengal"
+    ],
+    "views": 2668724,
+    "score": 15
+   },
+   {
+    "name": "Mauritius",
+    "aliases": [
+     "Republic of Mauritius",
+     "Maurice",
+     "Moris",
+     "MU",
+     "MRI"
+    ],
+    "views": 2597970,
+    "score": 17
+   },
+   {
+    "name": "Cyprus",
+    "aliases": [
+     "Greek Cypriot State",
+     "Republic of Cyprus",
+     "Greek Administration of Southern Cyprus"
+    ],
+    "views": 2525644,
+    "score": 19
+   },
+   {
+    "name": "Malaysia",
+    "aliases": [
+     "Federation of Malaysia",
+     "Malaysia Federation"
+    ],
+    "views": 2389515,
+    "score": 21
+   },
+   {
+    "name": "Sri Lanka",
+    "aliases": [
+     "Democratic Socialist Republic of Sri Lanka",
+     "Taprobane",
+     "Serendib",
+     "Ceylan",
+     "lk",
+     "Lanka, Sri",
+     "sri",
+     "lke",
+     "ce",
+     "Srilanka",
+     "SRI"
+    ],
+    "views": 2370578,
+    "score": 23
+   },
+   {
+    "name": "Malta",
+    "aliases": [
+     "Republic of Malta"
+    ],
+    "views": 2282743,
+    "score": 24
+   },
+   {
+    "name": "Nigeria",
+    "aliases": [
+     "Federal Republic of Nigeria",
+     "Naija"
+    ],
+    "views": 2179466,
+    "score": 26
+   },
+   {
+    "name": "Guyana",
+    "aliases": [
+     "Co-operative Republic of Guyana",
+     "gy",
+     "Republic of Guyana"
+    ],
+    "views": 1894836,
+    "score": 28
+   },
+   {
+    "name": "Maldives",
+    "aliases": [
+     "mv",
+     "Republic of Maldives",
+     "MDV"
+    ],
+    "views": 1811156,
+    "score": 30
+   },
+   {
+    "name": "Ghana",
+    "aliases": [],
+    "views": 1754678,
+    "score": 32
+   },
+   {
+    "name": "Seychelles",
+    "aliases": [
+     "Republic of Seychelles",
+     "sc",
+     "SEY"
+    ],
+    "views": 1489834,
+    "score": 33
+   },
+   {
+    "name": "Namibia",
+    "aliases": [
+     "Republic of Namibia",
+     "na"
+    ],
+    "views": 1483086,
+    "score": 35
+   },
+   {
+    "name": "Eswatini",
+    "aliases": [
+     "sz",
+     "Umbuso weSwatini",
+     "eSwatini",
+     "Kingdom of Swaziland"
+    ],
+    "views": 1458002,
+    "score": 37
+   },
+   {
+    "name": "Tanzania",
+    "aliases": [
+     "United Republic of Tanzania",
+     "tz",
+     "United Republic of Tanganyika and Zanzibar",
+     "tza",
+     "Tanzania, United Republic of"
+    ],
+    "views": 1447529,
+    "score": 39
+   },
+   {
+    "name": "Papua New Guinea",
+    "aliases": [
+     "Independent State of Papua New Guinea"
+    ],
+    "views": 1431448,
+    "score": 41
+   },
+   {
+    "name": "Brunei",
+    "aliases": [
+     "bn",
+     "Nation of Brunei, the Abode of Peace",
+     "Negara Brunei Darussalam"
+    ],
+    "views": 1357530,
+    "score": 42
+   },
+   {
+    "name": "Fiji",
+    "aliases": [
+     "Republic of Fiji",
+     "fj",
+     "Republic of the Fiji Islands",
+     "Viti",
+     "Fijī",
+     "Matanitu Tugalala o Viti",
+     "Fijī Gaṇarājya"
+    ],
+    "views": 1349691,
+    "score": 44
+   },
+   {
+    "name": "Kiribati",
+    "aliases": [
+     "Republic of Kiribati",
+     "ki"
+    ],
+    "views": 1333298,
+    "score": 46
+   },
+   {
+    "name": "Uganda",
+    "aliases": [
+     "Republic of Uganda",
+     "ug",
+     "The Republic of Uganda",
+     "Ugandah",
+     "+256",
+     "Ouganda",
+     "Pearl of Africa"
+    ],
+    "views": 1318673,
+    "score": 48
+   },
+   {
+    "name": "The Bahamas",
+    "aliases": [
+     "Commonwealth of The Bahamas",
+     "Commonwealth of the Bahamas",
+     "bs",
+     "Bahama Islands",
+     "Bahamas",
+     "Bahamas, The"
+    ],
+    "views": 1295336,
+    "score": 50
+   },
+   {
+    "name": "Nauru",
+    "aliases": [
+     "Pleasant Island",
+     "Republic of Naoero",
+     "Republic of Nauru",
+     "Naoero"
+    ],
+    "views": 1285478,
+    "score": 51
+   },
+   {
+    "name": "Jamaica",
+    "aliases": [
+     "JA",
+     "Commonwealth of Jamaica"
+    ],
+    "views": 1284433,
+    "score": 53
+   },
+   {
+    "name": "Belize",
+    "aliases": [
+     "bz"
+    ],
+    "views": 1283873,
+    "score": 55
+   },
+   {
+    "name": "Trinidad and Tobago",
+    "aliases": [
+     "Republic of Trinidad and Tobago",
+     "tt",
+     "Trinidad & Tobago"
+    ],
+    "views": 1235526,
+    "score": 57
+   },
+   {
+    "name": "Rwanda",
+    "aliases": [
+     "Republic of Rwanda",
+     "The Land of a Thousand Hills"
+    ],
+    "views": 1226807,
+    "score": 59
+   },
+   {
+    "name": "Kenya",
+    "aliases": [
+     "Republic of Kenya",
+     "ke"
+    ],
+    "views": 1216567,
+    "score": 60
+   },
+   {
+    "name": "Barbados",
+    "aliases": [
+     "bb",
+     "BAR",
+     "Barbadoes"
+    ],
+    "views": 1138469,
+    "score": 62
+   },
+   {
+    "name": "Cameroon",
+    "aliases": [
+     "Republic of Cameroon"
+    ],
+    "views": 1056942,
+    "score": 64
+   },
+   {
+    "name": "Sierra Leone",
+    "aliases": [
+     "Republic of Sierra Leone",
+     "sl",
+     "SLE"
+    ],
+    "views": 1012549,
+    "score": 66
+   },
+   {
+    "name": "Vanuatu",
+    "aliases": [
+     "Republic of Vanuatu",
+     "vu",
+     "vut",
+     "van",
+     "VAN"
+    ],
+    "views": 998646,
+    "score": 68
+   },
+   {
+    "name": "Botswana",
+    "aliases": [
+     "bw",
+     "Republic of Botswana",
+     "Lefatshe la Botswana"
+    ],
+    "views": 928342,
+    "score": 69
+   },
+   {
+    "name": "Mozambique",
+    "aliases": [
+     "Moçambique",
+     "República de Moçambique",
+     "mz",
+     "Republic of Mozambique"
+    ],
+    "views": 926394,
+    "score": 71
+   },
+   {
+    "name": "Samoa",
+    "aliases": [
+     "Western Samoa",
+     "Independent State of Samoa",
+     "ws",
+     "SAM"
+    ],
+    "views": 870981,
+    "score": 73
+   },
+   {
+    "name": "Grenada",
+    "aliases": [
+     "gd",
+     "GRN"
+    ],
+    "views": 868763,
+    "score": 75
+   },
+   {
+    "name": "The Gambia",
+    "aliases": [
+     "Islamic Republic of the Gambia",
+     "Republic of the Gambia",
+     "Gambia"
+    ],
+    "views": 829369,
+    "score": 77
+   },
+   {
+    "name": "Saint Lucia",
+    "aliases": [
+     "lc",
+     "St. Lucia",
+     "St Lucia",
+     "Iyonola",
+     "Hewanorra",
+     "lca"
+    ],
+    "views": 824737,
+    "score": 78
+   },
+   {
+    "name": "Lesotho",
+    "aliases": [
+     "Kingdom of Lesotho",
+     "ls",
+     "The Mountain Kingdom"
+    ],
+    "views": 817842,
+    "score": 80
+   },
+   {
+    "name": "Zambia",
+    "aliases": [
+     "Republic of Zambia",
+     "Zed"
+    ],
+    "views": 814708,
+    "score": 82
+   },
+   {
+    "name": "Tonga",
+    "aliases": [
+     "to",
+     "Kingdom of Tonga",
+     "Friendly Islands",
+     "Tonga Islands"
+    ],
+    "views": 784256,
+    "score": 84
+   },
+   {
+    "name": "Dominica",
+    "aliases": [
+     "Commonwealth of Dominica",
+     "The Commonwealth of Dominica",
+     "dm",
+     "DOM",
+     "Wai‘tu kubuli",
+     "Wai'tu kubuli",
+     "Island of Dominica"
+    ],
+    "views": 747685,
+    "score": 86
+   },
+   {
+    "name": "Tuvalu",
+    "aliases": [
+     "Ellice Islands",
+     "tv",
+     "TUV"
+    ],
+    "views": 738097,
+    "score": 87
+   },
+   {
+    "name": "Saint Kitts and Nevis",
+    "aliases": [
+     "Saint Christopher and Nevis",
+     "Federation of Saint Christopher and Nevis",
+     "Federation of Saint Kitts and Nevis",
+     "St. Kitts and Nevis",
+     "St. Kitts & Nevis",
+     "St Kitts and Nevis",
+     "St Kitts & Nevis",
+     "Kitts and Nevis",
+     "Kitts & Nevis"
+    ],
+    "views": 722497,
+    "score": 89
+   },
+   {
+    "name": "Gabon",
+    "aliases": [
+     "Gabonese Republic",
+     "République Gabonaise",
+     "ga",
+     "Republique Gabonaise",
+     "GAB"
+    ],
+    "views": 692591,
+    "score": 91
+   },
+   {
+    "name": "Malawi",
+    "aliases": [
+     "Republic of Malawi",
+     "mw"
+    ],
+    "views": 673826,
+    "score": 93
+   },
+   {
+    "name": "Togo",
+    "aliases": [
+     "Togolese Republic",
+     "tg"
+    ],
+    "views": 643958,
+    "score": 95
+   },
+   {
+    "name": "Solomon Islands",
+    "aliases": [
+     "sb",
+     "SOL",
+     "the Solomon Islands"
+    ],
+    "views": 611025,
+    "score": 96
+   },
+   {
+    "name": "Antigua and Barbuda",
+    "aliases": [
+     "Antigua & Barbuda",
+     "Antigua–Barbuda",
+     "Antigua-Barbuda"
+    ],
+    "views": 578747,
+    "score": 98
+   },
+   {
+    "name": "Saint Vincent and the Grenadines",
+    "aliases": [
+     "vc",
+     "St. Vincent and the Grenadines",
+     "St Vincent and the Grenadines",
+     "Saint Vincent",
+     "St. Vincent",
+     "St Vincent",
+     "vct"
+    ],
+    "views": 561672,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country that uses the euro",
+  "answers": [
+   {
+    "name": "Germany",
+    "aliases": [
+     "Federal Republic of Germany",
+     "DE",
+     "DEU",
+     "FRG",
+     "BRD"
+    ],
+    "views": 4105505,
+    "score": 1
+   },
+   {
+    "name": "Spain",
+    "aliases": [
+     "Kingdom of Spain"
+    ],
+    "views": 3670408,
+    "score": 5
+   },
+   {
+    "name": "France",
+    "aliases": [
+     "French Republic"
+    ],
+    "views": 3502476,
+    "score": 8
+   },
+   {
+    "name": "Netherlands",
+    "aliases": [
+     "Kingdom of the Netherlands",
+     "Netherlands",
+     "the Netherlands",
+     "Nederlanden",
+     "Kingdom of Netherlands"
+    ],
+    "views": 3106877,
+    "score": 12
+   },
+   {
+    "name": "Italy",
+    "aliases": [
+     "Italian Republic",
+     "Republic of Italy"
+    ],
+    "views": 2678550,
+    "score": 16
+   },
+   {
+    "name": "Cyprus",
+    "aliases": [
+     "Greek Cypriot State",
+     "Republic of Cyprus",
+     "Greek Administration of Southern Cyprus"
+    ],
+    "views": 2525644,
+    "score": 19
+   },
+   {
+    "name": "Monaco",
+    "aliases": [
+     "Principality of Monaco",
+     "mc",
+     "Fort-Hercule",
+     "Principality and Diocese of Monaco",
+     "Principauté de Monaco",
+     "Mùnegu",
+     "Prinçipatu de Mùnegu",
+     "Principato di Monaco",
+     "Principatu de Mu̍negu"
+    ],
+    "views": 2429385,
+    "score": 23
+   },
+   {
+    "name": "Portugal",
+    "aliases": [
+     "Portuguese Republic",
+     "POR"
+    ],
+    "views": 2414954,
+    "score": 27
+   },
+   {
+    "name": "Croatia",
+    "aliases": [
+     "Republic of Croatia",
+     "RH"
+    ],
+    "views": 2285471,
+    "score": 30
+   },
+   {
+    "name": "Malta",
+    "aliases": [
+     "Republic of Malta"
+    ],
+    "views": 2282743,
+    "score": 34
+   },
+   {
+    "name": "Belgium",
+    "aliases": [
+     "Kingdom of Belgium"
+    ],
+    "views": 2221773,
+    "score": 38
+   },
+   {
+    "name": "Kosovo",
+    "aliases": [
+     "Republic of Kosovo",
+     "RKS"
+    ],
+    "views": 2033636,
+    "score": 41
+   },
+   {
+    "name": "Greece",
+    "aliases": [
+     "Hellenic Republic",
+     "gr",
+     "el",
+     "Greek Republic",
+     "Hellas, Greece"
+    ],
+    "views": 1908134,
+    "score": 45
+   },
+   {
+    "name": "Austria",
+    "aliases": [
+     "Republic of Austria"
+    ],
+    "views": 1872125,
+    "score": 49
+   },
+   {
+    "name": "Montenegro",
+    "aliases": [
+     "Republic of Montenegro",
+     "Cernogoria"
+    ],
+    "views": 1863194,
+    "score": 52
+   },
+   {
+    "name": "Finland",
+    "aliases": [
+     "Republic of Finland",
+     "Finnia",
+     "Land of Thousand Lakes",
+     "fi",
+     "Suomen tasavalta",
+     "Republiken Finland"
+    ],
+    "views": 1855511,
+    "score": 56
+   },
+   {
+    "name": "Bulgaria",
+    "aliases": [
+     "Republic of Bulgaria",
+     "Bulgarian Republic"
+    ],
+    "views": 1807765,
+    "score": 60
+   },
+   {
+    "name": "Lithuania",
+    "aliases": [
+     "Republic of Lithuania"
+    ],
+    "views": 1735372,
+    "score": 63
+   },
+   {
+    "name": "Republic of Ireland",
+    "aliases": [
+     "Southern Ireland",
+     "Irish Republic"
+    ],
+    "views": 1689633,
+    "score": 67
+   },
+   {
+    "name": "Slovenia",
+    "aliases": [
+     "Slovenija",
+     "si",
+     "svn",
+     "slo",
+     "Republic of Slovenia"
+    ],
+    "views": 1589889,
+    "score": 71
+   },
+   {
+    "name": "Luxembourg",
+    "aliases": [
+     "Grand Duchy of Luxembourg"
+    ],
+    "views": 1585682,
+    "score": 74
+   },
+   {
+    "name": "Slovakia",
+    "aliases": [
+     "Slovak Republic",
+     "SVK",
+     "SK"
+    ],
+    "views": 1523459,
+    "score": 78
+   },
+   {
+    "name": "Latvia",
+    "aliases": [
+     "lv",
+     "Leţmо̄ Vabāmо̄",
+     "Leţmо̄",
+     "Republic of Latvia",
+     "Latvian Republic",
+     "Latvija",
+     "Latveja",
+     "Latvijas Republika",
+     "Latvejas Republika"
+    ],
+    "views": 1512296,
+    "score": 82
+   },
+   {
+    "name": "Zimbabwe",
+    "aliases": [
+     "Republic of Zimbabwe",
+     "Southern Rhodesia",
+     "Rhodesia",
+     "Zimbabwe Rhodesia"
+    ],
+    "views": 1496864,
+    "score": 85
+   },
+   {
+    "name": "Vatican City",
+    "aliases": [
+     "Vatican City State",
+     "Papal State",
+     "Vatican",
+     "The Vatican",
+     "Status Civitatis Vaticanae",
+     "Stato della Città del Vaticano",
+     "Città del Vaticano",
+     "State of Vatican City",
+     "Holy See"
+    ],
+    "views": 1443604,
+    "score": 89
+   },
+   {
+    "name": "Estonia",
+    "aliases": [
+     "Republic of Estonia",
+     "Estland",
+     "ee",
+     "Eesti Vabariik"
+    ],
+    "views": 1425218,
+    "score": 93
+   },
+   {
+    "name": "Andorra",
+    "aliases": [
+     "Principality of Andorra",
+     "Principality of the Valleys of Andorra"
+    ],
+    "views": 1378656,
+    "score": 96
+   },
+   {
+    "name": "San Marino",
+    "aliases": [
+     "sm",
+     "Most Serene Republic of San Marino"
+    ],
+    "views": 1180114,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country where French is official",
+  "answers": [
+   {
+    "name": "Canada",
+    "aliases": [
+     "CA",
+     "CAN"
+    ],
+    "views": 4509605,
+    "score": 1
+   },
+   {
+    "name": "France",
+    "aliases": [
+     "French Republic"
+    ],
+    "views": 3502476,
+    "score": 5
+   },
+   {
+    "name": "Democratic Republic of the Congo",
+    "aliases": [
+     "DRC",
+     "DR Congo",
+     "Democratic Republic of Congo",
+     "cd",
+     "Dem. Republic of the Congo",
+     "Dem. Republic of Congo",
+     "Dem. Rep. Congo",
+     "Congo (Kinshasa)",
+     "COD",
+     "D.R.C."
+    ],
+    "views": 2961487,
+    "score": 8
+   },
+   {
+    "name": "Switzerland",
+    "aliases": [
+     "Swiss Confederation",
+     "Swiss",
+     "Confoederatio Helvetica"
+    ],
+    "views": 2720077,
+    "score": 12
+   },
+   {
+    "name": "Mauritius",
+    "aliases": [
+     "Republic of Mauritius",
+     "Maurice",
+     "Moris",
+     "MU",
+     "MRI"
+    ],
+    "views": 2597970,
+    "score": 16
+   },
+   {
+    "name": "Monaco",
+    "aliases": [
+     "Principality of Monaco",
+     "mc",
+     "Fort-Hercule",
+     "Principality and Diocese of Monaco",
+     "Principauté de Monaco",
+     "Mùnegu",
+     "Prinçipatu de Mùnegu",
+     "Principato di Monaco",
+     "Principatu de Mu̍negu"
+    ],
+    "views": 2429385,
+    "score": 19
+   },
+   {
+    "name": "Belgium",
+    "aliases": [
+     "Kingdom of Belgium"
+    ],
+    "views": 2221773,
+    "score": 23
+   },
+   {
+    "name": "Ivory Coast",
+    "aliases": [
+     "Republic of Côte d'Ivoire",
+     "ci",
+     "Cote d'Ivoire",
+     "Republic of Cote d'Ivoire",
+     "Côte-d'Ivoire",
+     "Cote d'lvoire",
+     "Cote Ivoire",
+     "Republic of Ivory Coast",
+     "Cote-d'Ivoire",
+     "Republic of the Ivory Coast",
+     "The Ivory Coast"
+    ],
+    "views": 1875000,
+    "score": 27
+   },
+   {
+    "name": "Senegal",
+    "aliases": [
+     "Republic of Senegal"
+    ],
+    "views": 1710627,
+    "score": 30
+   },
+   {
+    "name": "Haiti",
+    "aliases": [
+     "Republic of Haiti",
+     "ht",
+     "Hayti",
+     "Haitian Republic",
+     "Ayiti",
+     "HAI"
+    ],
+    "views": 1703661,
+    "score": 34
+   },
+   {
+    "name": "Luxembourg",
+    "aliases": [
+     "Grand Duchy of Luxembourg"
+    ],
+    "views": 1585682,
+    "score": 38
+   },
+   {
+    "name": "Seychelles",
+    "aliases": [
+     "Republic of Seychelles",
+     "sc",
+     "SEY"
+    ],
+    "views": 1489834,
+    "score": 41
+   },
+   {
+    "name": "Madagascar",
+    "aliases": [
+     "mg",
+     "Republic of Madagascar",
+     "Malagaskar",
+     "Malagascar"
+    ],
+    "views": 1485484,
+    "score": 45
+   },
+   {
+    "name": "Mauritania",
+    "aliases": [
+     "Islamic Republic of Mauritania",
+     "Muritanya",
+     "Agawej",
+     "Gànnaar",
+     "Murutaane",
+     "Moritani",
+     "mr",
+     "Gannaar",
+     "Mauretania"
+    ],
+    "views": 1303681,
+    "score": 49
+   },
+   {
+    "name": "Rwanda",
+    "aliases": [
+     "Republic of Rwanda",
+     "The Land of a Thousand Hills"
+    ],
+    "views": 1226807,
+    "score": 52
+   },
+   {
+    "name": "Equatorial Guinea",
+    "aliases": [
+     "Republic of Equatorial Guinea",
+     "gq",
+     "GEQ"
+    ],
+    "views": 1210561,
+    "score": 56
+   },
+   {
+    "name": "Benin",
+    "aliases": [
+     "Republic of Benin"
+    ],
+    "views": 1145092,
+    "score": 60
+   },
+   {
+    "name": "Cameroon",
+    "aliases": [
+     "Republic of Cameroon"
+    ],
+    "views": 1056942,
+    "score": 63
+   },
+   {
+    "name": "Vanuatu",
+    "aliases": [
+     "Republic of Vanuatu",
+     "vu",
+     "vut",
+     "van",
+     "VAN"
+    ],
+    "views": 998646,
+    "score": 67
+   },
+   {
+    "name": "Djibouti",
+    "aliases": [
+     "Republic of Djibouti",
+     "Jabuuti",
+     "Gabuuti",
+     "Jībūtī",
+     "dj"
+    ],
+    "views": 916179,
+    "score": 71
+   },
+   {
+    "name": "Central African Republic",
+    "aliases": [
+     "Central Africa",
+     "cf"
+    ],
+    "views": 890749,
+    "score": 74
+   },
+   {
+    "name": "Republic of the Congo",
+    "aliases": [
+     "Congo Republic",
+     "République du Congo",
+     "Republic of Congo",
+     "cg",
+     "Rep. Congo",
+     "Republique du Congo",
+     "Congo (Brazzaville)"
+    ],
+    "views": 856906,
+    "score": 78
+   },
+   {
+    "name": "Chad",
+    "aliases": [
+     "Republic of Chad",
+     "td",
+     "CHA",
+     "GUM"
+    ],
+    "views": 819190,
+    "score": 82
+   },
+   {
+    "name": "Burundi",
+    "aliases": [
+     "Republic of Burundi",
+     "bi",
+     "Republika y'Uburundi",
+     "Gouvernement du Burundi"
+    ],
+    "views": 791649,
+    "score": 85
+   },
+   {
+    "name": "Guinea",
+    "aliases": [
+     "Guinea-Conakry",
+     "Republic of Guinea",
+     "gn",
+     "GUI"
+    ],
+    "views": 751154,
+    "score": 89
+   },
+   {
+    "name": "Comoros",
+    "aliases": [
+     "Juzur al-Qumur",
+     "Juzur al-Qamar",
+     "Union of the Comoros",
+     "Udzima wa Komori",
+     "Union des Comores",
+     "al-Ittiḥād al-Qumurī",
+     "km",
+     "Massiwa ya komori",
+     "ouvoimoja wakomori",
+     "the Comoros"
+    ],
+    "views": 716182,
+    "score": 93
+   },
+   {
+    "name": "Gabon",
+    "aliases": [
+     "Gabonese Republic",
+     "République Gabonaise",
+     "ga",
+     "Republique Gabonaise",
+     "GAB"
+    ],
+    "views": 692591,
+    "score": 96
+   },
+   {
+    "name": "Togo",
+    "aliases": [
+     "Togolese Republic",
+     "tg"
+    ],
+    "views": 643958,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country where Spanish is official",
+  "answers": [
+   {
+    "name": "United States",
+    "aliases": [
+     "the States",
+     "the United States of America",
+     "US of America",
+     "the US",
+     "the U.S.",
+     "the US of A",
+     "U.S. of America",
+     "the US of America",
+     "the USA",
+     "the U.S.A.",
+     "the U.S. of A",
+     "US of A",
+     "the U.S. of America",
+     "the United States",
+     "Merica",
+     "Murica",
+     "U. S.",
+     "U. S. A.",
+     "United States of America",
+     "'Murica"
+    ],
+    "views": 13257659,
+    "score": 1
+   },
+   {
+    "name": "Venezuela",
+    "aliases": [
+     "Bolivarian Republic of Venezuela",
+     "BR Venezuela",
+     "Republic of Venezuela"
+    ],
+    "views": 5375636,
+    "score": 6
+   },
+   {
+    "name": "Argentina",
+    "aliases": [
+     "Argentine Republic",
+     "Republic of Argentina",
+     "Republica Argentina"
+    ],
+    "views": 3785202,
+    "score": 11
+   },
+   {
+    "name": "Spain",
+    "aliases": [
+     "Kingdom of Spain"
+    ],
+    "views": 3670408,
+    "score": 16
+   },
+   {
+    "name": "Mexico",
+    "aliases": [
+     "Mexican United States",
+     "Mexican Republic",
+     "US of M",
+     "United States of Mexico",
+     "mx",
+     "United Mexican States",
+     "MXN"
+    ],
+    "views": 3205966,
+    "score": 21
+   },
+   {
+    "name": "Cuba",
+    "aliases": [
+     "Republic of Cuba",
+     "cu"
+    ],
+    "views": 2161716,
+    "score": 26
+   },
+   {
+    "name": "Colombia",
+    "aliases": [
+     "Republic of Colombia",
+     "The Republic of Colombia",
+     "Colombiá"
+    ],
+    "views": 2143489,
+    "score": 31
+   },
+   {
+    "name": "Dominican Republic",
+    "aliases": [
+     "República Dominicana",
+     "RD",
+     "Republica Dominicana",
+     "Dominicana",
+     "DomRep"
+    ],
+    "views": 1586257,
+    "score": 36
+   },
+   {
+    "name": "Paraguay",
+    "aliases": [
+     "Republic of Paraguay",
+     "Heart of South America"
+    ],
+    "views": 1580086,
+    "score": 41
+   },
+   {
+    "name": "Chile",
+    "aliases": [
+     "Republic of Chile",
+     "CHI"
+    ],
+    "views": 1456120,
+    "score": 46
+   },
+   {
+    "name": "El Salvador",
+    "aliases": [
+     "sv",
+     "Republic of El Salvador",
+     "ESA",
+     "Salvador"
+    ],
+    "views": 1378391,
+    "score": 51
+   },
+   {
+    "name": "Ecuador",
+    "aliases": [
+     "Republic of Ecuador",
+     "Republic of the Equator",
+     "Republic of Equator",
+     "The Ecuadorian State"
+    ],
+    "views": 1293293,
+    "score": 55
+   },
+   {
+    "name": "Peru",
+    "aliases": [
+     "pe",
+     "Republic of Peru",
+     "Republica del Peru",
+     "per"
+    ],
+    "views": 1290779,
+    "score": 60
+   },
+   {
+    "name": "Equatorial Guinea",
+    "aliases": [
+     "Republic of Equatorial Guinea",
+     "gq",
+     "GEQ"
+    ],
+    "views": 1210561,
+    "score": 65
+   },
+   {
+    "name": "Bolivia",
+    "aliases": [
+     "Plurinational State of Bolivia",
+     "Republic of Bolivia",
+     "Bolivia (Plurinational State of)"
+    ],
+    "views": 1142762,
+    "score": 70
+   },
+   {
+    "name": "Nicaragua",
+    "aliases": [
+     "ni",
+     "Republic of Nicaragua",
+     "NIC",
+     "NI",
+     "NCA"
+    ],
+    "views": 1128802,
+    "score": 75
+   },
+   {
+    "name": "Costa Rica",
+    "aliases": [
+     "Republic of Costa Rica",
+     "cr"
+    ],
+    "views": 1067740,
+    "score": 80
+   },
+   {
+    "name": "Panama",
+    "aliases": [
+     "Republic of Panama",
+     "pa"
+    ],
+    "views": 1065565,
+    "score": 85
+   },
+   {
+    "name": "Guatemala",
+    "aliases": [
+     "gt",
+     "Republic of Guatemala",
+     "GTM",
+     "GT"
+    ],
+    "views": 1039657,
+    "score": 90
+   },
+   {
+    "name": "Honduras",
+    "aliases": [
+     "hn",
+     "Republic of Honduras",
+     "Honduran Republic",
+     "HON"
+    ],
+    "views": 877606,
+    "score": 95
+   },
+   {
+    "name": "Antigua and Barbuda",
+    "aliases": [
+     "Antigua & Barbuda",
+     "Antigua–Barbuda",
+     "Antigua-Barbuda"
+    ],
+    "views": 578747,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country where English is official",
+  "answers": [
+   {
+    "name": "United Kingdom",
+    "aliases": [
+     "United Kingdom of Great Britain and Northern Ireland",
+     "U K",
+     "G B",
+     "Great Britain",
+     "Great Britain and Northern Ireland",
+     "the United Kingdom of Great Britain and Northern Ireland",
+     "the UK",
+     "the United Kingdom"
+    ],
+    "views": 6801610,
+    "score": 1
+   },
+   {
+    "name": "India",
+    "aliases": [
+     "Republic of India",
+     "Bharatvarsh",
+     "Hindustan",
+     "Bharata",
+     "Hindoostan",
+     "Indostan",
+     "Bharat Ganarajya",
+     "Al Hind",
+     "Tianzhu",
+     "Tenjiku"
+    ],
+    "views": 6206484,
+    "score": 3
+   },
+   {
+    "name": "Canada",
+    "aliases": [
+     "CA",
+     "CAN"
+    ],
+    "views": 4509605,
+    "score": 4
+   },
+   {
+    "name": "Australia",
+    "aliases": [
+     "Commonwealth of Australia",
+     "Straya",
+     "Aussieland",
+     "Oz",
+     "Stralia",
+     "New Holland",
+     "New Hollandia",
+     "Nova Hollandia",
+     "Down Under",
+     "Stria",
+     "The Commonwealth of Australia",
+     "'Straya"
+    ],
+    "views": 4467659,
+    "score": 6
+   },
+   {
+    "name": "Singapore",
+    "aliases": [
+     "Republic of Singapore",
+     "sg",
+     "Singapore City",
+     "Lion City",
+     "Garden City",
+     "S'pore"
+    ],
+    "views": 3928069,
+    "score": 8
+   },
+   {
+    "name": "Pakistan",
+    "aliases": [
+     "Islamic Republic of Pakistan",
+     "Republic of Pakistan",
+     "pk",
+     "Hồi Quốc",
+     "Tây Hồi"
+    ],
+    "views": 3256722,
+    "score": 10
+   },
+   {
+    "name": "Philippines",
+    "aliases": [
+     "Republic of the Philippines",
+     "The Philippines",
+     "Philippine Islands",
+     "RP"
+    ],
+    "views": 3164067,
+    "score": 11
+   },
+   {
+    "name": "New Zealand",
+    "aliases": [
+     "Dominion of New Zealand",
+     "Aotearoa New Zealand",
+     "NZ",
+     "NZL"
+    ],
+    "views": 2906638,
+    "score": 13
+   },
+   {
+    "name": "South Africa",
+    "aliases": [
+     "Republic of South Africa",
+     "RSA",
+     "SA",
+     "zaf",
+     "R.S.A."
+    ],
+    "views": 2845199,
+    "score": 15
+   },
+   {
+    "name": "Mauritius",
+    "aliases": [
+     "Republic of Mauritius",
+     "Maurice",
+     "Moris",
+     "MU",
+     "MRI"
+    ],
+    "views": 2597970,
+    "score": 17
+   },
+   {
+    "name": "Malta",
+    "aliases": [
+     "Republic of Malta"
+    ],
+    "views": 2282743,
+    "score": 18
+   },
+   {
+    "name": "Nigeria",
+    "aliases": [
+     "Federal Republic of Nigeria",
+     "Naija"
+    ],
+    "views": 2179466,
+    "score": 20
+   },
+   {
+    "name": "Guyana",
+    "aliases": [
+     "Co-operative Republic of Guyana",
+     "gy",
+     "Republic of Guyana"
+    ],
+    "views": 1894836,
+    "score": 22
+   },
+   {
+    "name": "Ghana",
+    "aliases": [],
+    "views": 1754678,
+    "score": 24
+   },
+   {
+    "name": "Republic of Ireland",
+    "aliases": [
+     "Southern Ireland",
+     "Irish Republic"
+    ],
+    "views": 1689633,
+    "score": 25
+   },
+   {
+    "name": "Eritrea",
+    "aliases": [
+     "State of Eritrea",
+     "Ertrā",
+     "Iritriyā",
+     "er"
+    ],
+    "views": 1533396,
+    "score": 27
+   },
+   {
+    "name": "Zimbabwe",
+    "aliases": [
+     "Republic of Zimbabwe",
+     "Southern Rhodesia",
+     "Rhodesia",
+     "Zimbabwe Rhodesia"
+    ],
+    "views": 1496864,
+    "score": 29
+   },
+   {
+    "name": "Seychelles",
+    "aliases": [
+     "Republic of Seychelles",
+     "sc",
+     "SEY"
+    ],
+    "views": 1489834,
+    "score": 31
+   },
+   {
+    "name": "Namibia",
+    "aliases": [
+     "Republic of Namibia",
+     "na"
+    ],
+    "views": 1483086,
+    "score": 32
+   },
+   {
+    "name": "Eswatini",
+    "aliases": [
+     "sz",
+     "Umbuso weSwatini",
+     "eSwatini",
+     "Kingdom of Swaziland"
+    ],
+    "views": 1458002,
+    "score": 34
+   },
+   {
+    "name": "Tanzania",
+    "aliases": [
+     "United Republic of Tanzania",
+     "tz",
+     "United Republic of Tanganyika and Zanzibar",
+     "tza",
+     "Tanzania, United Republic of"
+    ],
+    "views": 1447529,
+    "score": 36
+   },
+   {
+    "name": "Papua New Guinea",
+    "aliases": [
+     "Independent State of Papua New Guinea"
+    ],
+    "views": 1431448,
+    "score": 37
+   },
+   {
+    "name": "Fiji",
+    "aliases": [
+     "Republic of Fiji",
+     "fj",
+     "Republic of the Fiji Islands",
+     "Viti",
+     "Fijī",
+     "Matanitu Tugalala o Viti",
+     "Fijī Gaṇarājya"
+    ],
+    "views": 1349691,
+    "score": 39
+   },
+   {
+    "name": "Sudan",
+    "aliases": [
+     "Republic of the Sudan",
+     "as-Sūdān",
+     "sd",
+     "North Sudan",
+     "the Sudan",
+     "Republic of Sudan",
+     "SUD",
+     "Soudan",
+     "as-Sudan",
+     "al-Sudan"
+    ],
+    "views": 1335178,
+    "score": 41
+   },
+   {
+    "name": "Kiribati",
+    "aliases": [
+     "Republic of Kiribati",
+     "ki"
+    ],
+    "views": 1333298,
+    "score": 43
+   },
+   {
+    "name": "Uganda",
+    "aliases": [
+     "Republic of Uganda",
+     "ug",
+     "The Republic of Uganda",
+     "Ugandah",
+     "+256",
+     "Ouganda",
+     "Pearl of Africa"
+    ],
+    "views": 1318673,
+    "score": 44
+   },
+   {
+    "name": "Liberia",
+    "aliases": [
+     "Republic of Liberia",
+     "lr",
+     "Liber"
+    ],
+    "views": 1317553,
+    "score": 46
+   },
+   {
+    "name": "The Bahamas",
+    "aliases": [
+     "Commonwealth of The Bahamas",
+     "Commonwealth of the Bahamas",
+     "bs",
+     "Bahama Islands",
+     "Bahamas",
+     "Bahamas, The"
+    ],
+    "views": 1295336,
+    "score": 48
+   },
+   {
+    "name": "Nauru",
+    "aliases": [
+     "Pleasant Island",
+     "Republic of Naoero",
+     "Republic of Nauru",
+     "Naoero"
+    ],
+    "views": 1285478,
+    "score": 50
+   },
+   {
+    "name": "Jamaica",
+    "aliases": [
+     "JA",
+     "Commonwealth of Jamaica"
+    ],
+    "views": 1284433,
+    "score": 51
+   },
+   {
+    "name": "Belize",
+    "aliases": [
+     "bz"
+    ],
+    "views": 1283873,
+    "score": 53
+   },
+   {
+    "name": "Trinidad and Tobago",
+    "aliases": [
+     "Republic of Trinidad and Tobago",
+     "tt",
+     "Trinidad & Tobago"
+    ],
+    "views": 1235526,
+    "score": 55
+   },
+   {
+    "name": "Rwanda",
+    "aliases": [
+     "Republic of Rwanda",
+     "The Land of a Thousand Hills"
+    ],
+    "views": 1226807,
+    "score": 57
+   },
+   {
+    "name": "Kenya",
+    "aliases": [
+     "Republic of Kenya",
+     "ke"
+    ],
+    "views": 1216567,
+    "score": 58
+   },
+   {
+    "name": "Barbados",
+    "aliases": [
+     "bb",
+     "BAR",
+     "Barbadoes"
+    ],
+    "views": 1138469,
+    "score": 60
+   },
+   {
+    "name": "South Sudan",
+    "aliases": [
+     "Republic of South Sudan",
+     "Southern Sudan",
+     "ss"
+    ],
+    "views": 1114510,
+    "score": 62
+   },
+   {
+    "name": "Cameroon",
+    "aliases": [
+     "Republic of Cameroon"
+    ],
+    "views": 1056942,
+    "score": 64
+   },
+   {
+    "name": "Sierra Leone",
+    "aliases": [
+     "Republic of Sierra Leone",
+     "sl",
+     "SLE"
+    ],
+    "views": 1012549,
+    "score": 65
+   },
+   {
+    "name": "Vanuatu",
+    "aliases": [
+     "Republic of Vanuatu",
+     "vu",
+     "vut",
+     "van",
+     "VAN"
+    ],
+    "views": 998646,
+    "score": 67
+   },
+   {
+    "name": "Botswana",
+    "aliases": [
+     "bw",
+     "Republic of Botswana",
+     "Lefatshe la Botswana"
+    ],
+    "views": 928342,
+    "score": 69
+   },
+   {
+    "name": "Samoa",
+    "aliases": [
+     "Western Samoa",
+     "Independent State of Samoa",
+     "ws",
+     "SAM"
+    ],
+    "views": 870981,
+    "score": 70
+   },
+   {
+    "name": "Grenada",
+    "aliases": [
+     "gd",
+     "GRN"
+    ],
+    "views": 868763,
+    "score": 72
+   },
+   {
+    "name": "Palau",
+    "aliases": [
+     "Republic of Palau",
+     "Belau",
+     "Pelew",
+     "pw",
+     "Republic of Belau",
+     "Pelew islands",
+     "Peeloo",
+     "Pellew"
+    ],
+    "views": 868143,
+    "score": 74
+   },
+   {
+    "name": "The Gambia",
+    "aliases": [
+     "Islamic Republic of the Gambia",
+     "Republic of the Gambia",
+     "Gambia"
+    ],
+    "views": 829369,
+    "score": 76
+   },
+   {
+    "name": "Saint Lucia",
+    "aliases": [
+     "lc",
+     "St. Lucia",
+     "St Lucia",
+     "Iyonola",
+     "Hewanorra",
+     "lca"
+    ],
+    "views": 824737,
+    "score": 77
+   },
+   {
+    "name": "Lesotho",
+    "aliases": [
+     "Kingdom of Lesotho",
+     "ls",
+     "The Mountain Kingdom"
+    ],
+    "views": 817842,
+    "score": 79
+   },
+   {
+    "name": "Zambia",
+    "aliases": [
+     "Republic of Zambia",
+     "Zed"
+    ],
+    "views": 814708,
+    "score": 81
+   },
+   {
+    "name": "Burundi",
+    "aliases": [
+     "Republic of Burundi",
+     "bi",
+     "Republika y'Uburundi",
+     "Gouvernement du Burundi"
+    ],
+    "views": 791649,
+    "score": 83
+   },
+   {
+    "name": "Tonga",
+    "aliases": [
+     "to",
+     "Kingdom of Tonga",
+     "Friendly Islands",
+     "Tonga Islands"
+    ],
+    "views": 784256,
+    "score": 84
+   },
+   {
+    "name": "Dominica",
+    "aliases": [
+     "Commonwealth of Dominica",
+     "The Commonwealth of Dominica",
+     "dm",
+     "DOM",
+     "Wai‘tu kubuli",
+     "Wai'tu kubuli",
+     "Island of Dominica"
+    ],
+    "views": 747685,
+    "score": 86
+   },
+   {
+    "name": "Tuvalu",
+    "aliases": [
+     "Ellice Islands",
+     "tv",
+     "TUV"
+    ],
+    "views": 738097,
+    "score": 88
+   },
+   {
+    "name": "Saint Kitts and Nevis",
+    "aliases": [
+     "Saint Christopher and Nevis",
+     "Federation of Saint Christopher and Nevis",
+     "Federation of Saint Kitts and Nevis",
+     "St. Kitts and Nevis",
+     "St. Kitts & Nevis",
+     "St Kitts and Nevis",
+     "St Kitts & Nevis",
+     "Kitts and Nevis",
+     "Kitts & Nevis"
+    ],
+    "views": 722497,
+    "score": 90
+   },
+   {
+    "name": "Marshall Islands",
+    "aliases": [
+     "Republic of the Marshall Islands",
+     "mh"
+    ],
+    "views": 697469,
+    "score": 91
+   },
+   {
+    "name": "Malawi",
+    "aliases": [
+     "Republic of Malawi",
+     "mw"
+    ],
+    "views": 673826,
+    "score": 93
+   },
+   {
+    "name": "Solomon Islands",
+    "aliases": [
+     "sb",
+     "SOL",
+     "the Solomon Islands"
+    ],
+    "views": 611025,
+    "score": 95
+   },
+   {
+    "name": "Antigua and Barbuda",
+    "aliases": [
+     "Antigua & Barbuda",
+     "Antigua–Barbuda",
+     "Antigua-Barbuda"
+    ],
+    "views": 578747,
+    "score": 97
+   },
+   {
+    "name": "Saint Vincent and the Grenadines",
+    "aliases": [
+     "vc",
+     "St. Vincent and the Grenadines",
+     "St Vincent and the Grenadines",
+     "Saint Vincent",
+     "St. Vincent",
+     "St Vincent",
+     "vct"
+    ],
+    "views": 561672,
+    "score": 98
+   },
+   {
+    "name": "Federated States of Micronesia",
+    "aliases": [
+     "Micronesia",
+     "FSM",
+     "fm",
+     "Fed. Sts. Micronesia",
+     "Fed. Sts. of Micronesia",
+     "Federated States of Micronesia, FSM"
+    ],
+    "views": 474339,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country where Arabic is official",
+  "answers": [
+   {
+    "name": "United Arab Emirates",
+    "aliases": [
+     "U.A.E.",
+     "ae",
+     "Emirates",
+     "the United Arab Emirates",
+     "the UAE",
+     "the U.A.E.",
+     "the Emirates"
+    ],
+    "views": 3685389,
+    "score": 1
+   },
+   {
+    "name": "Morocco",
+    "aliases": [
+     "Kingdom of Morocco",
+     "Marocco",
+     "al-Maġrib",
+     "Lmaġrib",
+     "Maroc"
+    ],
+    "views": 3137330,
+    "score": 5
+   },
+   {
+    "name": "Saudi Arabia",
+    "aliases": [
+     "Kingdom of Saudi Arabia",
+     "Saudi"
+    ],
+    "views": 2971389,
+    "score": 9
+   },
+   {
+    "name": "Afghanistan",
+    "aliases": [
+     "Affghanistan",
+     "Afghania",
+     "Affghanisthan",
+     "Affghaunistan",
+     "Afghanisthan",
+     "Afghaunistan",
+     "Afghaunistaun"
+    ],
+    "views": 2595949,
+    "score": 13
+   },
+   {
+    "name": "Lebanon",
+    "aliases": [
+     "Lebanese Republic",
+     "lb",
+     "Republic of Lebanon",
+     "Lubnan",
+     "State of Lebanon"
+    ],
+    "views": 2524776,
+    "score": 17
+   },
+   {
+    "name": "Palestine",
+    "aliases": [
+     "PSE",
+     "State of Palestine"
+    ],
+    "views": 2472651,
+    "score": 22
+   },
+   {
+    "name": "Egypt",
+    "aliases": [
+     "Republic of Egypt",
+     "Arab Republic of Egypt",
+     "Arab Rep. Egypt",
+     "Rep. Egypt",
+     "Misr"
+    ],
+    "views": 2361259,
+    "score": 26
+   },
+   {
+    "name": "Syria",
+    "aliases": [
+     "Syrian Arab Republic",
+     "Sūriyā"
+    ],
+    "views": 2152266,
+    "score": 30
+   },
+   {
+    "name": "Algeria",
+    "aliases": [
+     "People's Democratic Republic of Algeria",
+     "Dzayer",
+     "Djazaïr"
+    ],
+    "views": 2144004,
+    "score": 34
+   },
+   {
+    "name": "Bahrain",
+    "aliases": [
+     "bh",
+     "Kingdom of Bahrain",
+     "Bahrein Islands",
+     "ISO 3166-1:BH",
+     "Mamlakat al-Baḥrayn",
+     "Dawlat al-Bahrain"
+    ],
+    "views": 2135309,
+    "score": 38
+   },
+   {
+    "name": "Yemen",
+    "aliases": [
+     "Republic of Yemen",
+     "ye",
+     "Rep. Yemen"
+    ],
+    "views": 2026423,
+    "score": 42
+   },
+   {
+    "name": "Iraq",
+    "aliases": [
+     "Republic of Iraq",
+     "iq"
+    ],
+    "views": 1973204,
+    "score": 46
+   },
+   {
+    "name": "Oman",
+    "aliases": [
+     "om",
+     "Sultanate of Oman",
+     "omn",
+     "Uman"
+    ],
+    "views": 1969361,
+    "score": 51
+   },
+   {
+    "name": "Somalia",
+    "aliases": [
+     "Federal Republic of Somalia"
+    ],
+    "views": 1954091,
+    "score": 55
+   },
+   {
+    "name": "Qatar",
+    "aliases": [
+     "qa",
+     "State of Qatar",
+     "qat"
+    ],
+    "views": 1788853,
+    "score": 59
+   },
+   {
+    "name": "Jordan",
+    "aliases": [
+     "Hashemite Kingdom of Jordan",
+     "Kingdom of Jordan",
+     "Yarden",
+     "Giordania",
+     "ISO 3166-1:JO",
+     "HKJ",
+     "State of Jordan"
+    ],
+    "views": 1631483,
+    "score": 63
+   },
+   {
+    "name": "Eritrea",
+    "aliases": [
+     "State of Eritrea",
+     "Ertrā",
+     "Iritriyā",
+     "er"
+    ],
+    "views": 1533396,
+    "score": 67
+   },
+   {
+    "name": "Kuwait",
+    "aliases": [
+     "State of Kuwait",
+     "kw"
+    ],
+    "views": 1438546,
+    "score": 71
+   },
+   {
+    "name": "Tunisia",
+    "aliases": [
+     "Republic of Tunisia",
+     "Tunisian Republic",
+     "tn"
+    ],
+    "views": 1399695,
+    "score": 75
+   },
+   {
+    "name": "Libya",
+    "aliases": [
+     "State of Libya",
+     "ly",
+     "LBA"
+    ],
+    "views": 1399612,
+    "score": 79
+   },
+   {
+    "name": "Sudan",
+    "aliases": [
+     "Republic of the Sudan",
+     "as-Sūdān",
+     "sd",
+     "North Sudan",
+     "the Sudan",
+     "Republic of Sudan",
+     "SUD",
+     "Soudan",
+     "as-Sudan",
+     "al-Sudan"
+    ],
+    "views": 1335178,
+    "score": 83
+   },
+   {
+    "name": "Mauritania",
+    "aliases": [
+     "Islamic Republic of Mauritania",
+     "Muritanya",
+     "Agawej",
+     "Gànnaar",
+     "Murutaane",
+     "Moritani",
+     "mr",
+     "Gannaar",
+     "Mauretania"
+    ],
+    "views": 1303681,
+    "score": 88
+   },
+   {
+    "name": "Djibouti",
+    "aliases": [
+     "Republic of Djibouti",
+     "Jabuuti",
+     "Gabuuti",
+     "Jībūtī",
+     "dj"
+    ],
+    "views": 916179,
+    "score": 92
+   },
+   {
+    "name": "Chad",
+    "aliases": [
+     "Republic of Chad",
+     "td",
+     "CHA",
+     "GUM"
+    ],
+    "views": 819190,
+    "score": 96
+   },
+   {
+    "name": "Comoros",
+    "aliases": [
+     "Juzur al-Qumur",
+     "Juzur al-Qamar",
+     "Union of the Comoros",
+     "Udzima wa Komori",
+     "Union des Comores",
+     "al-Ittiḥād al-Qumurī",
+     "km",
+     "Massiwa ya komori",
+     "ouvoimoja wakomori",
+     "the Comoros"
+    ],
+    "views": 716182,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country where Portuguese is official",
+  "answers": [
+   {
+    "name": "Cape Verde",
+    "aliases": [
+     "Republic of Cape Verde",
+     "Republic of Cabo Verde",
+     "Cape Verde Islands"
+    ],
+    "views": 8374860,
+    "score": 1
+   },
+   {
+    "name": "Brazil",
+    "aliases": [
+     "Federative Republic of Brazil"
+    ],
+    "views": 3459559,
+    "score": 13
+   },
+   {
+    "name": "Portugal",
+    "aliases": [
+     "Portuguese Republic",
+     "POR"
+    ],
+    "views": 2414954,
+    "score": 26
+   },
+   {
+    "name": "Equatorial Guinea",
+    "aliases": [
+     "Republic of Equatorial Guinea",
+     "gq",
+     "GEQ"
+    ],
+    "views": 1210561,
+    "score": 38
+   },
+   {
+    "name": "Timor-Leste",
+    "aliases": [
+     "Democratic Republic of Timor-Leste",
+     "East Timor"
+    ],
+    "views": 1065216,
+    "score": 51
+   },
+   {
+    "name": "Angola",
+    "aliases": [
+     "Republic of Angola",
+     "ao",
+     "Ngola"
+    ],
+    "views": 1062046,
+    "score": 63
+   },
+   {
+    "name": "Mozambique",
+    "aliases": [
+     "Moçambique",
+     "República de Moçambique",
+     "mz",
+     "Republic of Mozambique"
+    ],
+    "views": 926394,
+    "score": 75
+   },
+   {
+    "name": "Guinea-Bissau",
+    "aliases": [
+     "Republic of Guinea-Bissau",
+     "gw",
+     "GBS"
+    ],
+    "views": 694586,
+    "score": 88
+   },
+   {
+    "name": "São Tomé and Príncipe",
+    "aliases": [
+     "Democratic Republic of São Tomé and Príncipe",
+     "São Tomé og Príncipe",
+     "Sao Tome and Principe",
+     "st",
+     "Sao Tome & Principe"
+    ],
+    "views": 660131,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country that borders France",
+  "answers": [
+   {
+    "name": "Venezuela",
+    "aliases": [
+     "Bolivarian Republic of Venezuela",
+     "BR Venezuela",
+     "Republic of Venezuela"
+    ],
+    "views": 5375636,
+    "score": 1
+   },
+   {
+    "name": "Germany",
+    "aliases": [
+     "Federal Republic of Germany",
+     "DE",
+     "DEU",
+     "FRG",
+     "BRD"
+    ],
+    "views": 4105505,
+    "score": 7
+   },
+   {
+    "name": "Spain",
+    "aliases": [
+     "Kingdom of Spain"
+    ],
+    "views": 3670408,
+    "score": 13
+   },
+   {
+    "name": "Brazil",
+    "aliases": [
+     "Federative Republic of Brazil"
+    ],
+    "views": 3459559,
+    "score": 18
+   },
+   {
+    "name": "Netherlands",
+    "aliases": [
+     "Kingdom of the Netherlands",
+     "Netherlands",
+     "the Netherlands",
+     "Nederlanden",
+     "Kingdom of Netherlands"
+    ],
+    "views": 3106877,
+    "score": 24
+   },
+   {
+    "name": "Switzerland",
+    "aliases": [
+     "Swiss Confederation",
+     "Swiss",
+     "Confoederatio Helvetica"
+    ],
+    "views": 2720077,
+    "score": 30
+   },
+   {
+    "name": "Italy",
+    "aliases": [
+     "Italian Republic",
+     "Republic of Italy"
+    ],
+    "views": 2678550,
+    "score": 36
+   },
+   {
+    "name": "Mauritius",
+    "aliases": [
+     "Republic of Mauritius",
+     "Maurice",
+     "Moris",
+     "MU",
+     "MRI"
+    ],
+    "views": 2597970,
+    "score": 42
+   },
+   {
+    "name": "Monaco",
+    "aliases": [
+     "Principality of Monaco",
+     "mc",
+     "Fort-Hercule",
+     "Principality and Diocese of Monaco",
+     "Principauté de Monaco",
+     "Mùnegu",
+     "Prinçipatu de Mùnegu",
+     "Principato di Monaco",
+     "Principatu de Mu̍negu"
+    ],
+    "views": 2429385,
+    "score": 48
+   },
+   {
+    "name": "Belgium",
+    "aliases": [
+     "Kingdom of Belgium"
+    ],
+    "views": 2221773,
+    "score": 53
+   },
+   {
+    "name": "Luxembourg",
+    "aliases": [
+     "Grand Duchy of Luxembourg"
+    ],
+    "views": 1585682,
+    "score": 59
+   },
+   {
+    "name": "Seychelles",
+    "aliases": [
+     "Republic of Seychelles",
+     "sc",
+     "SEY"
+    ],
+    "views": 1489834,
+    "score": 65
+   },
+   {
+    "name": "Madagascar",
+    "aliases": [
+     "mg",
+     "Republic of Madagascar",
+     "Malagaskar",
+     "Malagascar"
+    ],
+    "views": 1485484,
+    "score": 71
+   },
+   {
+    "name": "Suriname",
+    "aliases": [
+     "Surinam",
+     "Republic of Suriname",
+     "Republic of Surinam",
+     "Dutch Guiana",
+     "sr",
+     "Surrinam"
+    ],
+    "views": 1462327,
+    "score": 77
+   },
+   {
+    "name": "Andorra",
+    "aliases": [
+     "Principality of Andorra",
+     "Principality of the Valleys of Andorra"
+    ],
+    "views": 1378656,
+    "score": 83
+   },
+   {
+    "name": "Kiribati",
+    "aliases": [
+     "Republic of Kiribati",
+     "ki"
+    ],
+    "views": 1333298,
+    "score": 88
+   },
+   {
+    "name": "Comoros",
+    "aliases": [
+     "Juzur al-Qumur",
+     "Juzur al-Qamar",
+     "Union of the Comoros",
+     "Udzima wa Komori",
+     "Union des Comores",
+     "al-Ittiḥād al-Qumurī",
+     "km",
+     "Massiwa ya komori",
+     "ouvoimoja wakomori",
+     "the Comoros"
+    ],
+    "views": 716182,
+    "score": 94
+   },
+   {
+    "name": "Solomon Islands",
+    "aliases": [
+     "sb",
+     "SOL",
+     "the Solomon Islands"
+    ],
+    "views": 611025,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country that borders Germany",
+  "answers": [
+   {
+    "name": "France",
+    "aliases": [
+     "French Republic"
+    ],
+    "views": 3502476,
+    "score": 1
+   },
+   {
+    "name": "Czech Republic",
+    "aliases": [
+     "Czechia",
+     "the Czech Republic"
+    ],
+    "views": 3209642,
+    "score": 13
+   },
+   {
+    "name": "Netherlands",
+    "aliases": [
+     "Kingdom of the Netherlands",
+     "Netherlands",
+     "the Netherlands",
+     "Nederlanden",
+     "Kingdom of Netherlands"
+    ],
+    "views": 3106877,
+    "score": 26
+   },
+   {
+    "name": "Switzerland",
+    "aliases": [
+     "Swiss Confederation",
+     "Swiss",
+     "Confoederatio Helvetica"
+    ],
+    "views": 2720077,
+    "score": 38
+   },
+   {
+    "name": "Poland",
+    "aliases": [
+     "Republic of Poland"
+    ],
+    "views": 2579074,
+    "score": 51
+   },
+   {
+    "name": "Belgium",
+    "aliases": [
+     "Kingdom of Belgium"
+    ],
+    "views": 2221773,
+    "score": 63
+   },
+   {
+    "name": "Denmark",
+    "aliases": [
+     "Kingdom of Denmark",
+     "Realm of Denmark",
+     "Denmark",
+     "Danmarks Rige",
+     "Danmarkar Ríki",
+     "Danmarkip Naalagaaffik",
+     "Kongeriget Danmark",
+     "Kongsríki Danmarkar",
+     "Kunngeqarfik Danmarki",
+     "Danish Commonwealth",
+     "Danish Realm"
+    ],
+    "views": 2085587,
+    "score": 75
+   },
+   {
+    "name": "Austria",
+    "aliases": [
+     "Republic of Austria"
+    ],
+    "views": 1872125,
+    "score": 88
+   },
+   {
+    "name": "Luxembourg",
+    "aliases": [
+     "Grand Duchy of Luxembourg"
+    ],
+    "views": 1585682,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country that borders China",
+  "answers": [
+   {
+    "name": "India",
+    "aliases": [
+     "Republic of India",
+     "Bharatvarsh",
+     "Hindustan",
+     "Bharata",
+     "Hindoostan",
+     "Indostan",
+     "Bharat Ganarajya",
+     "Al Hind",
+     "Tianzhu",
+     "Tenjiku"
+    ],
+    "views": 6206484,
+    "score": 1
+   },
+   {
+    "name": "Russia",
+    "aliases": [
+     "Russian Federation"
+    ],
+    "views": 4214484,
+    "score": 7
+   },
+   {
+    "name": "Japan",
+    "aliases": [
+     "State of Japan",
+     "Land of the Rising Sun",
+     "Nippon-koku",
+     "Nihon-koku",
+     "Iapan",
+     "Iapon",
+     "Land of Rising Sun"
+    ],
+    "views": 4165091,
+    "score": 13
+   },
+   {
+    "name": "Taiwan",
+    "aliases": [
+     "Taiwan ROC",
+     "The ROC",
+     "Republic of China (Taiwan)",
+     "Chunghwa Minkuo",
+     "Nationalist China",
+     "Chunghwa Minkwo",
+     "Chinese Taipei",
+     "Free China",
+     "Republic of China",
+     "China, Republic of",
+     "Chinese Republic",
+     "TW",
+     "TWN",
+     "Taiwan",
+     "ROC"
+    ],
+    "views": 3556741,
+    "score": 18
+   },
+   {
+    "name": "Pakistan",
+    "aliases": [
+     "Islamic Republic of Pakistan",
+     "Republic of Pakistan",
+     "pk",
+     "Hồi Quốc",
+     "Tây Hồi"
+    ],
+    "views": 3256722,
+    "score": 24
+   },
+   {
+    "name": "Philippines",
+    "aliases": [
+     "Republic of the Philippines",
+     "The Philippines",
+     "Philippine Islands",
+     "RP"
+    ],
+    "views": 3164067,
+    "score": 30
+   },
+   {
+    "name": "North Korea",
+    "aliases": [
+     "kp",
+     "Democratic People's Republic of Korea",
+     "DPRK",
+     "N. Korea",
+     "DPR Korea"
+    ],
+    "views": 2844997,
+    "score": 36
+   },
+   {
+    "name": "Kazakhstan",
+    "aliases": [
+     "Republic of Kazakhstan",
+     "kz",
+     "Republic of Qazaqstan"
+    ],
+    "views": 2694291,
+    "score": 42
+   },
+   {
+    "name": "Afghanistan",
+    "aliases": [
+     "Affghanistan",
+     "Afghania",
+     "Affghanisthan",
+     "Affghaunistan",
+     "Afghanisthan",
+     "Afghaunistan",
+     "Afghaunistaun"
+    ],
+    "views": 2595949,
+    "score": 48
+   },
+   {
+    "name": "Vietnam",
+    "aliases": [
+     "VIE",
+     "SRV",
+     "VNM",
+     "Socialist Republic of Viet Nam"
+    ],
+    "views": 2510986,
+    "score": 53
+   },
+   {
+    "name": "South Korea",
+    "aliases": [
+     "Republic of Korea",
+     "Rep. Korea",
+     "S. Korea",
+     "Korea Republic",
+     "Hanguk",
+     "Daehan Minguk",
+     "Daehanminguk",
+     "Korea (South)",
+     "Choson",
+     "Silla"
+    ],
+    "views": 2298678,
+    "score": 59
+   },
+   {
+    "name": "Nepal",
+    "aliases": [
+     "Federal Democratic Republic of Nepal",
+     "Nipal",
+     "Nekbal",
+     "Nehpal",
+     "Palpou",
+     "Naipala",
+     "Naipála",
+     "Pa-lo-pou",
+     "Pa-le-pou",
+     "Pa-eul-pou",
+     "Paï-pou",
+     "Pai-pou",
+     "Balpo",
+     "Balbo",
+     "Bal-bo",
+     "Bal-po'i yul",
+     "Bal-yul",
+     "Naipál",
+     "Necbal",
+     "Nei-pal",
+     "Népaal",
+     "Nepall",
+     "Nepaul",
+     "Ne-pel",
+     "Nercerri",
+     "Niepal",
+     "Ni-po-lo",
+     "Ni-po-louo",
+     "Palpa",
+     "Balpo-yul",
+     "Nekpal",
+     "Nepál",
+     "Népál"
+    ],
+    "views": 2297309,
+    "score": 65
+   },
+   {
+    "name": "Myanmar",
+    "aliases": [
+     "Republic of the Union of Myanmar",
+     "Union of Burma",
+     "Birmania",
+     "MM",
+     "MMR"
+    ],
+    "views": 2269400,
+    "score": 71
+   },
+   {
+    "name": "Kyrgyzstan",
+    "aliases": [
+     "Kyrgyz Republic",
+     "kg"
+    ],
+    "views": 1726088,
+    "score": 77
+   },
+   {
+    "name": "Mongolia",
+    "aliases": [
+     "Mongol State",
+     "State of Mongolia"
+    ],
+    "views": 1649381,
+    "score": 83
+   },
+   {
+    "name": "Bhutan",
+    "aliases": [
+     "Kingdom of Bhutan",
+     "BHU"
+    ],
+    "views": 1377605,
+    "score": 88
+   },
+   {
+    "name": "Laos",
+    "aliases": [
+     "Lao People's Democratic Republic",
+     "la",
+     "Lao PDR"
+    ],
+    "views": 1188147,
+    "score": 94
+   },
+   {
+    "name": "Tajikistan",
+    "aliases": [
+     "Republic of Tajikistan",
+     "tj"
+    ],
+    "views": 1108486,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country that borders Brazil",
+  "answers": [
+   {
+    "name": "Venezuela",
+    "aliases": [
+     "Bolivarian Republic of Venezuela",
+     "BR Venezuela",
+     "Republic of Venezuela"
+    ],
+    "views": 5375636,
+    "score": 1
+   },
+   {
+    "name": "Argentina",
+    "aliases": [
+     "Argentine Republic",
+     "Republic of Argentina",
+     "Republica Argentina"
+    ],
+    "views": 3785202,
+    "score": 12
+   },
+   {
+    "name": "France",
+    "aliases": [
+     "French Republic"
+    ],
+    "views": 3502476,
+    "score": 23
+   },
+   {
+    "name": "Colombia",
+    "aliases": [
+     "Republic of Colombia",
+     "The Republic of Colombia",
+     "Colombiá"
+    ],
+    "views": 2143489,
+    "score": 34
+   },
+   {
+    "name": "Guyana",
+    "aliases": [
+     "Co-operative Republic of Guyana",
+     "gy",
+     "Republic of Guyana"
+    ],
+    "views": 1894836,
+    "score": 45
+   },
+   {
+    "name": "Paraguay",
+    "aliases": [
+     "Republic of Paraguay",
+     "Heart of South America"
+    ],
+    "views": 1580086,
+    "score": 56
+   },
+   {
+    "name": "Uruguay",
+    "aliases": [
+     "uy",
+     "URU",
+     "Oriental Republic of Uruguay",
+     "Eastern Republic of Uruguay"
+    ],
+    "views": 1555339,
+    "score": 67
+   },
+   {
+    "name": "Suriname",
+    "aliases": [
+     "Surinam",
+     "Republic of Suriname",
+     "Republic of Surinam",
+     "Dutch Guiana",
+     "sr",
+     "Surrinam"
+    ],
+    "views": 1462327,
+    "score": 78
+   },
+   {
+    "name": "Peru",
+    "aliases": [
+     "pe",
+     "Republic of Peru",
+     "Republica del Peru",
+     "per"
+    ],
+    "views": 1290779,
+    "score": 89
+   },
+   {
+    "name": "Bolivia",
+    "aliases": [
+     "Plurinational State of Bolivia",
+     "Republic of Bolivia",
+     "Bolivia (Plurinational State of)"
+    ],
+    "views": 1142762,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a country that borders Russia",
+  "answers": [
+   {
+    "name": "People's Republic of China",
+    "aliases": [
+     "Red China",
+     "PR China",
+     "Communist China",
+     "China PR",
+     "cn",
+     "The PRC",
+     "P.R.C.",
+     "the People's Republic of China",
+     "China"
+    ],
+    "views": 4729844,
+    "score": 1
+   },
+   {
+    "name": "Japan",
+    "aliases": [
+     "State of Japan",
+     "Land of the Rising Sun",
+     "Nippon-koku",
+     "Nihon-koku",
+     "Iapan",
+     "Iapon",
+     "Land of Rising Sun"
+    ],
+    "views": 4165091,
+    "score": 8
+   },
+   {
+    "name": "North Korea",
+    "aliases": [
+     "kp",
+     "Democratic People's Republic of Korea",
+     "DPRK",
+     "N. Korea",
+     "DPR Korea"
+    ],
+    "views": 2844997,
+    "score": 15
+   },
+   {
+    "name": "Kazakhstan",
+    "aliases": [
+     "Republic of Kazakhstan",
+     "kz",
+     "Republic of Qazaqstan"
+    ],
+    "views": 2694291,
+    "score": 22
+   },
+   {
+    "name": "Norway",
+    "aliases": [
+     "Kingdom of Norway"
+    ],
+    "views": 2663397,
+    "score": 29
+   },
+   {
+    "name": "Poland",
+    "aliases": [
+     "Republic of Poland"
+    ],
+    "views": 2579074,
+    "score": 36
+   },
+   {
+    "name": "Ukraine",
+    "aliases": [
+     "Ukrainia",
+     "Ukr.",
+     "Ukraïna"
+    ],
+    "views": 2474671,
+    "score": 43
+   },
+   {
+    "name": "Georgia",
+    "aliases": [
+     "Republic of Georgia",
+     "Georgia (country)",
+     "Georgia (Sakartvelo)",
+     "Sakartvelo"
+    ],
+    "views": 2374963,
+    "score": 51
+   },
+   {
+    "name": "Azerbaijan",
+    "aliases": [
+     "Republic of Azerbaijan"
+    ],
+    "views": 2128780,
+    "score": 58
+   },
+   {
+    "name": "Belarus",
+    "aliases": [
+     "White Russia",
+     "White Ruthenia",
+     "Republic of Belarus",
+     "by",
+     "Byeloruss",
+     "Bielorussia",
+     "Belorussia",
+     "Byelorussia",
+     "Respublika Belarus'",
+     "Respublika Bielaruś",
+     "Bielaruś"
+    ],
+    "views": 1878885,
+    "score": 65
+   },
+   {
+    "name": "Finland",
+    "aliases": [
+     "Republic of Finland",
+     "Finnia",
+     "Land of Thousand Lakes",
+     "fi",
+     "Suomen tasavalta",
+     "Republiken Finland"
+    ],
+    "views": 1855511,
+    "score": 72
+   },
+   {
+    "name": "Lithuania",
+    "aliases": [
+     "Republic of Lithuania"
+    ],
+    "views": 1735372,
+    "score": 79
+   },
+   {
+    "name": "Mongolia",
+    "aliases": [
+     "Mongol State",
+     "State of Mongolia"
+    ],
+    "views": 1649381,
+    "score": 86
+   },
+   {
+    "name": "Latvia",
+    "aliases": [
+     "lv",
+     "Leţmо̄ Vabāmо̄",
+     "Leţmо̄",
+     "Republic of Latvia",
+     "Latvian Republic",
+     "Latvija",
+     "Latveja",
+     "Latvijas Republika",
+     "Latvejas Republika"
+    ],
+    "views": 1512296,
+    "score": 93
+   },
+   {
+    "name": "Estonia",
+    "aliases": [
+     "Republic of Estonia",
+     "Estland",
+     "ee",
+     "Eesti Vabariik"
+    ],
+    "views": 1425218,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a German state",
+  "answers": [
+   {
+    "name": "Berlin",
+    "aliases": [
+     "Berlin, Germany",
+     "DE-BE"
+    ],
+    "views": 1693789,
+    "score": 1
+   },
+   {
+    "name": "Bavaria",
+    "aliases": [
+     "Free State of Bavaria",
+     "Bayern",
+     "Freistaat Bayern",
+     "Freistoot Bayern",
+     "State of Bavaria"
+    ],
+    "views": 880716,
+    "score": 8
+   },
+   {
+    "name": "Hamburg",
+    "aliases": [
+     "Free and Hanseatic City of Hamburg",
+     "Hamburg, Germany",
+     "Hamburg, Freie und Hansestadt"
+    ],
+    "views": 715220,
+    "score": 14
+   },
+   {
+    "name": "Saxony-Anhalt",
+    "aliases": [
+     "Land Sachsen-Anhalt",
+     "DE-ST"
+    ],
+    "views": 525034,
+    "score": 21
+   },
+   {
+    "name": "Baden-Württemberg",
+    "aliases": [
+     "Land Baden-Württemberg",
+     "BaWü",
+     "The Länd"
+    ],
+    "views": 510565,
+    "score": 27
+   },
+   {
+    "name": "North Rhine-Westphalia",
+    "aliases": [
+     "Nordrhein-Westfalen"
+    ],
+    "views": 503670,
+    "score": 34
+   },
+   {
+    "name": "Saxony",
+    "aliases": [
+     "Free State of Saxony",
+     "Sakska",
+     "Sachsen",
+     "DE-SN",
+     "SN"
+    ],
+    "views": 382366,
+    "score": 41
+   },
+   {
+    "name": "Thuringia",
+    "aliases": [
+     "Free State of Thuringia",
+     "Thüringen",
+     "Thüringia",
+     "DE-TH"
+    ],
+    "views": 362439,
+    "score": 47
+   },
+   {
+    "name": "Lower Saxony",
+    "aliases": [
+     "State of Lower Saxony",
+     "NI",
+     "DE-NI"
+    ],
+    "views": 359145,
+    "score": 54
+   },
+   {
+    "name": "Schleswig-Holstein",
+    "aliases": [
+     "Slesvig-Holstein",
+     "DE-SH"
+    ],
+    "views": 308879,
+    "score": 60
+   },
+   {
+    "name": "Hesse",
+    "aliases": [
+     "Hassia",
+     "Hassen",
+     "Hessen",
+     "Greater-Hessen",
+     "State of Hessen",
+     "Land Hessen"
+    ],
+    "views": 305614,
+    "score": 67
+   },
+   {
+    "name": "Rhineland-Palatinate",
+    "aliases": [
+     "Rheinland-Pfalz",
+     "RP",
+     "RLP",
+     "DE-RP"
+    ],
+    "views": 303389,
+    "score": 74
+   },
+   {
+    "name": "Mecklenburg-Vorpommern",
+    "aliases": [
+     "Mecklenburg-West Pomerania",
+     "Mecklenburg-Western Pomerania",
+     "Mecklenburg–Western Pomerania"
+    ],
+    "views": 261228,
+    "score": 80
+   },
+   {
+    "name": "Saarland",
+    "aliases": [
+     "DE-SL"
+    ],
+    "views": 238413,
+    "score": 87
+   },
+   {
+    "name": "Brandenburg",
+    "aliases": [
+     "Land Brandenburg",
+     "State of Brandenburg"
+    ],
+    "views": 232056,
+    "score": 93
+   },
+   {
+    "name": "Bremen",
+    "aliases": [
+     "Free Hanseatic City of Bremen",
+     "Bremen (state)"
+    ],
+    "views": 126457,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name an Italian region",
+  "answers": [
+   {
+    "name": "Calabria",
+    "aliases": [
+     "Calabria region"
+    ],
+    "views": 486475,
+    "score": 1
+   },
+   {
+    "name": "Lombardy",
+    "aliases": [
+     "Lombardia"
+    ],
+    "views": 480898,
+    "score": 8
+   },
+   {
+    "name": "Tuscany",
+    "aliases": [
+     "Toscana"
+    ],
+    "views": 443870,
+    "score": 15
+   },
+   {
+    "name": "Campania",
+    "aliases": [
+     "Region of Campania",
+     "Campania, Italy"
+    ],
+    "views": 346258,
+    "score": 22
+   },
+   {
+    "name": "Apulia",
+    "aliases": [
+     "Puglia",
+     "Puglia region",
+     "Apulia region"
+    ],
+    "views": 343733,
+    "score": 29
+   },
+   {
+    "name": "Piedmont",
+    "aliases": [],
+    "views": 323678,
+    "score": 36
+   },
+   {
+    "name": "Abruzzo",
+    "aliases": [
+     "Abruzzo region",
+     "Abruzzi"
+    ],
+    "views": 306261,
+    "score": 43
+   },
+   {
+    "name": "Emilia-Romagna",
+    "aliases": [],
+    "views": 305262,
+    "score": 51
+   },
+   {
+    "name": "Veneto",
+    "aliases": [],
+    "views": 293998,
+    "score": 58
+   },
+   {
+    "name": "Lazio",
+    "aliases": [],
+    "views": 269991,
+    "score": 65
+   },
+   {
+    "name": "Liguria",
+    "aliases": [],
+    "views": 213687,
+    "score": 72
+   },
+   {
+    "name": "Marche",
+    "aliases": [
+     "Marches",
+     "the Marches",
+     "MAR"
+    ],
+    "views": 174011,
+    "score": 79
+   },
+   {
+    "name": "Umbria",
+    "aliases": [],
+    "views": 172940,
+    "score": 86
+   },
+   {
+    "name": "Basilicata",
+    "aliases": [
+     "Basilicata region",
+     "Lucania region"
+    ],
+    "views": 153819,
+    "score": 93
+   },
+   {
+    "name": "Molise",
+    "aliases": [
+     "Molise region"
+    ],
+    "views": 104547,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a Swiss canton",
+  "answers": [
+   {
+    "name": "Canton of Valais",
+    "aliases": [
+     "Canton of Wallis",
+     "Canton Valais"
+    ],
+    "views": 130889,
+    "score": 1
+   },
+   {
+    "name": "Canton of Ticino",
+    "aliases": [
+     "Canton Ticino"
+    ],
+    "views": 128670,
+    "score": 5
+   },
+   {
+    "name": "Canton of the Grisons",
+    "aliases": [
+     "the Grisons",
+     "Graubunden",
+     "Grigioni",
+     "Rhaetian League",
+     "Graubünden",
+     "Canton of Grisons",
+     "Grischun"
+    ],
+    "views": 120840,
+    "score": 9
+   },
+   {
+    "name": "Canton of Vaud",
+    "aliases": [
+     "VD",
+     "Vaud",
+     "Canton Vaud",
+     "the Canton of Vaud"
+    ],
+    "views": 89276,
+    "score": 13
+   },
+   {
+    "name": "Canton of Berne",
+    "aliases": [
+     "BE",
+     "Berne",
+     "Bern",
+     "the Canton of Berne"
+    ],
+    "views": 83402,
+    "score": 17
+   },
+   {
+    "name": "Canton of Geneva",
+    "aliases": [
+     "Geneva",
+     "Canton de Genève",
+     "Canton de Geneve",
+     "Geneve",
+     "CH-GE",
+     "Genève",
+     "Republic and Canton of Geneva"
+    ],
+    "views": 76159,
+    "score": 21
+   },
+   {
+    "name": "Canton of Aargau",
+    "aliases": [
+     "Argovia",
+     "Kanton Aargau",
+     "Aargau",
+     "Canton of Argovia"
+    ],
+    "views": 55336,
+    "score": 25
+   },
+   {
+    "name": "Canton of Zurich",
+    "aliases": [
+     "ZH",
+     "Canton Zurich",
+     "Zurich"
+    ],
+    "views": 55084,
+    "score": 29
+   },
+   {
+    "name": "Canton of Jura",
+    "aliases": [
+     "Republic of Jura",
+     "Canton and Republic of Jura",
+     "Canton du Jura",
+     "République du Jura",
+     "Canton Jura"
+    ],
+    "views": 47335,
+    "score": 33
+   },
+   {
+    "name": "Canton of Schwyz",
+    "aliases": [
+     "Schwytz",
+     "Kanton Schwyz",
+     "Canton of Schwytz",
+     "SZ"
+    ],
+    "views": 46120,
+    "score": 37
+   },
+   {
+    "name": "Canton of Neuchâtel",
+    "aliases": [
+     "Canton de Neuchâtel",
+     "Canton de Neuchatel",
+     "Neuenburg",
+     "Canton Neuchatel"
+    ],
+    "views": 45321,
+    "score": 41
+   },
+   {
+    "name": "Canton of Uri",
+    "aliases": [
+     "Uri, Switzerland",
+     "Uri",
+     "Kanton Uri"
+    ],
+    "views": 45003,
+    "score": 45
+   },
+   {
+    "name": "Canton of Appenzell Innerrhoden",
+    "aliases": [
+     "AI",
+     "Appenzell Inner-Rhodes",
+     "Innerrhoden",
+     "Appenzell Inner Rhodes",
+     "Appenzell Inner-Rhoden",
+     "Kanton Appenzell Innerrhoden"
+    ],
+    "views": 41598,
+    "score": 49
+   },
+   {
+    "name": "Canton of St. Gallen",
+    "aliases": [
+     "Saint Gallen",
+     "Sankt Gallen",
+     "St. Gall",
+     "St Gallen",
+     "Saint Gall",
+     "Canton of St. Gall"
+    ],
+    "views": 38399,
+    "score": 52
+   },
+   {
+    "name": "Canton of Zug",
+    "aliases": [
+     "ZG",
+     "Kanton Zug",
+     "Zug Canton"
+    ],
+    "views": 35499,
+    "score": 56
+   },
+   {
+    "name": "Canton of Fribourg",
+    "aliases": [
+     "Freiburg, Switzerland",
+     "Canton de Fribourg",
+     "Kanton Freiburg",
+     "Freiburg",
+     "Fribourg",
+     "FR"
+    ],
+    "views": 35333,
+    "score": 60
+   },
+   {
+    "name": "Canton of Basel-Stadt",
+    "aliases": [
+     "Basle-Stadt",
+     "Basel-City",
+     "Basle-City",
+     "Bale-Ville",
+     "Canton of Basle-City",
+     "Kanton Basel-Stadt",
+     "Basel-Stadt Canton",
+     "Kanton Basel Stadt"
+    ],
+    "views": 31391,
+    "score": 64
+   },
+   {
+    "name": "Canton of Lucerne",
+    "aliases": [
+     "Kanton Luzern",
+     "Luzern",
+     "LU",
+     "Canton Lucerne"
+    ],
+    "views": 28643,
+    "score": 68
+   },
+   {
+    "name": "Canton of Glarus",
+    "aliases": [
+     "GL",
+     "Kanton Glarus",
+     "Canton of Glarus"
+    ],
+    "views": 27443,
+    "score": 72
+   },
+   {
+    "name": "Canton of Schaffhausen",
+    "aliases": [
+     "Kanton Schaffhausen",
+     "SH",
+     "c.sh",
+     "Schaffhausen"
+    ],
+    "views": 21983,
+    "score": 76
+   },
+   {
+    "name": "Canton of Thurgau",
+    "aliases": [
+     "Kanton Thurgau",
+     "Thurgovia",
+     "Thurgau"
+    ],
+    "views": 21151,
+    "score": 80
+   },
+   {
+    "name": "Canton of Basel-Landschaft",
+    "aliases": [
+     "Baselland",
+     "BL",
+     "Basle-Campagne",
+     "Baselbiet",
+     "Kanton Basel-Land",
+     "Basle-Country",
+     "Kanton Basel-Landschaft",
+     "Bâle-Campagne",
+     "Canton of Basel-Land",
+     "Basel-Landschaft",
+     "Canton of Basel-Country"
+    ],
+    "views": 21006,
+    "score": 84
+   },
+   {
+    "name": "Canton of Nidwalden",
+    "aliases": [
+     "NW",
+     "Unterwalden nid dem Wald",
+     "Nidwald",
+     "Kanton Nidwalden",
+     "Canton of Nidwald"
+    ],
+    "views": 20036,
+    "score": 88
+   },
+   {
+    "name": "Canton of Solothurn",
+    "aliases": [
+     "Soleure",
+     "SO",
+     "Canton of Soleure",
+     "Solothurn",
+     "Kanton Solothurn"
+    ],
+    "views": 19883,
+    "score": 92
+   },
+   {
+    "name": "Canton of Appenzell Ausserrhoden",
+    "aliases": [
+     "AR",
+     "Kanton Appenzell Ausserrhoden",
+     "Appenzell Outer Rhodes",
+     "Canton of Appenzell Ausserrhoden",
+     "Kanton Appenzell A.Rh.",
+     "Appenzell A.Rh."
+    ],
+    "views": 18706,
+    "score": 96
+   },
+   {
+    "name": "Canton of Obwalden",
+    "aliases": [
+     "Kanton Obwalden",
+     "Unterwalden ob dem Wald",
+     "Canton of Obwald"
+    ],
+    "views": 18372,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name a Japanese prefecture",
+  "answers": [
+   {
+    "name": "Tokyo",
+    "aliases": [
+     "Tôkyô",
+     "Tokyo-to",
+     "Tokyo Metropolitan prefecture",
+     "Tōkyō-to",
+     "Tôkyô-to",
+     "Tokyo Metropolis",
+     "Tokio",
+     "Tokyo Prefecture",
+     "Tokyo, Japan",
+     "Tokei",
+     "Tokyo (Japan)",
+     "Edo",
+     "Jedo",
+     "Yedo"
+    ],
+    "views": 1608591,
+    "score": 1
+   },
+   {
+    "name": "Okinawa Prefecture",
+    "aliases": [
+     "Uchina"
+    ],
+    "views": 432446,
+    "score": 3
+   },
+   {
+    "name": "Kanagawa Prefecture",
+    "aliases": [],
+    "views": 216758,
+    "score": 5
+   },
+   {
+    "name": "Aichi Prefecture",
+    "aliases": [
+     "Aichi",
+     "Aichi-ken"
+    ],
+    "views": 185805,
+    "score": 7
+   },
+   {
+    "name": "Hyōgo Prefecture",
+    "aliases": [
+     "Hyogo-ken",
+     "Hyōgo",
+     "Hyōgo-ken",
+     "Hyogo Prefecture",
+     "Hyogo",
+     "Hyougo-ken"
+    ],
+    "views": 123437,
+    "score": 10
+   },
+   {
+    "name": "Chiba Prefecture",
+    "aliases": [
+     "Prefecture of Chiba",
+     "Chiba"
+    ],
+    "views": 122098,
+    "score": 12
+   },
+   {
+    "name": "Saitama Prefecture",
+    "aliases": [
+     "Prefecture of Saitama",
+     "Saitama prefecture"
+    ],
+    "views": 120163,
+    "score": 14
+   },
+   {
+    "name": "Shizuoka Prefecture",
+    "aliases": [],
+    "views": 118925,
+    "score": 16
+   },
+   {
+    "name": "Osaka Prefecture",
+    "aliases": [
+     "Ōsaka-fu",
+     "Osaka-fu",
+     "Osaka",
+     "Prefecture of Osaka",
+     "Osaka Urban Prefecture",
+     "Oosaka-fu"
+    ],
+    "views": 100050,
+    "score": 18
+   },
+   {
+    "name": "Mie Prefecture",
+    "aliases": [],
+    "views": 99456,
+    "score": 20
+   },
+   {
+    "name": "Kumamoto Prefecture",
+    "aliases": [],
+    "views": 98627,
+    "score": 23
+   },
+   {
+    "name": "Miyagi Prefecture",
+    "aliases": [],
+    "views": 93260,
+    "score": 25
+   },
+   {
+    "name": "Ibaraki Prefecture",
+    "aliases": [
+     "Ibaraki"
+    ],
+    "views": 88015,
+    "score": 27
+   },
+   {
+    "name": "Iwate Prefecture",
+    "aliases": [],
+    "views": 86013,
+    "score": 29
+   },
+   {
+    "name": "Fukuoka Prefecture",
+    "aliases": [],
+    "views": 84852,
+    "score": 31
+   },
+   {
+    "name": "Aomori Prefecture",
+    "aliases": [],
+    "views": 84572,
+    "score": 33
+   },
+   {
+    "name": "Nagano Prefecture",
+    "aliases": [],
+    "views": 84187,
+    "score": 35
+   },
+   {
+    "name": "Yamanashi Prefecture",
+    "aliases": [],
+    "views": 82596,
+    "score": 38
+   },
+   {
+    "name": "Gunma Prefecture",
+    "aliases": [
+     "Gumma Prefecture"
+    ],
+    "views": 79703,
+    "score": 40
+   },
+   {
+    "name": "Kagoshima Prefecture",
+    "aliases": [],
+    "views": 79448,
+    "score": 42
+   },
+   {
+    "name": "Kyoto Prefecture",
+    "aliases": [
+     "Kyoto-fu",
+     "Kyōto-fu",
+     "Kyoto",
+     "Kyōto Prefecture",
+     "Kyouto-fu"
+    ],
+    "views": 76797,
+    "score": 44
+   },
+   {
+    "name": "Gifu Prefecture",
+    "aliases": [],
+    "views": 76524,
+    "score": 46
+   },
+   {
+    "name": "Nara Prefecture",
+    "aliases": [],
+    "views": 74988,
+    "score": 48
+   },
+   {
+    "name": "Fukushima Prefecture",
+    "aliases": [
+     "JP-07"
+    ],
+    "views": 73688,
+    "score": 51
+   },
+   {
+    "name": "Akita Prefecture",
+    "aliases": [],
+    "views": 69312,
+    "score": 53
+   },
+   {
+    "name": "Niigata Prefecture",
+    "aliases": [
+     "JP-15"
+    ],
+    "views": 69297,
+    "score": 55
+   },
+   {
+    "name": "Ishikawa Prefecture",
+    "aliases": [
+     "Ishikawa"
+    ],
+    "views": 64901,
+    "score": 57
+   },
+   {
+    "name": "Tochigi Prefecture",
+    "aliases": [],
+    "views": 62820,
+    "score": 59
+   },
+   {
+    "name": "Ehime Prefecture",
+    "aliases": [],
+    "views": 58493,
+    "score": 61
+   },
+   {
+    "name": "Nagasaki Prefecture",
+    "aliases": [],
+    "views": 58030,
+    "score": 63
+   },
+   {
+    "name": "Yamagata Prefecture",
+    "aliases": [],
+    "views": 57781,
+    "score": 66
+   },
+   {
+    "name": "Shiga Prefecture",
+    "aliases": [],
+    "views": 57185,
+    "score": 68
+   },
+   {
+    "name": "Hiroshima Prefecture",
+    "aliases": [
+     "Prefecture of Hiroshima",
+     "Hiroshima-ken"
+    ],
+    "views": 57018,
+    "score": 70
+   },
+   {
+    "name": "Fukui Prefecture",
+    "aliases": [],
+    "views": 55633,
+    "score": 72
+   },
+   {
+    "name": "Tottori Prefecture",
+    "aliases": [],
+    "views": 55254,
+    "score": 74
+   },
+   {
+    "name": "Yamaguchi Prefecture",
+    "aliases": [],
+    "views": 54996,
+    "score": 76
+   },
+   {
+    "name": "Kagawa Prefecture",
+    "aliases": [],
+    "views": 52771,
+    "score": 78
+   },
+   {
+    "name": "Okayama Prefecture",
+    "aliases": [],
+    "views": 52248,
+    "score": 81
+   },
+   {
+    "name": "Shimane Prefecture",
+    "aliases": [],
+    "views": 51580,
+    "score": 83
+   },
+   {
+    "name": "Toyama Prefecture",
+    "aliases": [],
+    "views": 50029,
+    "score": 85
+   },
+   {
+    "name": "Kōchi Prefecture",
+    "aliases": [
+     "Kochi Prefecture",
+     "Kōchi-ken"
+    ],
+    "views": 44702,
+    "score": 87
+   },
+   {
+    "name": "Wakayama Prefecture",
+    "aliases": [
+     "Wakayama",
+     "JP-30",
+     "Wakayama-ken"
+    ],
+    "views": 44269,
+    "score": 89
+   },
+   {
+    "name": "Saga Prefecture",
+    "aliases": [],
+    "views": 43590,
+    "score": 91
+   },
+   {
+    "name": "Ōita Prefecture",
+    "aliases": [
+     "Oita-ken",
+     "Oita ken",
+     "Ōita-ken",
+     "Oita Prefecture",
+     "Ooita-ken"
+    ],
+    "views": 41596,
+    "score": 94
+   },
+   {
+    "name": "Miyazaki Prefecture",
+    "aliases": [
+     "Miyazaki"
+    ],
+    "views": 39707,
+    "score": 96
+   },
+   {
+    "name": "Tokushima Prefecture",
+    "aliases": [],
+    "views": 36347,
+    "score": 98
+   },
+   {
+    "name": "Hokkaido Prefecture",
+    "aliases": [
+     "Hokkaido region",
+     "JP-01",
+     "Hokkaido"
+    ],
+    "views": 3094,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name an Austrian state",
+  "answers": [
+   {
+    "name": "Vienna",
+    "aliases": [
+     "Vienna, Austria"
+    ],
+    "views": 1128307,
+    "score": 1
+   },
+   {
+    "name": "Styria",
+    "aliases": [
+     "Steiermark",
+     "Upper Styria",
+     "Austrian Styria"
+    ],
+    "views": 158417,
+    "score": 13
+   },
+   {
+    "name": "Carinthia",
+    "aliases": [
+     "Kärnten"
+    ],
+    "views": 113871,
+    "score": 26
+   },
+   {
+    "name": "Tyrol",
+    "aliases": [
+     "Tyrol Land"
+    ],
+    "views": 110216,
+    "score": 38
+   },
+   {
+    "name": "Lower Austria",
+    "aliases": [],
+    "views": 98712,
+    "score": 51
+   },
+   {
+    "name": "Burgenland",
+    "aliases": [],
+    "views": 94173,
+    "score": 63
+   },
+   {
+    "name": "Vorarlberg",
+    "aliases": [
+     "Ländle"
+    ],
+    "views": 91177,
+    "score": 75
+   },
+   {
+    "name": "Upper Austria",
+    "aliases": [
+     "Oberösterreich"
+    ],
+    "views": 82733,
+    "score": 88
+   },
+   {
+    "name": "Salzburg",
+    "aliases": [
+     "Salzburg (province)",
+     "Salzburg (federal state)"
+    ],
+    "views": 54191,
+    "score": 100
+   }
+  ]
+ },
+ {
+  "prompt": "Name an Indian state",
+  "answers": [
+   {
+    "name": "Kerala",
+    "aliases": [
+     "Keralam",
+     "IN-KL",
+     "God's Own Country",
+     "Land of coconuts",
+     "Keral",
+     "Kerla"
+    ],
+    "views": 1406750,
+    "score": 1
+   },
+   {
+    "name": "Tamil Nadu",
+    "aliases": [],
+    "views": 1259187,
+    "score": 5
+   },
+   {
+    "name": "Uttar Pradesh",
+    "aliases": [
+     "U.P.",
+     "UP"
+    ],
+    "views": 1092858,
+    "score": 8
+   },
+   {
+    "name": "West Bengal",
+    "aliases": [
+     "Paschimbanga",
+     "Bengal",
+     "Paschim Banga",
+     "Poshchim Bongo",
+     "Bangla"
+    ],
+    "views": 1037392,
+    "score": 12
+   },
+   {
+    "name": "Maharashtra",
+    "aliases": [
+     "IN-MH"
+    ],
+    "views": 948797,
+    "score": 16
+   },
+   {
+    "name": "Andhra Pradesh",
+    "aliases": [
+     "AP",
+     "IN-AP"
+    ],
+    "views": 917422,
+    "score": 19
+   },
+   {
+    "name": "Goa",
+    "aliases": [],
+    "views": 822361,
+    "score": 23
+   },
+   {
+    "name": "Karnataka",
+    "aliases": [
+     "IN-KA",
+     "Karnatak"
+    ],
+    "views": 788440,
+    "score": 27
+   },
+   {
+    "name": "Gujarat",
+    "aliases": [
+     "State of Gujarat",
+     "Guzerat",
+     "Guzeratte",
+     "IN-GJ"
+    ],
+    "views": 758593,
+    "score": 30
+   },
+   {
+    "name": "Rajasthan",
+    "aliases": [
+     "Rajputana",
+     "IN-RJ"
+    ],
+    "views": 750519,
+    "score": 34
+   },
+   {
+    "name": "Arunachal Pradesh",
+    "aliases": [
+     "North-East Frontier Tracts",
+     "IN-AR"
+    ],
+    "views": 645702,
+    "score": 38
+   },
+   {
+    "name": "Punjab",
+    "aliases": [
+     "Land of Five Rivers",
+     "Punjab, India",
+     "Punjab State",
+     "East Punjab",
+     "IN-PB"
+    ],
+    "views": 631333,
+    "score": 41
+   },
+   {
+    "name": "Bihar",
+    "aliases": [
+     "Behar",
+     "Bahar",
+     "State of Bihar",
+     "Bihar State",
+     "Land of Buddha",
+     "Land of Mahavira",
+     "BR",
+     "IN-BR"
+    ],
+    "views": 627025,
+    "score": 45
+   },
+   {
+    "name": "Assam",
+    "aliases": [
+     "The Land of Red Rivers and Blue Hills",
+     "Axom",
+     "Asom",
+     "IN-AS"
+    ],
+    "views": 613835,
+    "score": 49
+   },
+   {
+    "name": "Telangana",
+    "aliases": [
+     "IN-TS"
+    ],
+    "views": 605032,
+    "score": 52
+   },
+   {
+    "name": "Sikkim",
+    "aliases": [
+     "IN-SK"
+    ],
+    "views": 533900,
+    "score": 56
+   },
+   {
+    "name": "Himachal Pradesh",
+    "aliases": [
+     "HP",
+     "Himachal",
+     "H. P.",
+     "IN-HP"
+    ],
+    "views": 506734,
+    "score": 60
+   },
+   {
+    "name": "Madhya Pradesh",
+    "aliases": [
+     "IN-MP"
+    ],
+    "views": 497200,
+    "score": 63
+   },
+   {
+    "name": "Meghalaya",
+    "aliases": [
+     "Meghālaya",
+     "IN-ML"
+    ],
+    "views": 483267,
+    "score": 67
+   },
+   {
+    "name": "Odisha",
+    "aliases": [
+     "Orissa",
+     "Kalinga",
+     "Utkal",
+     "IN-OD",
+     "OD"
+    ],
+    "views": 479446,
+    "score": 71
+   },
+   {
+    "name": "Jharkhand",
+    "aliases": [
+     "IN-JH"
+    ],
+    "views": 455191,
+    "score": 74
+   },
+   {
+    "name": "Uttarakhand",
+    "aliases": [
+     "State of Uttarakhand",
+     "Devbhoomi",
+     "Dev Bhoomi",
+     "Land of the Gods",
+     "State of Uttaranchal",
+     "Uttarakhand State",
+     "Uttaranchal State",
+     "Government of Uttarakhand",
+     "Uttarakhand, India"
+    ],
+    "views": 441253,
+    "score": 78
+   },
+   {
+    "name": "Haryana",
+    "aliases": [
+     "IN-HR",
+     "HR"
+    ],
+    "views": 425432,
+    "score": 82
+   },
+   {
+    "name": "Manipur",
+    "aliases": [],
+    "views": 409211,
+    "score": 85
+   },
+   {
+    "name": "Nagaland",
+    "aliases": [
+     "Nágáland",
+     "Nāgāland",
+     "IN-NL"
+    ],
+    "views": 356157,
+    "score": 89
+   },
+   {
+    "name": "Chhattisgarh",
+    "aliases": [
+     "Chattisgarh",
+     "IN-CT",
+     "Chhatisgarh State",
+     "State of Chhattisgarh"
+    ],
+    "views": 341067,
+    "score": 93
+   },
+   {
+    "name": "Mizoram",
+    "aliases": [],
+    "views": 321299,
+    "score": 96
+   },
+   {
+    "name": "Tripura",
+    "aliases": [
+     "IN-TR"
+    ],
+    "views": 256318,
+    "score": 100
+   }
+  ]
  }
 ]
