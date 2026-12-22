@@ -59,7 +59,11 @@ def build():
     pack, cache = [], {}
     for prompt, where in QUESTIONS:
         print("Building:", prompt)
-        found = items(where)
+        try:
+            found = items(where)
+        except Exception as e:
+            print("  query failed:", e)
+            continue
         # score these under their everyday names
         for qid, common in (("Q756617", "Denmark"), ("Q29999", "Netherlands")):
             if qid in found:
@@ -81,7 +85,7 @@ def build():
                     continue
             answers.append({"name": labels[qid][0], "aliases": labels[qid][1:],
                             "views": cache[title]})
-        if not answers:
+        if len(answers) < 5:
             print("  no answers, check this query")
             continue
         answers.sort(key=lambda a: a["views"], reverse=True)

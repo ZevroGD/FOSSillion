@@ -2,15 +2,14 @@ import { match } from "./match.js";
 
 const $ = id => document.getElementById(id);
 const day = Math.floor(Date.now() / 864e5); // UTC day number
-const key = `fossillion-${day}`;
-let round = [], log = [], reviewing = false;
+const key = `fossillion2-${day}`;
+let pool = [], round = [], log = [], reviewing = false, practice = false;
 
 const total = () => log.reduce((sum, r) => sum + r.points, 0);
-const save = () => { try { localStorage.setItem(key, JSON.stringify(log)); } catch {} };
+const save = () => { if (practice) return; try { localStorage.setItem(key, JSON.stringify(log)); } catch {} };
 const load = () => { try { return JSON.parse(localStorage.getItem(key)) || []; } catch { return []; } };
 
-function shuffle(list) { // same order for everyone on the same day
-  let seed = day;
+function shuffle(list, seed) {
   const random = () => (seed = (seed * 48271) % 2147483647) / 2147483647;
   random(); random();
   const out = [...list];
@@ -19,6 +18,35 @@ function shuffle(list) { // same order for everyone on the same day
     [out[i], out[j]] = [out[j], out[i]];
   }
   return out;
+}
+
+// Walk through the whole pool, 7 a day, so questions don't repeat until it runs out.
+function daily() {
+  const order = shuffle(pool, 12345);
+  return Array.from({ length: Math.min(7, order.length) }, (_, i) => order[(day * 7 + i) % order.length]);
+}
+
+// The drill sinks to a depth matching the score while the number counts up.
+function dig(points) {
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const time = still ? 0 : 600 + points * 14;
+  const drill = $("drill");
+  drill.getAnimations().forEach(a => a.cancel());
+  drill.textContent = "⛏️";
+  const depth = `${4 + points * 0.82}%`;
+  const fall = drill.animate([{ top: "4%" }, { top: depth }],
+    { duration: time, easing: "cubic-bezier(.3,.1,.3,1)", fill: "forwards" });
+  const start = performance.now();
+  const tick = now => {
+    const t = time ? Math.min(1, (now - start) / time) : 1;
+    $("pts").textContent = `+${Math.round(points * t)}`;
+    if (t < 1) requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+  fall.onfinish = () => {
+    drill.textContent = points >= 70 ? "🦖" : points >= 35 ? "🐚" : points ? "🪨" : "💨";
+    if (!still) drill.animate([{ scale: 0.4 }, { scale: 1.6 }, { scale: 1 }], 450);
+  };
 }
 
 function progress(current) {
@@ -38,7 +66,6 @@ function ask() {
   $("f").hidden = false;
   $("res").hidden = true;
   $("msg").textContent = "";
-  $("bar").style.width = 0;
   $("g").value = "";
   $("g").readOnly = false;
   $("b").textContent = "Lock in";
@@ -57,10 +84,8 @@ function answer() {
   reviewing = true;
   progress();
   $("res").hidden = false;
-  $("pts").textContent = `+${points}`;
-  requestAnimationFrame(() => requestAnimationFrame(() => $("bar").style.width = `${points}%`));
-  $("msg").textContent = (found ? `${found.name} counts.` : "That isn’t on the list.") +
-    ` Rarest answer: ${answers.at(-1).name}.`;
+  dig(points);
+  $("msg").textContent = found ? `${found.name} counts.` : "That isn’t on the list.";
   $("g").readOnly = true;
   $("b").textContent = log.length < round.length ? "Next question" : "See results";
 }
@@ -70,17 +95,18 @@ function finish() {
   $("q").textContent = `You scored ${total()} of ${round.length * 100}`;
   $("total").textContent = "";
   $("f").hidden = $("res").hidden = true;
-  $("msg").textContent = "New questions arrive at midnight UTC.";
+  $("msg").textContent = practice ? "Practice round done." : "New questions arrive at midnight UTC.";
   $("sum").replaceChildren(...log.map(r => {
     const li = document.createElement("li");
     const name = document.createElement("span");
     const points = document.createElement("strong");
-    name.textContent = r.name;
+    name.textContent = `${r.name} (rarest: ${round[log.indexOf(r)].answers.at(-1).name})`;
     points.textContent = r.points;
     li.append(name, points);
     return li;
   }));
-  $("share").hidden = false;
+  $("share").hidden = practice;
+  $("more").hidden = false;
 }
 
 $("f").addEventListener("submit", e => {
@@ -98,10 +124,21 @@ $("share").addEventListener("click", async () => {
   }
 });
 
+$("more").addEventListener("click", () => {
+  practice = true;
+  const used = new Set(daily().map(q => q.prompt));
+  round = shuffle(pool.filter(q => !used.has(q.prompt)), Date.now() % 2147483646 + 1).slice(0, 7);
+  log = [];
+  $("sum").replaceChildren();
+  $("share").hidden = $("more").hidden = true;
+  ask();
+});
+
 try {
   const res = await fetch("pack.json");
   if (!res.ok) throw new Error(res.status);
-  round = shuffle(await res.json()).slice(0, 7);
+  pool = await res.json();
+  round = daily();
   log = load().slice(0, round.length);
   ask();
 } catch {

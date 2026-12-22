@@ -38,5 +38,97 @@
   {
     "prompt": "Name a Canadian province or territory",
     "where": "VALUES ?type { wd:Q11828004 wd:Q9357527 } ?item wdt:P31 ?type . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country in North America",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P30 wd:Q49 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country in Oceania",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P30 wd:Q55643 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a NATO member",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item p:P463 ?m . ?m ps:P463 wd:Q7184 . FILTER NOT EXISTS { ?m pq:P582 ?left } FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a Commonwealth member",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item p:P463 ?m . ?m ps:P463 wd:Q7785 . FILTER NOT EXISTS { ?m pq:P582 ?left } FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country that uses the euro",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P38 wd:Q4916 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country that drives on the left",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P1622 wd:Q13196750 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country where French is official",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P37 wd:Q150 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country where Spanish is official",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P37 wd:Q1321 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country where English is official",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P37 wd:Q1860 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country where Arabic is official",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P37 wd:Q13955 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country where Portuguese is official",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P37 wd:Q5146 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country that borders France",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P47 wd:Q142 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country that borders Germany",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P47 wd:Q183 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country that borders China",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P47 wd:Q148 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country that borders Brazil",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P47 wd:Q155 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a country that borders Russia",
+    "where": "?item wdt:P31 wd:Q3624078 . ?item wdt:P47 wd:Q159 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a German state",
+    "where": "?item wdt:P31 wd:Q1221156 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name an Italian region",
+    "where": "?item wdt:P31 wd:Q16110 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a Swiss canton",
+    "where": "?item wdt:P31 wd:Q23058 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a Japanese prefecture",
+    "where": "?item wdt:P31 wd:Q50337 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name a Brazilian state",
+    "where": "?item wdt:P31 wd:Q485258 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name an Austrian state",
+    "where": "?item wdt:P31 wd:Q261543 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
+  },
+  {
+    "prompt": "Name an Indian state",
+    "where": "?item wdt:P31 wd:Q12443800 . FILTER NOT EXISTS { ?item wdt:P576 ?end }"
   }
 ]
