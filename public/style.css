@@ -34,3 +34,4 @@ button{background:#d6466f;cursor:pointer}
 #reveal.jackpot{border-color:#f2b134}#reveal.jackpot b{color:#f2b134;font-size:40px}
 #step{font-size:18px;padding:3px 6px;letter-spacing:0}.mid{min-width:0}header .box{min-width:78px;padding:6px}#dots{justify-content:center}#dots li{width:13px;height:13px}
 #sound{top:auto;right:auto;left:8px;bottom:calc(76px + env(safe-area-inset-bottom))}
+#sound{top:88px;bottom:auto;left:auto;right:8px}#reveal{top:max(19%,134px)}

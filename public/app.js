@@ -122,7 +122,7 @@ function finish() {
   $("label").textContent = practice ? "PRACTICE DONE" : "TODAY’S DIG";
   $("q").textContent = `${total()} of ${round.length * 100} points`;
   $("card").hidden = false;
-  $("card").style.cssText = "top:110px;bottom:140px;overflow:auto";
+  $("card").style.cssText = "top:132px;bottom:140px;overflow:auto";
   $("f").hidden = $("reveal").hidden = true;
   $("card").querySelector("ul")?.remove();
   const list = document.createElement("ul");
