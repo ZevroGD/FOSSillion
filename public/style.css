@@ -1,26 +1,31 @@
-:root{--bg:#eef1f8;--card:#fff;--ink:#1b1f3b;--blue:#3346d3;--on:#fff;--gold:#f2b134;color-scheme:light}
-@media(prefers-color-scheme:dark){:root{--bg:#14172c;--card:#1f2340;--ink:#eef1f8;--blue:#8f9cff;--on:#14172c;color-scheme:dark}}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Bricolage Grotesque",system-ui,sans-serif}
-main{max-width:30rem;margin:auto;padding:24px 20px 48px}
-header{display:flex;justify-content:space-between;font-size:1.1rem}
-#dots{display:flex;gap:6px;list-style:none;padding:0;margin:16px 0 0}
-#dots li{flex:1;height:8px;border-radius:8px;background:color-mix(in srgb,var(--ink) 15%,transparent)}
-#dots li.done{background:var(--gold)}
-#dots li.miss{background:var(--ink)}
-#dots li.now{outline:2px solid var(--blue);outline-offset:2px}
-h1{font-size:clamp(1.9rem,8vw,2.5rem);line-height:1.1;margin:40px 0 24px;text-wrap:balance}
-input,button{font:inherit;width:100%;padding:14px 16px;border-radius:14px;border:2px solid var(--ink);background:var(--card);color:var(--ink)}
-button{margin-top:12px;background:var(--blue);border-color:var(--blue);color:var(--on);font-weight:800;cursor:pointer}
-button:active{transform:translateY(1px)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-#sum{list-style:none;padding:0}
-#sum li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 20%,transparent)}
-#shaft{position:fixed;inset:0;z-index:5;background:#14172c;color:#fff;touch-action:none}
-#shaft canvas{width:100%;height:100%;display:block}
-#shaft .name{position:absolute;top:5%;left:16px;right:16px;margin:0;text-align:center;font-size:1.4rem;font-weight:800;overflow-wrap:anywhere}
-#shaft .end{position:absolute;left:20px;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));max-width:28rem;margin:auto;text-align:center;font-weight:800}
-#shaft .end p{display:inline-block;background:#1b1f3b;padding:8px 16px;border-radius:99px;margin:0}
-#shaft .end p:empty{display:none}
-#shaft .name{width:fit-content;max-width:90%;margin:auto;background:#1b1f3b;padding:4px 16px;border-radius:99px}
+body{margin:0;background:#14172c;color:#e8ecff;font:20px/1.2 VT323,monospace;overflow:hidden}
+#c{position:fixed;inset:0;width:100%;height:100%;image-rendering:pixelated}
+header{position:fixed;top:8px;left:8px;right:8px;display:flex;justify-content:space-between;align-items:start}
+.box{background:#141a33;border:3px solid #05070f;box-shadow:inset 0 0 0 2px #2d3763;padding:6px 10px}
+header .box{min-width:84px;letter-spacing:3px;font-size:15px}
+header b{display:block;font-size:30px;color:#63e6ff}
+.right{text-align:right}.right b{color:#ff5c8a}
+.mid{text-align:center;text-shadow:2px 2px #000}
+#dots{display:flex;gap:3px;list-style:none;margin:6px 0;padding:0}
+#dots li{width:15px;height:15px;background:#141a33;border:2px solid #05070f}
+#dots .done{background:#f2b134}#dots .now{background:#ff5c8a}
+#card{position:fixed;top:24%;left:16px;right:16px;max-width:420px;margin:auto;padding:16px}
+h1{font-weight:400;font-size:32px;margin:8px 0 14px}
+small{color:#8d98c8;letter-spacing:2px}
+#reveal{position:fixed;top:17%;left:16px;right:16px;max-width:420px;margin:auto;background:#141a33e6;border:3px solid #05070f;text-align:center;text-shadow:3px 3px #000;font-size:28px;overflow-wrap:anywhere;padding:10px}
+#reveal b{display:block;font-size:44px;font-weight:400;color:#63e6ff;letter-spacing:4px}
+footer{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));max-width:440px;margin:auto}
+form{display:flex;gap:6px}
+#time{display:grid;place-items:center;width:52px;flex:none;border-radius:50%;background:#141a33;border:3px solid #2d3763;color:#63e6ff;font-size:26px}
+input,button{font:inherit;font-size:22px;padding:12px;border:3px solid #05070f;background:#141a33;color:#e8ecff;border-radius:0}
+input{flex:1;min-width:0;border-color:#2d6b7d}
+button{background:#d6466f;cursor:pointer}
+#next,#share{width:100%;margin-top:6px;background:#141a33;border-color:#63e6ff}
+:focus-visible{outline:3px solid #f2b134}
+#msg{text-align:center;margin:6px 0;text-shadow:2px 2px #000}
+#ver{position:fixed;right:4px;top:96px;font-size:14px}
+.shake{animation:shake .3s}
+@keyframes shake{25%{translate:-8px}75%{translate:8px}}
+#step{display:block;font-size:14px;white-space:nowrap}#ver{top:auto;bottom:80px}

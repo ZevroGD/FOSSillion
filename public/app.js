@@ -1,10 +1,10 @@
-import { match } from "./match.js";
-import { dig } from "./dig.js";
+import { match, norm } from "./match.js";
+import { scene, descend } from "./scene.js";
 
 const $ = id => document.getElementById(id);
 const day = Math.floor(Date.now() / 864e5); // UTC day number
-const key = `fossillion2-${day}`;
-let pool = [], round = [], log = [], busy = false, practice = false;
+const key = `fossillion3-${day}`;
+let pool = [], round = [], log = [], busy = false, timer, practice = false;
 
 const total = () => log.reduce((sum, r) => sum + r.points, 0);
 const save = () => { if (practice) return; try { localStorage.setItem(key, JSON.stringify(log)); } catch {} };
@@ -27,62 +27,118 @@ function daily() {
   return Array.from({ length: Math.min(7, order.length) }, (_, i) => order[(day * 7 + i) % order.length]);
 }
 
-function progress(current) {
+function progress() {
   $("dots").replaceChildren(...round.map((_, i) => {
     const li = document.createElement("li");
-    if (log[i]) li.className = log[i].points ? "done" : "miss";
-    else if (i === current) li.className = "now";
+    li.className = i < log.length ? "done" : i === log.length ? "now" : "";
     return li;
   }));
-  $("total").textContent = `${total()} points`;
+  $("total").textContent = total();
 }
 
 function ask() {
   if (log.length >= round.length) return finish();
+  progress();
+  scene.lines = [];
+  $("step").textContent = $("label").textContent = `PROMPT ${log.length + 1} OF ${round.length}`;
   $("q").textContent = round[log.length].prompt;
-  $("f").hidden = false;
+  $("card").hidden = $("f").hidden = false;
+  $("reveal").hidden = $("next").hidden = true;
   $("msg").textContent = "";
   $("g").value = "";
-  progress(log.length);
-  $("g").focus();
+  busy = false;
+  let left = 30;
+  $("time").textContent = left;
+  clearInterval(timer);
+  timer = setInterval(() => {
+    $("time").textContent = --left;
+    if (left <= 0) lock(null);
+  }, 1000);
 }
 
-async function answer() {
+function reject(text) {
+  $("msg").textContent = text;
+  $("f").classList.remove("shake");
+  void $("f").offsetWidth; // restart the animation
+  $("f").classList.add("shake");
+}
+
+function submit() {
   const guess = $("g").value.trim();
   if (!guess || busy) return;
-  busy = true;
   const found = match(guess, round[log.length].answers);
+  if (!found) return reject("Not a valid answer. Try another!");
+  const exact = [found.name, ...found.aliases].some(n => norm(n) === norm(guess));
+  if (!exact) { // fix the spelling, then wait for a second press
+    $("g").value = found.name;
+    return reject("Spelling fixed. Press LOCK IN again.");
+  }
+  lock(found);
+}
+
+async function lock(found) {
+  if (busy) return;
+  busy = true;
+  clearInterval(timer);
   const points = found ? found.score : 0;
-  log.push({ name: found ? found.name : guess, points });
+  log.push({ name: found ? found.name : "Time ran out", points });
   save();
+  $("g").blur();
+  $("card").hidden = $("f").hidden = true;
+  $("msg").textContent = "";
+  const reveal = $("reveal");
+  reveal.textContent = found ? `“${found.name}”` : "Time’s up!";
+  reveal.hidden = false;
+  await new Promise(r => setTimeout(r, 900));
+  await descend(points);
+  const rank = document.createElement("b");
+  rank.textContent = points >= 90 ? "LEGENDARY" : points >= 70 ? "RARE FOSSIL" : points >= 40 ? "GOOD DIG" : points ? "PEBBLE" : "NOTHING";
+  const score = document.createElement("div");
+  score.textContent = `+${points} PTS · dug ${points * 10}m`;
+  reveal.prepend(rank);
+  reveal.append(score);
   progress();
-  await dig(points, log.at(-1).name, log.length < round.length ? "Next question" : "See results");
-  busy = false;
-  ask();
+  $("next").textContent = log.length < round.length ? "DIG DEEPER ▼" : "SEE RESULTS";
+  $("next").hidden = false;
 }
 
 function finish() {
   progress();
-  $("q").textContent = `You scored ${total()} of ${round.length * 100}`;
-  $("total").textContent = "";
-  $("f").hidden = true;
-  $("msg").textContent = practice ? "Practice round done." : "New questions arrive at midnight UTC.";
-  $("sum").replaceChildren(...log.map(r => {
+  clearInterval(timer);
+  $("step").textContent = "";
+  $("label").textContent = practice ? "PRACTICE DONE" : "TODAY’S DIG";
+  $("q").textContent = `${total()} of ${round.length * 100} points`;
+  $("card").hidden = false;
+  $("card").style.cssText = "top:110px;bottom:140px;overflow:auto";
+  $("f").hidden = $("reveal").hidden = true;
+  $("card").querySelector("ul")?.remove();
+  const list = document.createElement("ul");
+  list.style.paddingLeft = "18px";
+  list.append(...log.map((r, i) => {
     const li = document.createElement("li");
-    const name = document.createElement("span");
-    const points = document.createElement("strong");
-    name.textContent = `${r.name} (rarest: ${round[log.indexOf(r)].answers.at(-1).name})`;
-    points.textContent = r.points;
-    li.append(name, points);
+    li.textContent = `${r.name}: ${r.points} (rarest: ${round[i].answers.at(-1).name})`;
     return li;
   }));
+  $("card").append(list);
   $("share").hidden = practice;
-  $("more").hidden = false;
+  $("next").textContent = "PRACTICE ROUND";
+  $("next").hidden = false;
 }
 
-$("f").addEventListener("submit", e => {
-  e.preventDefault();
-  answer();
+$("f").addEventListener("submit", e => { e.preventDefault(); submit(); });
+
+$("next").addEventListener("click", () => {
+  if ($("label").textContent.match(/DIG$|DONE$/)) {
+    practice = true;
+    const used = new Set(daily().map(q => q.prompt));
+    round = shuffle(pool.filter(q => !used.has(q.prompt)), Date.now() % 2147483646 + 1).slice(0, 7);
+    log = [];
+    scene.depth = 0;
+    $("card").querySelector("ul")?.remove();
+    $("card").style.cssText = "";
+    $("share").hidden = true;
+  }
+  ask();
 });
 
 $("share").addEventListener("click", async () => {
@@ -95,22 +151,13 @@ $("share").addEventListener("click", async () => {
   }
 });
 
-$("more").addEventListener("click", () => {
-  practice = true;
-  const used = new Set(daily().map(q => q.prompt));
-  round = shuffle(pool.filter(q => !used.has(q.prompt)), Date.now() % 2147483646 + 1).slice(0, 7);
-  log = [];
-  $("sum").replaceChildren();
-  $("share").hidden = $("more").hidden = true;
-  ask();
-});
-
 try {
   const res = await fetch("pack.json");
   if (!res.ok) throw new Error(res.status);
   pool = await res.json();
   round = daily();
   log = load().slice(0, round.length);
+  scene.depth = total() * 10;
   ask();
 } catch {
   $("q").textContent = "Questions didn’t load. Reload the page to try again.";

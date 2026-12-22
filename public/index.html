@@ -1,22 +1,28 @@
 <!doctype html>
 <html lang="en">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>FOSSillion: name the rarest answer</title>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<main>
-  <header><strong>FOSSillion</strong><span id="total"></span></header>
-  <ol id="dots" aria-label="Progress"></ol>
-  <h1 id="q">Loading today’s questions…</h1>
-  <form id="f" hidden>
-    <input id="g" aria-label="Your answer" placeholder="Type an answer" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
-    <button id="b">Lock in</button>
-  </form>
+<canvas id="c" aria-hidden="true"></canvas>
+<header>
+  <div class="box">DEPTH<b id="depth">0m</b></div>
+  <div class="mid"><ol id="dots"></ol><span id="step"></span></div>
+  <div class="box right">SCORE<b id="total">0</b></div>
+</header>
+<div id="card" class="box"><small id="label"></small><h1 id="q">Loading…</h1><small>▼ rarer answers dig deeper ▼</small></div>
+<div id="reveal" aria-live="polite" hidden></div>
+<footer>
   <p id="msg" aria-live="polite"></p>
-  <ul id="sum"></ul>
-  <button id="share" hidden>Copy my result</button>
-  <button id="more" hidden>Play a practice round</button>
-</main>
+  <form id="f" hidden>
+    <span id="time"></span>
+    <input id="g" aria-label="Your answer" placeholder="your answer…" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+    <button>LOCK IN</button>
+  </form>
+  <button id="next" hidden></button>
+  <button id="share" hidden>COPY RESULT</button>
+</footer>
+<small id="ver">pixel v2</small>
 <script type="module" src="app.js"></script>
 </html>
