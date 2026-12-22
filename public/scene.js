@@ -1,4 +1,5 @@
-// Pixel-art world, drawn small and scaled up. Depth is in metres.
+// Pixel-art sprites, drawn at full screen resolution so motion stays smooth. Depth is in metres.
+import { sfx } from "./sound.js";
 const c = document.getElementById("c").getContext("2d");
 const W = 180, PX = 0.35; // canvas pixels per metre
 const SPRITES = [
@@ -9,17 +10,40 @@ const SPRITES = [
 const MOLE = [".....yyyy.....", "....yyyyyy....", "...yywwyyyy...", "..bbbbbbbbbb..", ".bbkbbbbbbkbb.",
   ".bbbbbppbbbbb.", "pbbbbbppbbbbbp", "ppbbbbbbbbbbpp", "..bbbbbbbbbb..", "...bbbbbbbb...", "....pp..pp...."];
 const COLORS = { y: "#f2b134", w: "#fff", b: "#6b4a3a", k: "#000", p: "#ff9aa8" };
-export const scene = { depth: 0, digging: false, lines: [] };
+export const scene = { depth: 0, digging: false, lines: [], tool: 0 };
+export const TOOLS = [
+  { name: "CLAWS", from: 0, speed: 210 },
+  { name: "SHOVEL", from: 40, speed: 330 },
+  { name: "PICKAXE", from: 70, speed: 500 },
+  { name: "MEGA DRILL", from: 95, speed: 750 },
+];
+const ART = [null,
+  [".ww.", "wwww", "wwww", ".bb.", ".bb.", ".bb."],
+  ["wwwwwww", "w..b..w", "...b...", "...b...", "...b..."],
+  ["yyyyy", "ykyky", "wwwww", ".www.", "..w.."]];
+let bits = [], shake = 0, last = 0;
+export function burst(count, colors, x = W / 2, y = innerHeight * W / innerWidth * .6, power = 120) {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  for (let i = 0; i < count; i++) bits.push({ x, y, vx: (Math.random() - .5) * power,
+    vy: -Math.random() * power, life: .6 + Math.random(), color: colors[i % colors.length] });
+}
+export const quake = amount => { shake = amount; };
 
-function rect(x, y, w, h, color) { c.fillStyle = color; c.fillRect(Math.round(x), Math.round(y), w, h); }
+function rect(x, y, w, h, color) { c.fillStyle = color; c.fillRect(x, y, w, h); }
 function sprite(rows, x, y, color, s = 1) {
   rows.forEach((row, j) => [...row].forEach((ch, i) => { if (ch !== ".") rect(x + i * s, y + j * s, s, s, color || COLORS[ch]); }));
 }
 const noise = n => Math.abs(Math.sin(n * 91.7) * 4375.5) % 1;
 
 function draw(now) {
-  const H = Math.round(W * innerHeight / innerWidth);
-  if (c.canvas.height !== H || c.canvas.width !== W) { c.canvas.width = W; c.canvas.height = H; }
+  const dt = Math.min(.05, (now - last) / 1000 || 0);
+  last = now;
+  const width = Math.round(innerWidth * devicePixelRatio), height = Math.round(innerHeight * devicePixelRatio);
+  if (c.canvas.width !== width || c.canvas.height !== height) { c.canvas.width = width; c.canvas.height = height; }
+  const k = width / W, H = height / k;
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  shake = still ? 0 : shake * Math.pow(.002, dt);
+  c.setTransform(k, 0, 0, k, (Math.random() - .5) * shake * k, (Math.random() - .5) * shake * k);
   const moleY = H * .6, camera = scene.depth * PX - moleY; // screen y = world - camera
   const ground = -camera;
   rect(0, 0, W, H, "#8fd0ef");
@@ -42,12 +66,21 @@ function draw(now) {
     rect(noise(i + 7) * W, y + 13, 2, 2, "#00000050");
   }
   rect(W / 2 - 10, ground, 20, Math.max(0, moleY - ground), "#100d1c"); // tunnel
-  const bob = scene.digging ? (now / 60 | 0) % 2 * 2 : (now / 500 | 0) % 2;
-  sprite(MOLE, W / 2 - 14, moleY - 22 + bob, null, 2);
-  if (scene.digging) for (let i = 0; i < 14; i++) {
-    const t = (now / 350 + noise(i)) % 1;
-    rect(W / 2 + (noise(i + 3) - .5) * 70 * t, moleY - 34 * t + 30 * t * t, 2, 2, "#e9c48a");
+  const swing = scene.digging ? Math.sin(now / (70 - scene.tool * 12)) : Math.sin(now / 400) * .25;
+  const squash = scene.digging ? swing * 1.5 : swing * 2;
+  sprite(MOLE, W / 2 - 14, moleY - 22 + squash, null, 2);
+  if (ART[scene.tool]) {
+    c.save(); c.translate(W / 2 + 14, moleY - 8); c.rotate(scene.tool === 3 ? 0 : swing * .9);
+    sprite(ART[scene.tool], -6, -10, null, 2); c.restore();
   }
+  if (scene.digging) burst(1 + scene.tool, ["#e9c48a", "#8a5a3a", "#fff"], W / 2, moleY, 90 + scene.tool * 40);
+  for (const p of bits) {
+    p.life -= dt; p.vy += 220 * dt; p.x += p.vx * dt; p.y += p.vy * dt;
+    c.globalAlpha = Math.max(0, Math.min(1, p.life * 2));
+    rect(p.x, p.y, 2.5, 2.5, p.color);
+  }
+  c.globalAlpha = 1;
+  bits = bits.filter(p => p.life > 0);
   c.font = "10px VT323, monospace"; c.textAlign = "right";
   for (let m = Math.max(0, Math.ceil(camera / PX / 100) * 100); m * PX - camera < H; m += 100) {
     const y = m * PX - camera, big = m % 500 === 0;
@@ -65,18 +98,27 @@ function draw(now) {
 }
 requestAnimationFrame(draw);
 
-// Fast at first, then crawls, to keep the suspense.
+// The mole picks up a better tool each time it passes a line, and digs faster.
 export function descend(points) {
-  const from = scene.depth, metres = points * 10;
-  const time = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 2000 + points * 35;
-  scene.lines = [[40, "GOOD DIG"], [70, "RARE FOSSIL"], [90, "LEGENDARY"]].map(([p, text]) => ({ at: from + p * 10, text }));
+  const from = scene.depth, goal = from + points * 10;
+  scene.tool = 0;
+  scene.lines = TOOLS.slice(1).map(t => ({ at: from + t.from * 10, text: `${t.name} · ${t.from * 10}m` }));
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { scene.depth = goal; return Promise.resolve(); }
   scene.digging = true;
   return new Promise(done => {
-    const start = performance.now();
+    let before = performance.now(), hit = 0;
     const step = now => {
-      const t = time ? Math.min(1, Math.max(0, now - start) / time) : 1;
-      scene.depth = from + metres * (1 - (1 - t) ** 3);
-      if (t < 1) return requestAnimationFrame(step);
+      const dt = Math.min(.05, Math.max(0, now - before) / 1000);
+      before = now;
+      const brake = Math.max(.18, Math.min(1, (goal - scene.depth) / 120)); // crawl at the end
+      scene.depth = Math.min(goal, scene.depth + TOOLS[scene.tool].speed * brake * dt);
+      const next = TOOLS[scene.tool + 1];
+      if (next && points >= next.from && scene.depth >= from + next.from * 10) {
+        scene.tool++;
+        sfx.upgrade(); quake(4); burst(30, ["#63e6ff", "#fff", "#f2b134"]);
+      }
+      if ((hit += dt) > .2 - scene.tool * .04) { hit = 0; sfx.hit(scene.tool); quake(1 + scene.tool * .6); }
+      if (scene.depth < goal) return requestAnimationFrame(step);
       scene.digging = false;
       done();
     };

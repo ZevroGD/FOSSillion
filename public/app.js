@@ -1,5 +1,6 @@
 import { match, norm } from "./match.js";
-import { scene, descend } from "./scene.js";
+import { scene, descend, burst, quake, TOOLS } from "./scene.js";
+import { sfx, unlock, toggleMute, isMuted } from "./sound.js";
 
 const $ = id => document.getElementById(id);
 const day = Math.floor(Date.now() / 864e5); // UTC day number
@@ -40,6 +41,7 @@ function ask() {
   if (log.length >= round.length) return finish();
   progress();
   scene.lines = [];
+  scene.tool = 0;
   $("step").textContent = $("label").textContent = `PROMPT ${log.length + 1} OF ${round.length}`;
   $("q").textContent = round[log.length].prompt;
   $("card").hidden = $("f").hidden = false;
@@ -57,6 +59,7 @@ function ask() {
 }
 
 function reject(text) {
+  sfx.wrong();
   $("msg").textContent = text;
   $("f").classList.remove("shake");
   void $("f").offsetWidth; // restart the animation
@@ -80,6 +83,7 @@ async function lock(found) {
   if (busy) return;
   busy = true;
   clearInterval(timer);
+  sfx.lock();
   const points = found ? found.score : 0;
   log.push({ name: found ? found.name : "Time ran out", points });
   save();
@@ -92,11 +96,20 @@ async function lock(found) {
   await new Promise(r => setTimeout(r, 900));
   await descend(points);
   const rank = document.createElement("b");
-  rank.textContent = points >= 90 ? "LEGENDARY" : points >= 70 ? "RARE FOSSIL" : points >= 40 ? "GOOD DIG" : points ? "PEBBLE" : "NOTHING";
+  rank.textContent = points >= 95 ? "ONE IN A FOSSILLION" : points >= 90 ? "LEGENDARY" : points >= 70 ? "RARE FOSSIL" : points >= 40 ? "GOOD DIG" : points ? "PEBBLE" : "NOTHING";
   const score = document.createElement("div");
-  score.textContent = `+${points} PTS · dug ${points * 10}m`;
+  score.textContent = `+${points} PTS · ${points ? TOOLS[scene.tool].name : "no dig"}`;
   reveal.prepend(rank);
   reveal.append(score);
+  reveal.classList.toggle("jackpot", points >= 95);
+  reveal.animate([{ scale: .3 }, { scale: 1.12 }, { scale: 1 }], { duration: 450, easing: "ease-out" });
+  sfx.land(points);
+  quake(points / 12);
+  burst(points, ["#63e6ff", "#fff", "#ff5c8a"]);
+  if (points >= 95) {
+    sfx.jackpot();
+    for (let i = 0; i < 8; i++) setTimeout(() => burst(50, ["#f2b134", "#fff3da", "#ff5c8a", "#63e6ff"], 20 + Math.random() * 140, 80 + Math.random() * 120, 180), i * 220);
+  }
   progress();
   $("next").textContent = log.length < round.length ? "DIG DEEPER ▼" : "SEE RESULTS";
   $("next").hidden = false;
@@ -162,3 +175,10 @@ try {
 } catch {
   $("q").textContent = "Questions didn’t load. Reload the page to try again.";
 }
+
+const sound = $("sound");
+const label = () => sound.textContent = isMuted() ? "SOUND OFF" : "SOUND ON";
+sound.addEventListener("click", () => { unlock(); toggleMute(); label(); });
+addEventListener("pointerdown", unlock);
+addEventListener("keydown", unlock);
+label();
