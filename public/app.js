@@ -1,9 +1,10 @@
 import { match } from "./match.js";
+import { dig } from "./dig.js";
 
 const $ = id => document.getElementById(id);
 const day = Math.floor(Date.now() / 864e5); // UTC day number
 const key = `fossillion2-${day}`;
-let pool = [], round = [], log = [], reviewing = false, practice = false;
+let pool = [], round = [], log = [], busy = false, practice = false;
 
 const total = () => log.reduce((sum, r) => sum + r.points, 0);
 const save = () => { if (practice) return; try { localStorage.setItem(key, JSON.stringify(log)); } catch {} };
@@ -26,29 +27,6 @@ function daily() {
   return Array.from({ length: Math.min(7, order.length) }, (_, i) => order[(day * 7 + i) % order.length]);
 }
 
-// The drill sinks to a depth matching the score while the number counts up.
-function dig(points) {
-  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const time = still ? 0 : 600 + points * 14;
-  const drill = $("drill");
-  drill.getAnimations().forEach(a => a.cancel());
-  drill.textContent = "⛏️";
-  const depth = `${4 + points * 0.82}%`;
-  const fall = drill.animate([{ top: "4%" }, { top: depth }],
-    { duration: time, easing: "cubic-bezier(.3,.1,.3,1)", fill: "forwards" });
-  const start = performance.now();
-  const tick = now => {
-    const t = time ? Math.min(1, (now - start) / time) : 1;
-    $("pts").textContent = `+${Math.round(points * t)}`;
-    if (t < 1) requestAnimationFrame(tick);
-  };
-  requestAnimationFrame(tick);
-  fall.onfinish = () => {
-    drill.textContent = points >= 70 ? "🦖" : points >= 35 ? "🐚" : points ? "🪨" : "💨";
-    if (!still) drill.animate([{ scale: 0.4 }, { scale: 1.6 }, { scale: 1 }], 450);
-  };
-}
-
 function progress(current) {
   $("dots").replaceChildren(...round.map((_, i) => {
     const li = document.createElement("li");
@@ -61,40 +39,33 @@ function progress(current) {
 
 function ask() {
   if (log.length >= round.length) return finish();
-  reviewing = false;
   $("q").textContent = round[log.length].prompt;
   $("f").hidden = false;
-  $("res").hidden = true;
   $("msg").textContent = "";
   $("g").value = "";
-  $("g").readOnly = false;
-  $("b").textContent = "Lock in";
   progress(log.length);
   $("g").focus();
 }
 
-function answer() {
+async function answer() {
   const guess = $("g").value.trim();
-  if (!guess) return;
-  const { answers } = round[log.length];
-  const found = match(guess, answers);
+  if (!guess || busy) return;
+  busy = true;
+  const found = match(guess, round[log.length].answers);
   const points = found ? found.score : 0;
   log.push({ name: found ? found.name : guess, points });
   save();
-  reviewing = true;
   progress();
-  $("res").hidden = false;
-  dig(points);
-  $("msg").textContent = found ? `${found.name} counts.` : "That isn’t on the list.";
-  $("g").readOnly = true;
-  $("b").textContent = log.length < round.length ? "Next question" : "See results";
+  await dig(points, log.at(-1).name, log.length < round.length ? "Next question" : "See results");
+  busy = false;
+  ask();
 }
 
 function finish() {
   progress();
   $("q").textContent = `You scored ${total()} of ${round.length * 100}`;
   $("total").textContent = "";
-  $("f").hidden = $("res").hidden = true;
+  $("f").hidden = true;
   $("msg").textContent = practice ? "Practice round done." : "New questions arrive at midnight UTC.";
   $("sum").replaceChildren(...log.map(r => {
     const li = document.createElement("li");
@@ -111,7 +82,7 @@ function finish() {
 
 $("f").addEventListener("submit", e => {
   e.preventDefault();
-  reviewing ? ask() : answer();
+  answer();
 });
 
 $("share").addEventListener("click", async () => {
