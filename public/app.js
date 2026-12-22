@@ -5,7 +5,7 @@ import { renderResults, tier } from "./results.js";
 
 const $ = id => document.getElementById(id);
 const day = Math.floor(Date.now() / 864e5); // UTC day number
-const key = `fossillion3-${day}`;
+const key = `fossillion4-${day}`;
 let pool = [], round = [], log = [], busy = false, timer, practice = false;
 
 const total = () => log.reduce((sum, r) => sum + r.points, 0);
@@ -165,6 +165,11 @@ try {
   const res = await fetch("pack.json");
   if (!res.ok) throw new Error(res.status);
   pool = await res.json();
+  // Well-known answers can't score high, however they rank within their list.
+  for (const q of pool) for (const a of q.answers) {
+    const cap = Math.round(100 - 30 * Math.log10(Math.max(1, a.views / 50000)));
+    a.score = Math.max(1, Math.min(a.score, cap));
+  }
   round = daily();
   log = load().slice(0, round.length);
   scene.depth = total() * 10;
