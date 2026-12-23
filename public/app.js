@@ -5,7 +5,7 @@ import { renderResults, tier } from "./results.js";
 
 const $ = id => document.getElementById(id);
 const day = Math.floor(Date.now() / 864e5); // UTC day number
-const key = `fossillion4-${day}`;
+const key = `fossillion5-${day}`;
 let pool = [], round = [], log = [], busy = false, timer, practice = false;
 
 const total = () => log.reduce((sum, r) => sum + r.points, 0);
@@ -23,10 +23,26 @@ function shuffle(list, seed) {
   return out;
 }
 
-// Walk through the whole pool, 7 a day, so questions don't repeat until it runs out.
+// Five open prompts and two data prompts a day.
 function daily() {
-  const order = shuffle(pool, 12345);
-  return Array.from({ length: Math.min(7, order.length) }, (_, i) => order[(day * 7 + i) % order.length]);
+  const take = (list, n) => {
+    const order = shuffle(list, 12345);
+    return Array.from({ length: n }, (_, i) => order[(day * n + i) % order.length]);
+  };
+  return shuffle([...take(pool.filter(q => q.hand), 5), ...take(pool.filter(q => !q.hand), 2)], day);
+}
+
+// Days in a row with a finished round.
+function streak() {
+  try {
+    const s = JSON.parse(localStorage.getItem("fossillion-streak")) || { day: 0, count: 0 };
+    if (s.day !== day) {
+      s.count = s.day === day - 1 ? s.count + 1 : 1;
+      s.day = day;
+      localStorage.setItem("fossillion-streak", JSON.stringify(s));
+    }
+    return s.count;
+  } catch { return 1; }
 }
 
 function progress() {
@@ -120,7 +136,7 @@ function finish() {
   progress();
   clearInterval(timer);
   $("card").hidden = $("f").hidden = $("reveal").hidden = $("next").hidden = true;
-  $("heading").textContent = practice ? "PRACTICE DONE" : "TODAY’S DIG";
+  $("heading").textContent = practice ? "PRACTICE DONE" : `TODAY’S DIG · 🔥 ${streak()} DAY STREAK`;
   $("final").textContent = `${total()} / ${round.length * 100}`;
   $("share").hidden = practice;
   renderResults($("rounds"), round, log);
@@ -170,6 +186,8 @@ try {
     const cap = Math.round(100 - 30 * Math.log10(Math.max(1, a.views / 50000)));
     a.score = Math.max(1, Math.min(a.score, cap));
   }
+  const hand = await (await fetch("hand.json")).json();
+  pool.push(...hand.map(q => ({ ...q, hand: true })));
   round = daily();
   log = load().slice(0, round.length);
   scene.depth = total() * 10;
