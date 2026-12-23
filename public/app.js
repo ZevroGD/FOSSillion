@@ -5,8 +5,17 @@ import { renderResults, tier } from "./results.js";
 
 const $ = id => document.getElementById(id);
 const day = Math.floor(Date.now() / 864e5); // UTC day number
-const key = `fossillion5-${day}`;
+const key = `fossillion6-${day}`;
 let pool = [], round = [], log = [], busy = false, timer, practice = false;
+
+// Rare answers this browser has found.
+const finds = () => { try { return JSON.parse(localStorage.getItem("fossillion-finds")) || {}; } catch { return {}; } };
+function keep(found) {
+  const all = finds(), id = `${round[log.length].prompt}|${found.name}`, fresh = !all[id];
+  all[id] = found.score;
+  try { localStorage.setItem("fossillion-finds", JSON.stringify(all)); } catch {}
+  return fresh;
+}
 
 const total = () => log.reduce((sum, r) => sum + r.points, 0);
 const save = () => { if (practice) return; try { localStorage.setItem(key, JSON.stringify(log)); } catch {} };
@@ -23,13 +32,13 @@ function shuffle(list, seed) {
   return out;
 }
 
-// Five open prompts and two data prompts a day.
+// Four open prompts and one data prompt a day.
 function daily() {
   const take = (list, n) => {
     const order = shuffle(list, 12345);
     return Array.from({ length: n }, (_, i) => order[(day * n + i) % order.length]);
   };
-  return shuffle([...take(pool.filter(q => q.hand), 5), ...take(pool.filter(q => !q.hand), 2)], day);
+  return shuffle([...take(pool.filter(q => q.hand), 4), ...take(pool.filter(q => !q.hand), 1)], day);
 }
 
 // Days in a row with a finished round.
@@ -102,6 +111,8 @@ async function lock(found) {
   clearInterval(timer);
   sfx.lock();
   const points = found ? found.score : 0;
+  const fresh = points >= 70 && keep(found);
+  const rarer = round[log.length].answers.filter(a => a.score > points).sort((a, b) => b.score - a.score).slice(0, 3);
   log.push({ name: found ? found.name : "Time ran out", points });
   save();
   $("g").blur();
@@ -118,6 +129,12 @@ async function lock(found) {
   score.textContent = `+${points} PTS · ${points ? TOOLS[scene.tool].name : "no dig"}`;
   reveal.prepend(rank);
   reveal.append(score);
+  if (fresh) score.append(` · NEW FIND (${Object.keys(finds()).length} total)`);
+  if (rarer.length) {
+    const more = document.createElement("small");
+    more.textContent = `You could have said: ${rarer.map(a => `${a.name} +${a.score}`).join(", ")}`;
+    reveal.append(more);
+  }
   reveal.classList.toggle("jackpot", points >= 95);
   reveal.animate([{ scale: .3 }, { scale: 1.12 }, { scale: 1 }], { duration: 450, easing: "ease-out" });
   sfx.land(points);
@@ -147,7 +164,7 @@ function finish() {
 function startPractice() {
   practice = true;
   const used = new Set(daily().map(q => q.prompt));
-  round = shuffle(pool.filter(q => !used.has(q.prompt)), Date.now() % 2147483646 + 1).slice(0, 7);
+  round = shuffle(pool.filter(q => !used.has(q.prompt)), Date.now() % 2147483646 + 1).slice(0, 5);
   log = [];
   scene.depth = 0;
   $("results").hidden = true;
@@ -159,8 +176,11 @@ $("f").addEventListener("submit", e => { e.preventDefault(); submit(); });
 $("next").addEventListener("click", ask);
 $("again").addEventListener("click", startPractice);
 $("open").addEventListener("click", () => {
-  const done = log.length >= round.length && round.length > 0;
-  $("practice").disabled = !done;
+  $("practice").disabled = false;
+  const mine = Object.entries(finds()).sort((a, b) => b[1] - a[1]);
+  $("finds").textContent = mine.length
+    ? `${mine.length} rare finds. Best: ${mine.slice(0, 3).map(([id]) => id.split("|")[1]).join(", ")}`
+    : "No rare finds yet. Score 70 or more to collect one.";
   $("menu").showModal();
 });
 $("close").addEventListener("click", () => $("menu").close());
